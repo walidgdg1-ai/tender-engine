@@ -1,21 +1,21 @@
 {
   "schema": "DCE_AUTHENTICITY_BACKLOG_DIAGNOSTIC_V1",
-  "latest_source_dce_run_id": 46247367996,
+  "latest_source_dce_run_id": 46293008509,
   "total_inbox_rows": 160,
   "dce_authenticity_rows": 20,
   "portal_counts": {
+    "TED": 2,
     "DE_DOE": 2,
     "ES_PLACSP": 2,
     "GENERIC_PUBLIC_PAGE": 2,
     "GR_KHMDHS": 2,
+    "PL_EZAMOWIENIA": 2,
     "SK_UVO": 2,
-    "TED": 2,
     "US_SAM": 2,
-    "WORLD_BANK": 2,
+    "WORLD_BANK": 1,
     "ZA_ETENDERS": 1,
     "EE_RHR": 1,
-    "LV_IUB": 1,
-    "PL_EZAMOWIENIA": 1
+    "LV_IUB": 1
   },
   "status_counts": {
     "UNKNOWN_RETRIEVED_DOCUMENT": 11,
@@ -60,6 +60,14 @@
       }
     },
     {
+      "portal": "PL_EZAMOWIENIA",
+      "blocked": 2,
+      "likely_public_recovery_target": 0,
+      "reason_counts": {
+        "NON_AUTHORITATIVE": 2
+      }
+    },
+    {
       "portal": "SK_UVO",
       "blocked": 2,
       "likely_public_recovery_target": 0,
@@ -84,14 +92,6 @@
       }
     },
     {
-      "portal": "WORLD_BANK",
-      "blocked": 2,
-      "likely_public_recovery_target": 0,
-      "reason_counts": {
-        "NON_AUTHORITATIVE": 2
-      }
-    },
-    {
       "portal": "EE_RHR",
       "blocked": 1,
       "likely_public_recovery_target": 0,
@@ -108,7 +108,7 @@
       }
     },
     {
-      "portal": "PL_EZAMOWIENIA",
+      "portal": "WORLD_BANK",
       "blocked": 1,
       "likely_public_recovery_target": 0,
       "reason_counts": {
@@ -126,6 +126,14 @@
   ],
   "samples_by_reason": {
     "NON_AUTHORITATIVE": [
+      {
+        "candidate_id": "TED:765706-2026",
+        "portal": "TED",
+        "title": "Cyprus – IT services: consulting, software development, Internet and support – Παροχή Υπηρεσιών Εμπειρογνώμονα Head of Digital Services για τις ανάγκες του Υφυπουργείου Έρευνας, Καινοτομίας και Ψηφιακής Πολιτικής",
+        "buyer": "Υφυπουργείο Έρευνας Καινοτομίας και Ψηφιακής Πολιτικής",
+        "status": "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED",
+        "notice_url": "https://ted.europa.eu/en/notice/-/detail/765706-2026"
+      },
       {
         "candidate_id": "DE-DOE:93503885-9bed-4b3b-bf52-1fe9917eeb06:01",
         "portal": "DE_DOE",
@@ -157,14 +165,6 @@
         "buyer": "ΥΠΟΥΡΓΕΙΟ ΜΕΤΑΝΑΣΤΕΥΣΗΣ ΚΑΙ ΑΣΥΛΟΥ",
         "status": "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED",
         "notice_url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020184671"
-      },
-      {
-        "candidate_id": "SK-UVO:540250",
-        "portal": "SK_UVO",
-        "title": "Opravy hnacích náprav ZF",
-        "buyer": "Dopravný podnik Bratislava, akciová spoločnosť",
-        "status": "UNKNOWN_RETRIEVED_DOCUMENT",
-        "notice_url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/540250?cHash=1ee2028c89598d4f377712ab29e79a74"
       }
     ],
     "AUTH_REQUIRED": [
