@@ -1,8 +1,8 @@
 {
   "schema": "DCE_PROVENANCE_REFRESH_PLAN_V4_REAL_SHARD_ARTIFACT_NAME",
-  "source_inbox_updated_at": "2026-11-28T13:08:04.353732+00:00",
-  "eligible_legacy_reviews": 115,
-  "selected": 7,
+  "source_inbox_updated_at": "2026-11-29T09:44:59.404708+00:00",
+  "eligible_legacy_reviews": 113,
+  "selected": 4,
   "release_count": 2,
   "release_tags": [
     "dce-harvest-44580039881",
@@ -43,17 +43,6 @@
       "portal": "IRELAND_ETENDERS"
     },
     {
-      "candidate_id": "MT-EPPS:14295087",
-      "dce_run_id": 45292950461,
-      "source_shard": 4,
-      "workflow_artifact_name": "dce-shard-4",
-      "release_tag": "dce-harvest-45292950461",
-      "archive_name": "candidate-MT-EPPS-14295087.tar.gz",
-      "spm_fit_band": "GOOD",
-      "score": 63,
-      "portal": "MALTA_EPPS"
-    },
-    {
       "candidate_id": "IE:9482380",
       "dce_run_id": 45292950461,
       "source_shard": 17,
@@ -63,28 +52,6 @@
       "spm_fit_band": "GOOD",
       "score": 57,
       "portal": "IRELAND_ETENDERS"
-    },
-    {
-      "candidate_id": "US-SAM:bb795f90af3945df81293f127b2f11cb",
-      "dce_run_id": 45292950461,
-      "source_shard": 5,
-      "workflow_artifact_name": "dce-shard-5",
-      "release_tag": "dce-harvest-45292950461",
-      "archive_name": "candidate-US-SAM-bb795f90af3945df81293f127b2f11cb.tar.gz",
-      "spm_fit_band": "GOOD",
-      "score": 51,
-      "portal": "US_SAM"
-    },
-    {
-      "candidate_id": "EE-RHR:162b9031-9e7d-4c67-a8fc-9d91e1e25358",
-      "dce_run_id": 45292950461,
-      "source_shard": 2,
-      "workflow_artifact_name": "dce-shard-2",
-      "release_tag": "dce-harvest-45292950461",
-      "archive_name": "candidate-EE-RHR-162b9031-9e7d-4c67-a8fc-9d91e1e25358.tar.gz",
-      "spm_fit_band": "GOOD",
-      "score": 47,
-      "portal": "EE_RHR"
     }
   ],
   "policy": "HOT/GOOD/MAYBE legacy evidence only. Exact dce-shard-<source_shard> workflow artifact is preferred because it contains the original worker output; immutable canonical release bundle is fallback. No procurement fact or verdict is changed."
