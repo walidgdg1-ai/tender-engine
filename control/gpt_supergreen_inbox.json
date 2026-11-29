@@ -1,6 +1,6 @@
 {
   "schema": "GPT_WEB_REVIEW_INBOX_V3_FAIR_SHARE",
-  "updated_at": "2026-11-29T09:34:49.911972+00:00",
+  "updated_at": "2026-11-29T09:39:08.969724+00:00",
   "latest_source_dce_run_id": 46247367996,
   "review_queue": [
     {
@@ -1480,8 +1480,6 @@
       "spm_post_dce_score": 65,
       "spm_fit_band": "HOT",
       "spm_fit_reasons": [
-        "web-design",
-        "graphic-design",
         "e-learning",
         "lms"
       ],
@@ -3260,7 +3258,6 @@
       "spm_fit_band": "GOOD",
       "spm_fit_reasons": [
         "e-learning",
-        "lms",
         "training-course"
       ],
       "spm_friction_signals": [],
@@ -3443,7 +3440,7 @@
       "gpt_priority_score": 63,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 44818697516,
         "shard": 0,
@@ -5207,6 +5204,60 @@
       "inbox_lane": "GPT_PRIORITY"
     },
     {
+      "candidate_id": "TED:766413-2026",
+      "title": "Ireland – IT services: consulting, software development, Internet and support – Tender No 20 SIEM-SOC Solution 2026",
+      "buyer": "The Irish Air Navigation Service",
+      "portal": "TED",
+      "notice_url": "https://ted.europa.eu/en/notice/-/detail/766413-2026",
+      "deadline": "2026-12-01T12:00:00+00:00",
+      "estimated_value": 550000.0,
+      "currency": "EUR",
+      "review_stage": "BUSINESS_GATES",
+      "gate_readiness": true,
+      "content_quality": "SUBSTANTIVE_DCE_PRESENT",
+      "deadline_resolved": false,
+      "deadline_authority_status": "DCE_AUTHORITATIVE_SUBMISSION_DATE_OVERRIDES_NOTICE_METADATA",
+      "evidence_gate_coverage": 13,
+      "priority_score": 89,
+      "spm_post_dce_score": 63,
+      "spm_fit_band": "GOOD",
+      "spm_fit_reasons": [
+        "software-development",
+        "it-services"
+      ],
+      "spm_friction_signals": [],
+      "source_dce_run_id": 46212227741,
+      "source_shard": 0,
+      "procedure_aliases": [
+        "ie_resource:9398674"
+      ],
+      "artifact_locator": {
+        "dce_run_id": 46212227741,
+        "shard": 0,
+        "candidate_id": "TED:766413-2026",
+        "release_tag": "dce-harvest-46212227741"
+      },
+      "hot_ready_at": "2026-11-29T09:34:00.086496+00:00",
+      "review_lane": "SPM_PRIORITY",
+      "finalization_allowed": false,
+      "review_state": "PENDING_GPT_WEB",
+      "review_tick": false,
+      "review_key": "a98bfbbccec99cbfbd3c733f87619f51a808c006b69e09493eb9130c2fcf0ab4",
+      "recommended_gpt_action": "GPT_WEB_REVIEW_NOW",
+      "gpt_priority_score": 63,
+      "upstream_signal": "DCE_REVIEW_READY",
+      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
+      "inbox_live_source": "control/gpt_review_hot.json",
+      "evidence_locator": {
+        "dce_run_id": 46212227741,
+        "shard": 0,
+        "candidate_id": "TED:766413-2026",
+        "release_tag": "dce-harvest-46212227741"
+      },
+      "upstream_review_lane": "SPM_PRIORITY",
+      "inbox_lane": "GPT_PRIORITY"
+    },
+    {
       "candidate_id": "TED:797539-2026",
       "title": "Germany – Business intelligence software development services – Business Intelligence (BI) und Corporate Planning Management (CPM) Software",
       "buyer": "Dachgesellschaft Bauvorhaben Hochschulmedizin Niedersachsen mbH (DBHN)",
@@ -5225,8 +5276,7 @@
       "spm_post_dce_score": 63,
       "spm_fit_band": "GOOD",
       "spm_fit_reasons": [
-        "software-development",
-        "workshop"
+        "software-development"
       ],
       "spm_friction_signals": [],
       "source_dce_run_id": 46147163873,
@@ -5259,58 +5309,6 @@
       "inbox_lane": "GPT_PRIORITY"
     },
     {
-      "candidate_id": "TED:766413-2026",
-      "title": "Ireland – IT services: consulting, software development, Internet and support – Tender No 20 SIEM-SOC Solution 2026",
-      "buyer": "The Irish Air Navigation Service",
-      "portal": "TED",
-      "notice_url": "https://ted.europa.eu/en/notice/-/detail/766413-2026",
-      "deadline": "2026-12-01T12:00:00+00:00",
-      "estimated_value": 550000.0,
-      "currency": "EUR",
-      "review_stage": "BUSINESS_GATES",
-      "gate_readiness": true,
-      "content_quality": "SUBSTANTIVE_DCE_PRESENT",
-      "deadline_resolved": false,
-      "deadline_authority_status": "DCE_AUTHORITATIVE_SUBMISSION_DATE_OVERRIDES_NOTICE_METADATA",
-      "evidence_gate_coverage": 13,
-      "priority_score": 89,
-      "spm_post_dce_score": 63,
-      "spm_fit_band": "GOOD",
-      "spm_fit_reasons": [
-        "software-development",
-        "it-services"
-      ],
-      "spm_friction_signals": [],
-      "source_dce_run_id": 46147163873,
-      "source_shard": 14,
-      "procedure_aliases": [],
-      "artifact_locator": {
-        "dce_run_id": 46147163873,
-        "shard": 14,
-        "candidate_id": "TED:766413-2026",
-        "release_tag": "dce-harvest-46147163873"
-      },
-      "hot_ready_at": "2026-11-28T13:05:19.968542+00:00",
-      "review_lane": "SPM_PRIORITY",
-      "finalization_allowed": false,
-      "review_state": "PENDING_GPT_WEB",
-      "review_tick": false,
-      "review_key": "11dd44aff25079ce74edc38e80c31fe43f1ef0e75bbd7ce8d291f4e4825bf7d6",
-      "recommended_gpt_action": "GPT_WEB_REVIEW_NOW",
-      "gpt_priority_score": 63,
-      "upstream_signal": "DCE_REVIEW_READY",
-      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "existing_inbox",
-      "evidence_locator": {
-        "dce_run_id": 46147163873,
-        "shard": 14,
-        "candidate_id": "TED:766413-2026",
-        "release_tag": "dce-harvest-46147163873"
-      },
-      "upstream_review_lane": "SPM_PRIORITY",
-      "inbox_lane": "GPT_PRIORITY"
-    },
-    {
       "candidate_id": "TED:757551-2026",
       "title": "Germany – Business intelligence software development services – Business Intelligence (BI) Software",
       "buyer": "Dachgesellschaft Bauvorhaben Hochschulmedizin Niedersachsen mbH (DBHN)",
@@ -5329,8 +5327,7 @@
       "spm_post_dce_score": 63,
       "spm_fit_band": "GOOD",
       "spm_fit_reasons": [
-        "software-development",
-        "workshop"
+        "software-development"
       ],
       "spm_friction_signals": [],
       "source_dce_run_id": 46077507972,
@@ -5666,7 +5663,7 @@
       "gpt_priority_score": 62,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32375581606,
         "shard": 0,
@@ -5821,7 +5818,7 @@
       "gpt_priority_score": 61,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 45536973206,
         "shard": 43,
@@ -5873,7 +5870,7 @@
       "gpt_priority_score": 60,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 45008910866,
         "shard": 4,
@@ -5924,7 +5921,7 @@
       "gpt_priority_score": 60,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32262216923,
         "shard": 34,
@@ -5977,7 +5974,7 @@
       "gpt_priority_score": 58,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46077507972,
         "shard": 18,
@@ -6021,7 +6018,7 @@
         "release_tag": "dce-harvest-45292950461"
       },
       "hot_ready_at": "2026-11-27T04:28:26.580924+00:00",
-      "review_lane": "SPM_PRIORITY",
+      "review_lane": "EXPLORATION",
       "finalization_allowed": false,
       "review_state": "PENDING_GPT_WEB",
       "review_tick": false,
@@ -6037,7 +6034,7 @@
         "candidate_id": "IE:9482380",
         "release_tag": "dce-harvest-45292950461"
       },
-      "upstream_review_lane": "SPM_PRIORITY",
+      "upstream_review_lane": "EXPLORATION",
       "inbox_lane": "GPT_PRIORITY"
     },
     {
@@ -7325,7 +7322,7 @@
       "gpt_priority_score": 53,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46247367996,
         "shard": 1,
@@ -14292,7 +14289,7 @@
       "gpt_priority_score": 45,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46247367996,
         "shard": 5,
@@ -14396,7 +14393,7 @@
       "gpt_priority_score": 45,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46247367996,
         "shard": 5,
@@ -14450,7 +14447,7 @@
       "gpt_priority_score": 45,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46247367996,
         "shard": 1,
@@ -15559,7 +15556,7 @@
         "release_tag": "dce-harvest-46147163873"
       },
       "hot_ready_at": "2026-11-29T09:33:59.774710+00:00",
-      "review_lane": "SPM_PRIORITY",
+      "review_lane": "EXPLORATION",
       "finalization_allowed": false,
       "review_state": "PENDING_GPT_WEB",
       "review_tick": false,
@@ -15575,7 +15572,7 @@
         "candidate_id": "MT-EPPS:14280639",
         "release_tag": "dce-harvest-46147163873"
       },
-      "upstream_review_lane": "SPM_PRIORITY",
+      "upstream_review_lane": "EXPLORATION",
       "inbox_lane": "GPT_PRIORITY"
     },
     {
@@ -16376,7 +16373,7 @@
       "gpt_priority_score": 41,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46247367996,
         "shard": 3,
@@ -16798,7 +16795,7 @@
       "gpt_priority_score": 37,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 45536973206,
         "shard": 45,
@@ -16851,7 +16848,7 @@
       "gpt_priority_score": 37,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 45536973206,
         "shard": 44,
@@ -16902,7 +16899,7 @@
       "gpt_priority_score": 37,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32823707896,
         "shard": 4,
@@ -16957,7 +16954,7 @@
       "gpt_priority_score": 37,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46147163873,
         "shard": 1,
@@ -17008,7 +17005,7 @@
       "gpt_priority_score": 35,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32823707896,
         "shard": 3,
@@ -17059,7 +17056,7 @@
       "gpt_priority_score": 34,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32669365662,
         "shard": 0,
@@ -17110,7 +17107,7 @@
       "gpt_priority_score": 33,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32887258753,
         "shard": 0,
@@ -17162,7 +17159,7 @@
       "gpt_priority_score": 33,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32780541374,
         "shard": 2,
@@ -17213,7 +17210,7 @@
       "gpt_priority_score": 33,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32287943453,
         "shard": 34,
@@ -17266,7 +17263,7 @@
       "gpt_priority_score": 33,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46247367996,
         "shard": 1,
@@ -17317,7 +17314,7 @@
       "gpt_priority_score": 33,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32892813236,
         "shard": 0,
@@ -17368,7 +17365,7 @@
       "gpt_priority_score": 33,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32830196866,
         "shard": 0,
@@ -17419,7 +17416,7 @@
       "gpt_priority_score": 32,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32968066967,
         "shard": 0,
@@ -20271,7 +20268,7 @@
       "gpt_priority_score": 30,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46187767728,
         "shard": 9,
@@ -21478,7 +21475,7 @@
       "gpt_priority_score": 27,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32830196866,
         "shard": 3,
@@ -21529,7 +21526,7 @@
       "gpt_priority_score": 25,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 31916368034,
         "shard": 12,
@@ -21571,7 +21568,7 @@
         "release_tag": "dce-harvest-46147163873"
       },
       "hot_ready_at": "2026-11-29T09:33:59.855792+00:00",
-      "review_lane": "SPM_PRIORITY",
+      "review_lane": "EXPLORATION",
       "finalization_allowed": false,
       "review_state": "PENDING_GPT_WEB",
       "review_tick": false,
@@ -21587,7 +21584,7 @@
         "candidate_id": "MT-EPPS:14293329",
         "release_tag": "dce-harvest-46147163873"
       },
-      "upstream_review_lane": "SPM_PRIORITY",
+      "upstream_review_lane": "EXPLORATION",
       "inbox_lane": "GPT_PRIORITY"
     },
     {
@@ -21622,7 +21619,7 @@
         "release_tag": "dce-harvest-45613087434"
       },
       "hot_ready_at": "2026-11-28T13:07:09.838070+00:00",
-      "review_lane": "SPM_PRIORITY",
+      "review_lane": "EXPLORATION",
       "finalization_allowed": false,
       "review_state": "PENDING_GPT_WEB",
       "review_tick": false,
@@ -21638,7 +21635,7 @@
         "candidate_id": "MT-EPPS:14291107",
         "release_tag": "dce-harvest-45613087434"
       },
-      "upstream_review_lane": "SPM_PRIORITY",
+      "upstream_review_lane": "EXPLORATION",
       "inbox_lane": "GPT_PRIORITY"
     },
     {
@@ -21673,7 +21670,7 @@
         "release_tag": "dce-harvest-43857430460"
       },
       "hot_ready_at": "2026-11-19T09:08:17.410766+00:00",
-      "review_lane": "SPM_PRIORITY",
+      "review_lane": "EXPLORATION",
       "finalization_allowed": false,
       "review_state": "PENDING_GPT_WEB",
       "review_tick": false,
@@ -21689,7 +21686,7 @@
         "candidate_id": "MT-EPPS:14052512",
         "release_tag": "dce-harvest-43857430460"
       },
-      "upstream_review_lane": "SPM_PRIORITY",
+      "upstream_review_lane": "EXPLORATION",
       "inbox_lane": "GPT_PRIORITY"
     },
     {
@@ -21724,7 +21721,7 @@
         "release_tag": "dce-harvest-39804643657"
       },
       "hot_ready_at": "2026-10-24T05:07:51.192989+00:00",
-      "review_lane": "SPM_PRIORITY",
+      "review_lane": "EXPLORATION",
       "finalization_allowed": false,
       "review_state": "PENDING_GPT_WEB",
       "review_tick": false,
@@ -21740,7 +21737,7 @@
         "candidate_id": "MT-EPPS:14023555",
         "release_tag": "dce-harvest-39804643657"
       },
-      "upstream_review_lane": "SPM_PRIORITY",
+      "upstream_review_lane": "EXPLORATION",
       "inbox_lane": "GPT_PRIORITY"
     },
     {
@@ -21784,7 +21781,7 @@
       "gpt_priority_score": 23,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32490836570,
         "shard": 1,
@@ -21835,7 +21832,7 @@
       "gpt_priority_score": 23,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46212227741,
         "shard": 14,
@@ -21886,7 +21883,7 @@
       "gpt_priority_score": 23,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46187767728,
         "shard": 4,
@@ -21935,7 +21932,7 @@
       "gpt_priority_score": 23,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 45078789781,
         "shard": 4,
@@ -21986,7 +21983,7 @@
       "gpt_priority_score": 23,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 43587519255,
         "shard": 9,
@@ -22086,7 +22083,7 @@
       "gpt_priority_score": 23,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32803409567,
         "shard": 0,
@@ -23156,7 +23153,7 @@
       "gpt_priority_score": 22,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32232147845,
         "shard": 5,
@@ -23207,7 +23204,7 @@
       "gpt_priority_score": 22,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 31971593105,
         "shard": 11,
@@ -23309,7 +23306,7 @@
       "gpt_priority_score": 22,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 43587519255,
         "shard": 9,
@@ -23358,7 +23355,7 @@
       "gpt_priority_score": 22,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32232147845,
         "shard": 11,
@@ -23409,7 +23406,7 @@
       "gpt_priority_score": 22,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32012976398,
         "shard": 13,
@@ -23460,7 +23457,7 @@
       "gpt_priority_score": 22,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 31981756062,
         "shard": 7,
@@ -23511,7 +23508,7 @@
       "gpt_priority_score": 22,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 45751318696,
         "shard": 3,
@@ -23562,7 +23559,7 @@
       "gpt_priority_score": 21,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 45536973206,
         "shard": 43,
@@ -23662,7 +23659,7 @@
       "gpt_priority_score": 21,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46212227741,
         "shard": 14,
@@ -23711,7 +23708,7 @@
       "gpt_priority_score": 21,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 45613087434,
         "shard": 13,
@@ -23760,7 +23757,7 @@
       "gpt_priority_score": 21,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 45536973206,
         "shard": 10,
@@ -23811,7 +23808,7 @@
       "gpt_priority_score": 21,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32492211508,
         "shard": 1,
@@ -23862,7 +23859,7 @@
       "gpt_priority_score": 21,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32491466875,
         "shard": 1,
@@ -23913,7 +23910,7 @@
       "gpt_priority_score": 21,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32490836570,
         "shard": 1,
@@ -23964,7 +23961,7 @@
       "gpt_priority_score": 21,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32245477480,
         "shard": 3,
@@ -24015,7 +24012,7 @@
       "gpt_priority_score": 20,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46187767728,
         "shard": 8,
@@ -24024,59 +24021,6 @@
       },
       "upstream_review_lane": "SPM_PRIORITY",
       "inbox_lane": "GPT_PRIORITY"
-    },
-    {
-      "candidate_id": "US-SAM:30115ed550d34a278f1477cda61e16b1",
-      "title": "Flight System Team Systems Integration and Technical Expertise",
-      "buyer": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION",
-      "portal": "US_SAM",
-      "notice_url": "https://sam.gov/opp/30115ed550d34a278f1477cda61e16b1/view",
-      "deadline": "2026-12-07T16:00:00+00:00",
-      "estimated_value": null,
-      "currency": null,
-      "review_stage": "DCE_AUTHENTICITY",
-      "gate_readiness": false,
-      "content_quality": "UNKNOWN_RETRIEVED_DOCUMENT",
-      "deadline_resolved": false,
-      "deadline_authority_status": "MISSING",
-      "evidence_gate_coverage": 0,
-      "priority_score": 86,
-      "spm_post_dce_score": 46,
-      "spm_fit_band": "GOOD",
-      "spm_fit_reasons": [
-        "systems-integration"
-      ],
-      "spm_friction_signals": [],
-      "source_dce_run_id": 46247367996,
-      "source_shard": 5,
-      "procedure_aliases": [
-        "sam_opp:30115ed550d34a278f1477cda61e16b1"
-      ],
-      "artifact_locator": {
-        "dce_run_id": 46247367996,
-        "shard": 5,
-        "candidate_id": "US-SAM:30115ed550d34a278f1477cda61e16b1",
-        "release_tag": "dce-harvest-46247367996"
-      },
-      "hot_ready_at": "2026-11-29T09:34:00.269502+00:00",
-      "review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "finalization_allowed": false,
-      "review_state": "PENDING_GPT_WEB",
-      "review_tick": false,
-      "review_key": "83593fe7df02e827bca3d034b13edaadcc537bc72ad9932891a9234888047e9f",
-      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
-      "gpt_priority_score": 46,
-      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
-      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
-      "evidence_locator": {
-        "dce_run_id": 46247367996,
-        "shard": 5,
-        "candidate_id": "US-SAM:30115ed550d34a278f1477cda61e16b1",
-        "release_tag": "dce-harvest-46247367996"
-      },
-      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
     },
     {
       "candidate_id": "DE-DOE:93503885-9bed-4b3b-bf52-1fe9917eeb06:01",
@@ -24117,7 +24061,7 @@
       "gpt_priority_score": 10,
       "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 33783853424,
         "shard": 14,
@@ -24421,7 +24365,7 @@
       "gpt_priority_score": 12,
       "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32363822696,
         "shard": 0,
@@ -24781,7 +24725,7 @@
       "gpt_priority_score": 7,
       "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32276950674,
         "shard": 5,
@@ -24834,12 +24778,261 @@
       "gpt_priority_score": 55,
       "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46247367996,
         "shard": 14,
         "candidate_id": "TED:765706-2026",
         "release_tag": "dce-harvest-46247367996"
+      },
+      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
+    },
+    {
+      "candidate_id": "US-SAM:30115ed550d34a278f1477cda61e16b1",
+      "title": "Flight System Team Systems Integration and Technical Expertise",
+      "buyer": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION",
+      "portal": "US_SAM",
+      "notice_url": "https://sam.gov/opp/30115ed550d34a278f1477cda61e16b1/view",
+      "deadline": "2026-12-07T16:00:00+00:00",
+      "estimated_value": null,
+      "currency": null,
+      "review_stage": "DCE_AUTHENTICITY",
+      "gate_readiness": false,
+      "content_quality": "UNKNOWN_RETRIEVED_DOCUMENT",
+      "deadline_resolved": false,
+      "deadline_authority_status": "MISSING",
+      "evidence_gate_coverage": 0,
+      "priority_score": 86,
+      "spm_post_dce_score": 46,
+      "spm_fit_band": "GOOD",
+      "spm_fit_reasons": [
+        "systems-integration"
+      ],
+      "spm_friction_signals": [],
+      "source_dce_run_id": 46247367996,
+      "source_shard": 5,
+      "procedure_aliases": [
+        "sam_opp:30115ed550d34a278f1477cda61e16b1"
+      ],
+      "artifact_locator": {
+        "dce_run_id": 46247367996,
+        "shard": 5,
+        "candidate_id": "US-SAM:30115ed550d34a278f1477cda61e16b1",
+        "release_tag": "dce-harvest-46247367996"
+      },
+      "hot_ready_at": "2026-11-29T09:34:00.269502+00:00",
+      "review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "finalization_allowed": false,
+      "review_state": "PENDING_GPT_WEB",
+      "review_tick": false,
+      "review_key": "83593fe7df02e827bca3d034b13edaadcc537bc72ad9932891a9234888047e9f",
+      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
+      "gpt_priority_score": 46,
+      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
+      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
+      "inbox_live_source": "existing_inbox",
+      "evidence_locator": {
+        "dce_run_id": 46247367996,
+        "shard": 5,
+        "candidate_id": "US-SAM:30115ed550d34a278f1477cda61e16b1",
+        "release_tag": "dce-harvest-46247367996"
+      },
+      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
+    },
+    {
+      "candidate_id": "CA:EN578-24ISC4/100",
+      "title": "Artificial Intelligence (AI) decision-making process visibility, traceability and compliance governance",
+      "buyer": null,
+      "portal": "CA_CANADABUYS",
+      "notice_url": null,
+      "deadline": "2026-12-08T14:00:00+00:00",
+      "estimated_value": null,
+      "currency": "CAD",
+      "review_stage": "DCE_AUTHENTICITY",
+      "gate_readiness": false,
+      "content_quality": "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED",
+      "deadline_resolved": false,
+      "deadline_authority_status": "MISSING",
+      "evidence_gate_coverage": 14,
+      "priority_score": 82,
+      "spm_post_dce_score": 22,
+      "spm_fit_band": "MAYBE",
+      "spm_fit_reasons": [],
+      "spm_friction_signals": [],
+      "source_dce_run_id": 45613087434,
+      "source_shard": 6,
+      "procedure_aliases": [],
+      "artifact_locator": {
+        "dce_run_id": 45613087434,
+        "shard": 6,
+        "candidate_id": "CA:EN578-24ISC4/100",
+        "release_tag": "dce-harvest-45613087434"
+      },
+      "hot_ready_at": "2026-11-28T13:07:09.827438+00:00",
+      "review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "finalization_allowed": false,
+      "review_state": "PENDING_GPT_WEB",
+      "review_tick": false,
+      "review_key": "5c1e18f1823ddf55d0e11cc9679be894acb5afa867ad0121ed2cb7a38eec12dd",
+      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
+      "gpt_priority_score": 22,
+      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
+      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
+      "inbox_live_source": "existing_inbox",
+      "evidence_locator": {
+        "dce_run_id": 45613087434,
+        "shard": 6,
+        "candidate_id": "CA:EN578-24ISC4/100",
+        "release_tag": "dce-harvest-45613087434"
+      },
+      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
+    },
+    {
+      "candidate_id": "EE-RHR:14d84008-42b3-422a-b60e-6ffd259c08b2",
+      "title": "Aravete keskkonnajaama projekteerimis- ja ehitustööd",
+      "buyer": "Järva Vallavalitsus",
+      "portal": "EE_RHR",
+      "notice_url": "https://riigihanked.riik.ee/rhr-web/#/procurement/10676706/general-info",
+      "deadline": null,
+      "estimated_value": null,
+      "currency": null,
+      "review_stage": "DCE_AUTHENTICITY",
+      "gate_readiness": false,
+      "content_quality": "UNKNOWN_RETRIEVED_DOCUMENT",
+      "deadline_resolved": false,
+      "deadline_authority_status": "MISSING",
+      "evidence_gate_coverage": 9,
+      "priority_score": 51,
+      "spm_post_dce_score": 15,
+      "spm_fit_band": "LOW",
+      "spm_fit_reasons": [],
+      "spm_friction_signals": [],
+      "source_dce_run_id": 32090536692,
+      "source_shard": 9,
+      "procedure_aliases": [],
+      "artifact_locator": {
+        "dce_run_id": 32090536692,
+        "shard": 9,
+        "candidate_id": "EE-RHR:14d84008-42b3-422a-b60e-6ffd259c08b2",
+        "release_tag": "dce-harvest-32090536692"
+      },
+      "hot_ready_at": "2026-08-24T22:51:16.595275+00:00",
+      "review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "finalization_allowed": false,
+      "review_state": "PENDING_GPT_WEB",
+      "review_tick": false,
+      "review_key": "503e2f4d7e8177e680bb189ea876586f4173a3426bc1061c53be12722cffbaa0",
+      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
+      "gpt_priority_score": 15,
+      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
+      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
+      "inbox_live_source": "existing_inbox",
+      "evidence_locator": {
+        "dce_run_id": 32090536692,
+        "shard": 9,
+        "candidate_id": "EE-RHR:14d84008-42b3-422a-b60e-6ffd259c08b2",
+        "release_tag": "dce-harvest-32090536692"
+      },
+      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
+    },
+    {
+      "candidate_id": "LV-IUB:473",
+      "title": "Jauna šķeldas katla ar aprīkojumu uzstādīšana un palaišana.",
+      "buyer": null,
+      "portal": "LV_IUB",
+      "notice_url": "https://www.eis.gov.lv/EKEIS/Procurement/Edit/179901",
+      "deadline": null,
+      "estimated_value": null,
+      "currency": "EUR",
+      "review_stage": "DCE_AUTHENTICITY",
+      "gate_readiness": false,
+      "content_quality": "UNKNOWN_RETRIEVED_DOCUMENT",
+      "deadline_resolved": false,
+      "deadline_authority_status": "MISSING",
+      "evidence_gate_coverage": 0,
+      "priority_score": 33,
+      "spm_post_dce_score": 4,
+      "spm_fit_band": "LOW",
+      "spm_fit_reasons": [],
+      "spm_friction_signals": [],
+      "source_dce_run_id": 32121936886,
+      "source_shard": 15,
+      "procedure_aliases": [],
+      "artifact_locator": {
+        "dce_run_id": 32121936886,
+        "shard": 15,
+        "candidate_id": "LV-IUB:473",
+        "release_tag": "dce-harvest-32121936886"
+      },
+      "hot_ready_at": "2026-08-24T22:51:18.143479+00:00",
+      "review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "finalization_allowed": false,
+      "review_state": "PENDING_GPT_WEB",
+      "review_tick": false,
+      "review_key": "bd2e432513892de4a882ae8331e3e041abdd77119890881e6c6b77b5c7ceecdf",
+      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
+      "gpt_priority_score": 4,
+      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
+      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
+      "inbox_live_source": "existing_inbox",
+      "evidence_locator": {
+        "dce_run_id": 32121936886,
+        "shard": 15,
+        "candidate_id": "LV-IUB:473",
+        "release_tag": "dce-harvest-32121936886"
+      },
+      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
+    },
+    {
+      "candidate_id": "PL-BZP:08df44bf-51af-60f9-c1c5-d5000194460f",
+      "title": "Dostawa albumów o przyrodzie Magurskiego Parku Narodowego i Użańskiego Parku Narodowego",
+      "buyer": "Magurski Park Narodowy",
+      "portal": "PL_EZAMOWIENIA",
+      "notice_url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df44bf-51af-60f9-c1c5-d5000194460f",
+      "deadline": "2026-11-30T11:00:00+00:00",
+      "estimated_value": null,
+      "currency": null,
+      "review_stage": "DCE_AUTHENTICITY",
+      "gate_readiness": false,
+      "content_quality": "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED",
+      "deadline_resolved": false,
+      "deadline_authority_status": "MISSING",
+      "evidence_gate_coverage": 2,
+      "priority_score": 89,
+      "spm_post_dce_score": 13,
+      "spm_fit_band": "LOW",
+      "spm_fit_reasons": [],
+      "spm_friction_signals": [],
+      "source_dce_run_id": 45008910866,
+      "source_shard": 8,
+      "procedure_aliases": [],
+      "artifact_locator": {
+        "dce_run_id": 45008910866,
+        "shard": 8,
+        "candidate_id": "PL-BZP:08df44bf-51af-60f9-c1c5-d5000194460f",
+        "release_tag": "dce-harvest-45008910866"
+      },
+      "hot_ready_at": "2026-11-25T12:33:04.708380+00:00",
+      "review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "finalization_allowed": false,
+      "review_state": "PENDING_GPT_WEB",
+      "review_tick": false,
+      "review_key": "4b6f0cd1375e82a75f571e7e53e4e4b4893b54a28d62f3076dbb97108943282e",
+      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
+      "gpt_priority_score": 13,
+      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
+      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
+      "inbox_live_source": "existing_inbox",
+      "evidence_locator": {
+        "dce_run_id": 45008910866,
+        "shard": 8,
+        "candidate_id": "PL-BZP:08df44bf-51af-60f9-c1c5-d5000194460f",
+        "release_tag": "dce-harvest-45008910866"
       },
       "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
       "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
@@ -24883,7 +25076,7 @@
       "gpt_priority_score": 12,
       "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32046506625,
         "shard": 14,
@@ -25648,253 +25841,6 @@
       "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
     },
     {
-      "candidate_id": "CA:EN578-24ISC4/100",
-      "title": "Artificial Intelligence (AI) decision-making process visibility, traceability and compliance governance",
-      "buyer": null,
-      "portal": "CA_CANADABUYS",
-      "notice_url": null,
-      "deadline": "2026-12-08T14:00:00+00:00",
-      "estimated_value": null,
-      "currency": "CAD",
-      "review_stage": "DCE_AUTHENTICITY",
-      "gate_readiness": false,
-      "content_quality": "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED",
-      "deadline_resolved": false,
-      "deadline_authority_status": "MISSING",
-      "evidence_gate_coverage": 14,
-      "priority_score": 82,
-      "spm_post_dce_score": 22,
-      "spm_fit_band": "MAYBE",
-      "spm_fit_reasons": [],
-      "spm_friction_signals": [],
-      "source_dce_run_id": 45613087434,
-      "source_shard": 6,
-      "procedure_aliases": [],
-      "artifact_locator": {
-        "dce_run_id": 45613087434,
-        "shard": 6,
-        "candidate_id": "CA:EN578-24ISC4/100",
-        "release_tag": "dce-harvest-45613087434"
-      },
-      "hot_ready_at": "2026-11-28T13:07:09.827438+00:00",
-      "review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "finalization_allowed": false,
-      "review_state": "PENDING_GPT_WEB",
-      "review_tick": false,
-      "review_key": "5c1e18f1823ddf55d0e11cc9679be894acb5afa867ad0121ed2cb7a38eec12dd",
-      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
-      "gpt_priority_score": 22,
-      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
-      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
-      "evidence_locator": {
-        "dce_run_id": 45613087434,
-        "shard": 6,
-        "candidate_id": "CA:EN578-24ISC4/100",
-        "release_tag": "dce-harvest-45613087434"
-      },
-      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
-    },
-    {
-      "candidate_id": "EE-RHR:14d84008-42b3-422a-b60e-6ffd259c08b2",
-      "title": "Aravete keskkonnajaama projekteerimis- ja ehitustööd",
-      "buyer": "Järva Vallavalitsus",
-      "portal": "EE_RHR",
-      "notice_url": "https://riigihanked.riik.ee/rhr-web/#/procurement/10676706/general-info",
-      "deadline": null,
-      "estimated_value": null,
-      "currency": null,
-      "review_stage": "DCE_AUTHENTICITY",
-      "gate_readiness": false,
-      "content_quality": "UNKNOWN_RETRIEVED_DOCUMENT",
-      "deadline_resolved": false,
-      "deadline_authority_status": "MISSING",
-      "evidence_gate_coverage": 9,
-      "priority_score": 51,
-      "spm_post_dce_score": 15,
-      "spm_fit_band": "LOW",
-      "spm_fit_reasons": [],
-      "spm_friction_signals": [],
-      "source_dce_run_id": 32090536692,
-      "source_shard": 9,
-      "procedure_aliases": [],
-      "artifact_locator": {
-        "dce_run_id": 32090536692,
-        "shard": 9,
-        "candidate_id": "EE-RHR:14d84008-42b3-422a-b60e-6ffd259c08b2",
-        "release_tag": "dce-harvest-32090536692"
-      },
-      "hot_ready_at": "2026-08-24T22:51:16.595275+00:00",
-      "review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "finalization_allowed": false,
-      "review_state": "PENDING_GPT_WEB",
-      "review_tick": false,
-      "review_key": "503e2f4d7e8177e680bb189ea876586f4173a3426bc1061c53be12722cffbaa0",
-      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
-      "gpt_priority_score": 15,
-      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
-      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
-      "evidence_locator": {
-        "dce_run_id": 32090536692,
-        "shard": 9,
-        "candidate_id": "EE-RHR:14d84008-42b3-422a-b60e-6ffd259c08b2",
-        "release_tag": "dce-harvest-32090536692"
-      },
-      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
-    },
-    {
-      "candidate_id": "LV-IUB:473",
-      "title": "Jauna šķeldas katla ar aprīkojumu uzstādīšana un palaišana.",
-      "buyer": null,
-      "portal": "LV_IUB",
-      "notice_url": "https://www.eis.gov.lv/EKEIS/Procurement/Edit/179901",
-      "deadline": null,
-      "estimated_value": null,
-      "currency": "EUR",
-      "review_stage": "DCE_AUTHENTICITY",
-      "gate_readiness": false,
-      "content_quality": "UNKNOWN_RETRIEVED_DOCUMENT",
-      "deadline_resolved": false,
-      "deadline_authority_status": "MISSING",
-      "evidence_gate_coverage": 0,
-      "priority_score": 33,
-      "spm_post_dce_score": 4,
-      "spm_fit_band": "LOW",
-      "spm_fit_reasons": [],
-      "spm_friction_signals": [],
-      "source_dce_run_id": 32121936886,
-      "source_shard": 15,
-      "procedure_aliases": [],
-      "artifact_locator": {
-        "dce_run_id": 32121936886,
-        "shard": 15,
-        "candidate_id": "LV-IUB:473",
-        "release_tag": "dce-harvest-32121936886"
-      },
-      "hot_ready_at": "2026-08-24T22:51:18.143479+00:00",
-      "review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "finalization_allowed": false,
-      "review_state": "PENDING_GPT_WEB",
-      "review_tick": false,
-      "review_key": "bd2e432513892de4a882ae8331e3e041abdd77119890881e6c6b77b5c7ceecdf",
-      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
-      "gpt_priority_score": 4,
-      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
-      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
-      "evidence_locator": {
-        "dce_run_id": 32121936886,
-        "shard": 15,
-        "candidate_id": "LV-IUB:473",
-        "release_tag": "dce-harvest-32121936886"
-      },
-      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
-    },
-    {
-      "candidate_id": "PL-BZP:08df44bf-51af-60f9-c1c5-d5000194460f",
-      "title": "Dostawa albumów o przyrodzie Magurskiego Parku Narodowego i Użańskiego Parku Narodowego",
-      "buyer": "Magurski Park Narodowy",
-      "portal": "PL_EZAMOWIENIA",
-      "notice_url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df44bf-51af-60f9-c1c5-d5000194460f",
-      "deadline": "2026-11-30T11:00:00+00:00",
-      "estimated_value": null,
-      "currency": null,
-      "review_stage": "DCE_AUTHENTICITY",
-      "gate_readiness": false,
-      "content_quality": "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED",
-      "deadline_resolved": false,
-      "deadline_authority_status": "MISSING",
-      "evidence_gate_coverage": 2,
-      "priority_score": 89,
-      "spm_post_dce_score": 13,
-      "spm_fit_band": "LOW",
-      "spm_fit_reasons": [],
-      "spm_friction_signals": [],
-      "source_dce_run_id": 45008910866,
-      "source_shard": 8,
-      "procedure_aliases": [],
-      "artifact_locator": {
-        "dce_run_id": 45008910866,
-        "shard": 8,
-        "candidate_id": "PL-BZP:08df44bf-51af-60f9-c1c5-d5000194460f",
-        "release_tag": "dce-harvest-45008910866"
-      },
-      "hot_ready_at": "2026-11-25T12:33:04.708380+00:00",
-      "review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "finalization_allowed": false,
-      "review_state": "PENDING_GPT_WEB",
-      "review_tick": false,
-      "review_key": "4b6f0cd1375e82a75f571e7e53e4e4b4893b54a28d62f3076dbb97108943282e",
-      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
-      "gpt_priority_score": 13,
-      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
-      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
-      "evidence_locator": {
-        "dce_run_id": 45008910866,
-        "shard": 8,
-        "candidate_id": "PL-BZP:08df44bf-51af-60f9-c1c5-d5000194460f",
-        "release_tag": "dce-harvest-45008910866"
-      },
-      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
-    },
-    {
-      "candidate_id": "US-SAM:7bc1c9cd8e8a46969e37a1f65fac76c8",
-      "title": "TAILPIECE,UNION",
-      "buyer": "DEPT OF DEFENSE",
-      "portal": "US_SAM",
-      "notice_url": "https://sam.gov/opp/7bc1c9cd8e8a46969e37a1f65fac76c8/view",
-      "deadline": "2026-12-07T20:30:00+00:00",
-      "estimated_value": null,
-      "currency": null,
-      "review_stage": "DCE_AUTHENTICITY",
-      "gate_readiness": false,
-      "content_quality": "UNKNOWN_RETRIEVED_DOCUMENT",
-      "deadline_resolved": false,
-      "deadline_authority_status": "MISSING",
-      "evidence_gate_coverage": 0,
-      "priority_score": 89,
-      "spm_post_dce_score": 11,
-      "spm_fit_band": "LOW",
-      "spm_fit_reasons": [],
-      "spm_friction_signals": [],
-      "source_dce_run_id": 46247367996,
-      "source_shard": 9,
-      "procedure_aliases": [
-        "sam_opp:7bc1c9cd8e8a46969e37a1f65fac76c8"
-      ],
-      "artifact_locator": {
-        "dce_run_id": 46247367996,
-        "shard": 9,
-        "candidate_id": "US-SAM:7bc1c9cd8e8a46969e37a1f65fac76c8",
-        "release_tag": "dce-harvest-46247367996"
-      },
-      "hot_ready_at": "2026-11-29T09:32:51.456071+00:00",
-      "review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "finalization_allowed": false,
-      "review_state": "PENDING_GPT_WEB",
-      "review_tick": false,
-      "review_key": "631a8d09e7d3254b59d3f32209ec4c5b98ab852489ac722b69f0fee7c97aaa4e",
-      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
-      "gpt_priority_score": 11,
-      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
-      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "existing_inbox",
-      "evidence_locator": {
-        "dce_run_id": 46247367996,
-        "shard": 9,
-        "candidate_id": "US-SAM:7bc1c9cd8e8a46969e37a1f65fac76c8",
-        "release_tag": "dce-harvest-46247367996"
-      },
-      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
-    },
-    {
       "candidate_id": "DE-DOE:25699808:1",
       "title": "Elektroinstallation - Sanierung Sanitäranlagen und Umkleiden Waldhofbad, Waldhofstraße 4 in Wernigerode",
       "buyer": "Stadt Wernigerode",
@@ -25982,7 +25928,7 @@
       "gpt_priority_score": 15,
       "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32089273287,
         "shard": 18,
@@ -26031,7 +25977,7 @@
       "gpt_priority_score": 11,
       "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32457170077,
         "shard": 8,
@@ -26129,7 +26075,7 @@
       "gpt_priority_score": 7,
       "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32265660121,
         "shard": 4,
@@ -26181,12 +26127,63 @@
       "gpt_priority_score": 54,
       "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46187767728,
         "shard": 17,
         "candidate_id": "TED:792872-2026",
         "release_tag": "dce-harvest-46187767728"
+      },
+      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
+    },
+    {
+      "candidate_id": "US-SAM:7bc1c9cd8e8a46969e37a1f65fac76c8",
+      "title": "TAILPIECE,UNION",
+      "buyer": "DEPT OF DEFENSE",
+      "portal": "US_SAM",
+      "notice_url": "https://sam.gov/opp/7bc1c9cd8e8a46969e37a1f65fac76c8/view",
+      "deadline": "2026-12-07T20:30:00+00:00",
+      "estimated_value": null,
+      "currency": null,
+      "review_stage": "DCE_AUTHENTICITY",
+      "gate_readiness": false,
+      "content_quality": "UNKNOWN_RETRIEVED_DOCUMENT",
+      "deadline_resolved": false,
+      "deadline_authority_status": "MISSING",
+      "evidence_gate_coverage": 0,
+      "priority_score": 89,
+      "spm_post_dce_score": 11,
+      "spm_fit_band": "LOW",
+      "spm_fit_reasons": [],
+      "spm_friction_signals": [],
+      "source_dce_run_id": 46247367996,
+      "source_shard": 9,
+      "procedure_aliases": [
+        "sam_opp:7bc1c9cd8e8a46969e37a1f65fac76c8"
+      ],
+      "artifact_locator": {
+        "dce_run_id": 46247367996,
+        "shard": 9,
+        "candidate_id": "US-SAM:7bc1c9cd8e8a46969e37a1f65fac76c8",
+        "release_tag": "dce-harvest-46247367996"
+      },
+      "hot_ready_at": "2026-11-29T09:32:51.456071+00:00",
+      "review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "finalization_allowed": false,
+      "review_state": "PENDING_GPT_WEB",
+      "review_tick": false,
+      "review_key": "631a8d09e7d3254b59d3f32209ec4c5b98ab852489ac722b69f0fee7c97aaa4e",
+      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
+      "gpt_priority_score": 11,
+      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
+      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
+      "inbox_live_source": "existing_inbox",
+      "evidence_locator": {
+        "dce_run_id": 46247367996,
+        "shard": 9,
+        "candidate_id": "US-SAM:7bc1c9cd8e8a46969e37a1f65fac76c8",
+        "release_tag": "dce-harvest-46247367996"
       },
       "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
       "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
@@ -26230,7 +26227,7 @@
       "gpt_priority_score": 19,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32021740468,
         "shard": 18,
@@ -26279,7 +26276,7 @@
       "gpt_priority_score": 17,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32021740468,
         "shard": 21,
@@ -26328,7 +26325,7 @@
       "gpt_priority_score": 16,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32371311713,
         "shard": 0,
@@ -26377,7 +26374,7 @@
       "gpt_priority_score": 18,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 34695447769,
         "shard": 43,
@@ -26426,7 +26423,7 @@
       "gpt_priority_score": 15,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 44855126821,
         "shard": 17,
@@ -26475,7 +26472,7 @@
       "gpt_priority_score": 19,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32383561548,
         "shard": 0,
@@ -26526,7 +26523,7 @@
       "gpt_priority_score": 19,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32064225479,
         "shard": 1,
@@ -26575,7 +26572,7 @@
       "gpt_priority_score": 14,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46247367996,
         "shard": 3,
@@ -26624,7 +26621,7 @@
       "gpt_priority_score": 15,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32056472546,
         "shard": 8,
@@ -26675,7 +26672,7 @@
       "gpt_priority_score": 19,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32222879705,
         "shard": 8,
@@ -26724,7 +26721,7 @@
       "gpt_priority_score": 14,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32310906759,
         "shard": 7,
@@ -26773,7 +26770,7 @@
       "gpt_priority_score": 19,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 45939401404,
         "shard": 10,
@@ -26822,7 +26819,7 @@
       "gpt_priority_score": 14,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32481227683,
         "shard": 3,
@@ -27130,7 +27127,7 @@
       "gpt_priority_score": 14,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46147163873,
         "shard": 12,
@@ -27179,7 +27176,7 @@
       "gpt_priority_score": 19,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32372433989,
         "shard": 7,
@@ -27230,7 +27227,7 @@
       "gpt_priority_score": 19,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32064225479,
         "shard": 9,
@@ -27279,7 +27276,7 @@
       "gpt_priority_score": 11,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32012976398,
         "shard": 5,
@@ -29113,8 +29110,6 @@
       "spm_post_dce_score": 65,
       "spm_fit_band": "HOT",
       "spm_fit_reasons": [
-        "web-design",
-        "graphic-design",
         "e-learning",
         "lms"
       ],
@@ -30893,7 +30888,6 @@
       "spm_fit_band": "GOOD",
       "spm_fit_reasons": [
         "e-learning",
-        "lms",
         "training-course"
       ],
       "spm_friction_signals": [],
@@ -31076,7 +31070,7 @@
       "gpt_priority_score": 63,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 44818697516,
         "shard": 0,
@@ -32840,6 +32834,60 @@
       "inbox_lane": "GPT_PRIORITY"
     },
     {
+      "candidate_id": "TED:766413-2026",
+      "title": "Ireland – IT services: consulting, software development, Internet and support – Tender No 20 SIEM-SOC Solution 2026",
+      "buyer": "The Irish Air Navigation Service",
+      "portal": "TED",
+      "notice_url": "https://ted.europa.eu/en/notice/-/detail/766413-2026",
+      "deadline": "2026-12-01T12:00:00+00:00",
+      "estimated_value": 550000.0,
+      "currency": "EUR",
+      "review_stage": "BUSINESS_GATES",
+      "gate_readiness": true,
+      "content_quality": "SUBSTANTIVE_DCE_PRESENT",
+      "deadline_resolved": false,
+      "deadline_authority_status": "DCE_AUTHORITATIVE_SUBMISSION_DATE_OVERRIDES_NOTICE_METADATA",
+      "evidence_gate_coverage": 13,
+      "priority_score": 89,
+      "spm_post_dce_score": 63,
+      "spm_fit_band": "GOOD",
+      "spm_fit_reasons": [
+        "software-development",
+        "it-services"
+      ],
+      "spm_friction_signals": [],
+      "source_dce_run_id": 46212227741,
+      "source_shard": 0,
+      "procedure_aliases": [
+        "ie_resource:9398674"
+      ],
+      "artifact_locator": {
+        "dce_run_id": 46212227741,
+        "shard": 0,
+        "candidate_id": "TED:766413-2026",
+        "release_tag": "dce-harvest-46212227741"
+      },
+      "hot_ready_at": "2026-11-29T09:34:00.086496+00:00",
+      "review_lane": "SPM_PRIORITY",
+      "finalization_allowed": false,
+      "review_state": "PENDING_GPT_WEB",
+      "review_tick": false,
+      "review_key": "a98bfbbccec99cbfbd3c733f87619f51a808c006b69e09493eb9130c2fcf0ab4",
+      "recommended_gpt_action": "GPT_WEB_REVIEW_NOW",
+      "gpt_priority_score": 63,
+      "upstream_signal": "DCE_REVIEW_READY",
+      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
+      "inbox_live_source": "control/gpt_review_hot.json",
+      "evidence_locator": {
+        "dce_run_id": 46212227741,
+        "shard": 0,
+        "candidate_id": "TED:766413-2026",
+        "release_tag": "dce-harvest-46212227741"
+      },
+      "upstream_review_lane": "SPM_PRIORITY",
+      "inbox_lane": "GPT_PRIORITY"
+    },
+    {
       "candidate_id": "TED:797539-2026",
       "title": "Germany – Business intelligence software development services – Business Intelligence (BI) und Corporate Planning Management (CPM) Software",
       "buyer": "Dachgesellschaft Bauvorhaben Hochschulmedizin Niedersachsen mbH (DBHN)",
@@ -32858,8 +32906,7 @@
       "spm_post_dce_score": 63,
       "spm_fit_band": "GOOD",
       "spm_fit_reasons": [
-        "software-development",
-        "workshop"
+        "software-development"
       ],
       "spm_friction_signals": [],
       "source_dce_run_id": 46147163873,
@@ -32892,58 +32939,6 @@
       "inbox_lane": "GPT_PRIORITY"
     },
     {
-      "candidate_id": "TED:766413-2026",
-      "title": "Ireland – IT services: consulting, software development, Internet and support – Tender No 20 SIEM-SOC Solution 2026",
-      "buyer": "The Irish Air Navigation Service",
-      "portal": "TED",
-      "notice_url": "https://ted.europa.eu/en/notice/-/detail/766413-2026",
-      "deadline": "2026-12-01T12:00:00+00:00",
-      "estimated_value": 550000.0,
-      "currency": "EUR",
-      "review_stage": "BUSINESS_GATES",
-      "gate_readiness": true,
-      "content_quality": "SUBSTANTIVE_DCE_PRESENT",
-      "deadline_resolved": false,
-      "deadline_authority_status": "DCE_AUTHORITATIVE_SUBMISSION_DATE_OVERRIDES_NOTICE_METADATA",
-      "evidence_gate_coverage": 13,
-      "priority_score": 89,
-      "spm_post_dce_score": 63,
-      "spm_fit_band": "GOOD",
-      "spm_fit_reasons": [
-        "software-development",
-        "it-services"
-      ],
-      "spm_friction_signals": [],
-      "source_dce_run_id": 46147163873,
-      "source_shard": 14,
-      "procedure_aliases": [],
-      "artifact_locator": {
-        "dce_run_id": 46147163873,
-        "shard": 14,
-        "candidate_id": "TED:766413-2026",
-        "release_tag": "dce-harvest-46147163873"
-      },
-      "hot_ready_at": "2026-11-28T13:05:19.968542+00:00",
-      "review_lane": "SPM_PRIORITY",
-      "finalization_allowed": false,
-      "review_state": "PENDING_GPT_WEB",
-      "review_tick": false,
-      "review_key": "11dd44aff25079ce74edc38e80c31fe43f1ef0e75bbd7ce8d291f4e4825bf7d6",
-      "recommended_gpt_action": "GPT_WEB_REVIEW_NOW",
-      "gpt_priority_score": 63,
-      "upstream_signal": "DCE_REVIEW_READY",
-      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "existing_inbox",
-      "evidence_locator": {
-        "dce_run_id": 46147163873,
-        "shard": 14,
-        "candidate_id": "TED:766413-2026",
-        "release_tag": "dce-harvest-46147163873"
-      },
-      "upstream_review_lane": "SPM_PRIORITY",
-      "inbox_lane": "GPT_PRIORITY"
-    },
-    {
       "candidate_id": "TED:757551-2026",
       "title": "Germany – Business intelligence software development services – Business Intelligence (BI) Software",
       "buyer": "Dachgesellschaft Bauvorhaben Hochschulmedizin Niedersachsen mbH (DBHN)",
@@ -32962,8 +32957,7 @@
       "spm_post_dce_score": 63,
       "spm_fit_band": "GOOD",
       "spm_fit_reasons": [
-        "software-development",
-        "workshop"
+        "software-development"
       ],
       "spm_friction_signals": [],
       "source_dce_run_id": 46077507972,
@@ -33299,7 +33293,7 @@
       "gpt_priority_score": 62,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32375581606,
         "shard": 0,
@@ -33454,7 +33448,7 @@
       "gpt_priority_score": 61,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 45536973206,
         "shard": 43,
@@ -33506,7 +33500,7 @@
       "gpt_priority_score": 60,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 45008910866,
         "shard": 4,
@@ -33557,7 +33551,7 @@
       "gpt_priority_score": 60,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32262216923,
         "shard": 34,
@@ -33610,7 +33604,7 @@
       "gpt_priority_score": 58,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46077507972,
         "shard": 18,
@@ -33654,7 +33648,7 @@
         "release_tag": "dce-harvest-45292950461"
       },
       "hot_ready_at": "2026-11-27T04:28:26.580924+00:00",
-      "review_lane": "SPM_PRIORITY",
+      "review_lane": "EXPLORATION",
       "finalization_allowed": false,
       "review_state": "PENDING_GPT_WEB",
       "review_tick": false,
@@ -33670,7 +33664,7 @@
         "candidate_id": "IE:9482380",
         "release_tag": "dce-harvest-45292950461"
       },
-      "upstream_review_lane": "SPM_PRIORITY",
+      "upstream_review_lane": "EXPLORATION",
       "inbox_lane": "GPT_PRIORITY"
     },
     {
@@ -34958,7 +34952,7 @@
       "gpt_priority_score": 53,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46247367996,
         "shard": 1,
@@ -41925,7 +41919,7 @@
       "gpt_priority_score": 45,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46247367996,
         "shard": 5,
@@ -42029,7 +42023,7 @@
       "gpt_priority_score": 45,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46247367996,
         "shard": 5,
@@ -42083,7 +42077,7 @@
       "gpt_priority_score": 45,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46247367996,
         "shard": 1,
@@ -43192,7 +43186,7 @@
         "release_tag": "dce-harvest-46147163873"
       },
       "hot_ready_at": "2026-11-29T09:33:59.774710+00:00",
-      "review_lane": "SPM_PRIORITY",
+      "review_lane": "EXPLORATION",
       "finalization_allowed": false,
       "review_state": "PENDING_GPT_WEB",
       "review_tick": false,
@@ -43208,7 +43202,7 @@
         "candidate_id": "MT-EPPS:14280639",
         "release_tag": "dce-harvest-46147163873"
       },
-      "upstream_review_lane": "SPM_PRIORITY",
+      "upstream_review_lane": "EXPLORATION",
       "inbox_lane": "GPT_PRIORITY"
     },
     {
@@ -44009,7 +44003,7 @@
       "gpt_priority_score": 41,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46247367996,
         "shard": 3,
@@ -44431,7 +44425,7 @@
       "gpt_priority_score": 37,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 45536973206,
         "shard": 45,
@@ -44484,7 +44478,7 @@
       "gpt_priority_score": 37,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 45536973206,
         "shard": 44,
@@ -44535,7 +44529,7 @@
       "gpt_priority_score": 37,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32823707896,
         "shard": 4,
@@ -44590,7 +44584,7 @@
       "gpt_priority_score": 37,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46147163873,
         "shard": 1,
@@ -44641,7 +44635,7 @@
       "gpt_priority_score": 35,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32823707896,
         "shard": 3,
@@ -44692,7 +44686,7 @@
       "gpt_priority_score": 34,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32669365662,
         "shard": 0,
@@ -44743,7 +44737,7 @@
       "gpt_priority_score": 33,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32887258753,
         "shard": 0,
@@ -44795,7 +44789,7 @@
       "gpt_priority_score": 33,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32780541374,
         "shard": 2,
@@ -44846,7 +44840,7 @@
       "gpt_priority_score": 33,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32287943453,
         "shard": 34,
@@ -44899,7 +44893,7 @@
       "gpt_priority_score": 33,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46247367996,
         "shard": 1,
@@ -44950,7 +44944,7 @@
       "gpt_priority_score": 33,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32892813236,
         "shard": 0,
@@ -45001,7 +44995,7 @@
       "gpt_priority_score": 33,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32830196866,
         "shard": 0,
@@ -45052,7 +45046,7 @@
       "gpt_priority_score": 32,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32968066967,
         "shard": 0,
@@ -47904,7 +47898,7 @@
       "gpt_priority_score": 30,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46187767728,
         "shard": 9,
@@ -49111,7 +49105,7 @@
       "gpt_priority_score": 27,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32830196866,
         "shard": 3,
@@ -49162,7 +49156,7 @@
       "gpt_priority_score": 25,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 31916368034,
         "shard": 12,
@@ -49204,7 +49198,7 @@
         "release_tag": "dce-harvest-46147163873"
       },
       "hot_ready_at": "2026-11-29T09:33:59.855792+00:00",
-      "review_lane": "SPM_PRIORITY",
+      "review_lane": "EXPLORATION",
       "finalization_allowed": false,
       "review_state": "PENDING_GPT_WEB",
       "review_tick": false,
@@ -49220,7 +49214,7 @@
         "candidate_id": "MT-EPPS:14293329",
         "release_tag": "dce-harvest-46147163873"
       },
-      "upstream_review_lane": "SPM_PRIORITY",
+      "upstream_review_lane": "EXPLORATION",
       "inbox_lane": "GPT_PRIORITY"
     },
     {
@@ -49255,7 +49249,7 @@
         "release_tag": "dce-harvest-45613087434"
       },
       "hot_ready_at": "2026-11-28T13:07:09.838070+00:00",
-      "review_lane": "SPM_PRIORITY",
+      "review_lane": "EXPLORATION",
       "finalization_allowed": false,
       "review_state": "PENDING_GPT_WEB",
       "review_tick": false,
@@ -49271,7 +49265,7 @@
         "candidate_id": "MT-EPPS:14291107",
         "release_tag": "dce-harvest-45613087434"
       },
-      "upstream_review_lane": "SPM_PRIORITY",
+      "upstream_review_lane": "EXPLORATION",
       "inbox_lane": "GPT_PRIORITY"
     },
     {
@@ -49306,7 +49300,7 @@
         "release_tag": "dce-harvest-43857430460"
       },
       "hot_ready_at": "2026-11-19T09:08:17.410766+00:00",
-      "review_lane": "SPM_PRIORITY",
+      "review_lane": "EXPLORATION",
       "finalization_allowed": false,
       "review_state": "PENDING_GPT_WEB",
       "review_tick": false,
@@ -49322,7 +49316,7 @@
         "candidate_id": "MT-EPPS:14052512",
         "release_tag": "dce-harvest-43857430460"
       },
-      "upstream_review_lane": "SPM_PRIORITY",
+      "upstream_review_lane": "EXPLORATION",
       "inbox_lane": "GPT_PRIORITY"
     },
     {
@@ -49357,7 +49351,7 @@
         "release_tag": "dce-harvest-39804643657"
       },
       "hot_ready_at": "2026-10-24T05:07:51.192989+00:00",
-      "review_lane": "SPM_PRIORITY",
+      "review_lane": "EXPLORATION",
       "finalization_allowed": false,
       "review_state": "PENDING_GPT_WEB",
       "review_tick": false,
@@ -49373,7 +49367,7 @@
         "candidate_id": "MT-EPPS:14023555",
         "release_tag": "dce-harvest-39804643657"
       },
-      "upstream_review_lane": "SPM_PRIORITY",
+      "upstream_review_lane": "EXPLORATION",
       "inbox_lane": "GPT_PRIORITY"
     },
     {
@@ -49417,7 +49411,7 @@
       "gpt_priority_score": 23,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32490836570,
         "shard": 1,
@@ -49468,7 +49462,7 @@
       "gpt_priority_score": 23,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46212227741,
         "shard": 14,
@@ -49519,7 +49513,7 @@
       "gpt_priority_score": 23,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46187767728,
         "shard": 4,
@@ -49568,7 +49562,7 @@
       "gpt_priority_score": 23,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 45078789781,
         "shard": 4,
@@ -49619,7 +49613,7 @@
       "gpt_priority_score": 23,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 43587519255,
         "shard": 9,
@@ -49719,7 +49713,7 @@
       "gpt_priority_score": 23,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32803409567,
         "shard": 0,
@@ -50789,7 +50783,7 @@
       "gpt_priority_score": 22,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32232147845,
         "shard": 5,
@@ -50840,7 +50834,7 @@
       "gpt_priority_score": 22,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 31971593105,
         "shard": 11,
@@ -50942,7 +50936,7 @@
       "gpt_priority_score": 22,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 43587519255,
         "shard": 9,
@@ -50991,7 +50985,7 @@
       "gpt_priority_score": 22,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32232147845,
         "shard": 11,
@@ -51042,7 +51036,7 @@
       "gpt_priority_score": 22,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32012976398,
         "shard": 13,
@@ -51093,7 +51087,7 @@
       "gpt_priority_score": 22,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 31981756062,
         "shard": 7,
@@ -51144,7 +51138,7 @@
       "gpt_priority_score": 22,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 45751318696,
         "shard": 3,
@@ -51195,7 +51189,7 @@
       "gpt_priority_score": 21,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 45536973206,
         "shard": 43,
@@ -51295,7 +51289,7 @@
       "gpt_priority_score": 21,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46212227741,
         "shard": 14,
@@ -51344,7 +51338,7 @@
       "gpt_priority_score": 21,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 45613087434,
         "shard": 13,
@@ -51393,7 +51387,7 @@
       "gpt_priority_score": 21,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 45536973206,
         "shard": 10,
@@ -51444,7 +51438,7 @@
       "gpt_priority_score": 21,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32492211508,
         "shard": 1,
@@ -51495,7 +51489,7 @@
       "gpt_priority_score": 21,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32491466875,
         "shard": 1,
@@ -51546,7 +51540,7 @@
       "gpt_priority_score": 21,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32490836570,
         "shard": 1,
@@ -51597,7 +51591,7 @@
       "gpt_priority_score": 21,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32245477480,
         "shard": 3,
@@ -51648,7 +51642,7 @@
       "gpt_priority_score": 20,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46187767728,
         "shard": 8,
@@ -51657,59 +51651,6 @@
       },
       "upstream_review_lane": "SPM_PRIORITY",
       "inbox_lane": "GPT_PRIORITY"
-    },
-    {
-      "candidate_id": "US-SAM:30115ed550d34a278f1477cda61e16b1",
-      "title": "Flight System Team Systems Integration and Technical Expertise",
-      "buyer": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION",
-      "portal": "US_SAM",
-      "notice_url": "https://sam.gov/opp/30115ed550d34a278f1477cda61e16b1/view",
-      "deadline": "2026-12-07T16:00:00+00:00",
-      "estimated_value": null,
-      "currency": null,
-      "review_stage": "DCE_AUTHENTICITY",
-      "gate_readiness": false,
-      "content_quality": "UNKNOWN_RETRIEVED_DOCUMENT",
-      "deadline_resolved": false,
-      "deadline_authority_status": "MISSING",
-      "evidence_gate_coverage": 0,
-      "priority_score": 86,
-      "spm_post_dce_score": 46,
-      "spm_fit_band": "GOOD",
-      "spm_fit_reasons": [
-        "systems-integration"
-      ],
-      "spm_friction_signals": [],
-      "source_dce_run_id": 46247367996,
-      "source_shard": 5,
-      "procedure_aliases": [
-        "sam_opp:30115ed550d34a278f1477cda61e16b1"
-      ],
-      "artifact_locator": {
-        "dce_run_id": 46247367996,
-        "shard": 5,
-        "candidate_id": "US-SAM:30115ed550d34a278f1477cda61e16b1",
-        "release_tag": "dce-harvest-46247367996"
-      },
-      "hot_ready_at": "2026-11-29T09:34:00.269502+00:00",
-      "review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "finalization_allowed": false,
-      "review_state": "PENDING_GPT_WEB",
-      "review_tick": false,
-      "review_key": "83593fe7df02e827bca3d034b13edaadcc537bc72ad9932891a9234888047e9f",
-      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
-      "gpt_priority_score": 46,
-      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
-      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
-      "evidence_locator": {
-        "dce_run_id": 46247367996,
-        "shard": 5,
-        "candidate_id": "US-SAM:30115ed550d34a278f1477cda61e16b1",
-        "release_tag": "dce-harvest-46247367996"
-      },
-      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
     },
     {
       "candidate_id": "DE-DOE:93503885-9bed-4b3b-bf52-1fe9917eeb06:01",
@@ -51750,7 +51691,7 @@
       "gpt_priority_score": 10,
       "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 33783853424,
         "shard": 14,
@@ -52054,7 +51995,7 @@
       "gpt_priority_score": 12,
       "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32363822696,
         "shard": 0,
@@ -52414,7 +52355,7 @@
       "gpt_priority_score": 7,
       "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32276950674,
         "shard": 5,
@@ -52467,12 +52408,261 @@
       "gpt_priority_score": 55,
       "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46247367996,
         "shard": 14,
         "candidate_id": "TED:765706-2026",
         "release_tag": "dce-harvest-46247367996"
+      },
+      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
+    },
+    {
+      "candidate_id": "US-SAM:30115ed550d34a278f1477cda61e16b1",
+      "title": "Flight System Team Systems Integration and Technical Expertise",
+      "buyer": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION",
+      "portal": "US_SAM",
+      "notice_url": "https://sam.gov/opp/30115ed550d34a278f1477cda61e16b1/view",
+      "deadline": "2026-12-07T16:00:00+00:00",
+      "estimated_value": null,
+      "currency": null,
+      "review_stage": "DCE_AUTHENTICITY",
+      "gate_readiness": false,
+      "content_quality": "UNKNOWN_RETRIEVED_DOCUMENT",
+      "deadline_resolved": false,
+      "deadline_authority_status": "MISSING",
+      "evidence_gate_coverage": 0,
+      "priority_score": 86,
+      "spm_post_dce_score": 46,
+      "spm_fit_band": "GOOD",
+      "spm_fit_reasons": [
+        "systems-integration"
+      ],
+      "spm_friction_signals": [],
+      "source_dce_run_id": 46247367996,
+      "source_shard": 5,
+      "procedure_aliases": [
+        "sam_opp:30115ed550d34a278f1477cda61e16b1"
+      ],
+      "artifact_locator": {
+        "dce_run_id": 46247367996,
+        "shard": 5,
+        "candidate_id": "US-SAM:30115ed550d34a278f1477cda61e16b1",
+        "release_tag": "dce-harvest-46247367996"
+      },
+      "hot_ready_at": "2026-11-29T09:34:00.269502+00:00",
+      "review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "finalization_allowed": false,
+      "review_state": "PENDING_GPT_WEB",
+      "review_tick": false,
+      "review_key": "83593fe7df02e827bca3d034b13edaadcc537bc72ad9932891a9234888047e9f",
+      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
+      "gpt_priority_score": 46,
+      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
+      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
+      "inbox_live_source": "existing_inbox",
+      "evidence_locator": {
+        "dce_run_id": 46247367996,
+        "shard": 5,
+        "candidate_id": "US-SAM:30115ed550d34a278f1477cda61e16b1",
+        "release_tag": "dce-harvest-46247367996"
+      },
+      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
+    },
+    {
+      "candidate_id": "CA:EN578-24ISC4/100",
+      "title": "Artificial Intelligence (AI) decision-making process visibility, traceability and compliance governance",
+      "buyer": null,
+      "portal": "CA_CANADABUYS",
+      "notice_url": null,
+      "deadline": "2026-12-08T14:00:00+00:00",
+      "estimated_value": null,
+      "currency": "CAD",
+      "review_stage": "DCE_AUTHENTICITY",
+      "gate_readiness": false,
+      "content_quality": "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED",
+      "deadline_resolved": false,
+      "deadline_authority_status": "MISSING",
+      "evidence_gate_coverage": 14,
+      "priority_score": 82,
+      "spm_post_dce_score": 22,
+      "spm_fit_band": "MAYBE",
+      "spm_fit_reasons": [],
+      "spm_friction_signals": [],
+      "source_dce_run_id": 45613087434,
+      "source_shard": 6,
+      "procedure_aliases": [],
+      "artifact_locator": {
+        "dce_run_id": 45613087434,
+        "shard": 6,
+        "candidate_id": "CA:EN578-24ISC4/100",
+        "release_tag": "dce-harvest-45613087434"
+      },
+      "hot_ready_at": "2026-11-28T13:07:09.827438+00:00",
+      "review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "finalization_allowed": false,
+      "review_state": "PENDING_GPT_WEB",
+      "review_tick": false,
+      "review_key": "5c1e18f1823ddf55d0e11cc9679be894acb5afa867ad0121ed2cb7a38eec12dd",
+      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
+      "gpt_priority_score": 22,
+      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
+      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
+      "inbox_live_source": "existing_inbox",
+      "evidence_locator": {
+        "dce_run_id": 45613087434,
+        "shard": 6,
+        "candidate_id": "CA:EN578-24ISC4/100",
+        "release_tag": "dce-harvest-45613087434"
+      },
+      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
+    },
+    {
+      "candidate_id": "EE-RHR:14d84008-42b3-422a-b60e-6ffd259c08b2",
+      "title": "Aravete keskkonnajaama projekteerimis- ja ehitustööd",
+      "buyer": "Järva Vallavalitsus",
+      "portal": "EE_RHR",
+      "notice_url": "https://riigihanked.riik.ee/rhr-web/#/procurement/10676706/general-info",
+      "deadline": null,
+      "estimated_value": null,
+      "currency": null,
+      "review_stage": "DCE_AUTHENTICITY",
+      "gate_readiness": false,
+      "content_quality": "UNKNOWN_RETRIEVED_DOCUMENT",
+      "deadline_resolved": false,
+      "deadline_authority_status": "MISSING",
+      "evidence_gate_coverage": 9,
+      "priority_score": 51,
+      "spm_post_dce_score": 15,
+      "spm_fit_band": "LOW",
+      "spm_fit_reasons": [],
+      "spm_friction_signals": [],
+      "source_dce_run_id": 32090536692,
+      "source_shard": 9,
+      "procedure_aliases": [],
+      "artifact_locator": {
+        "dce_run_id": 32090536692,
+        "shard": 9,
+        "candidate_id": "EE-RHR:14d84008-42b3-422a-b60e-6ffd259c08b2",
+        "release_tag": "dce-harvest-32090536692"
+      },
+      "hot_ready_at": "2026-08-24T22:51:16.595275+00:00",
+      "review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "finalization_allowed": false,
+      "review_state": "PENDING_GPT_WEB",
+      "review_tick": false,
+      "review_key": "503e2f4d7e8177e680bb189ea876586f4173a3426bc1061c53be12722cffbaa0",
+      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
+      "gpt_priority_score": 15,
+      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
+      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
+      "inbox_live_source": "existing_inbox",
+      "evidence_locator": {
+        "dce_run_id": 32090536692,
+        "shard": 9,
+        "candidate_id": "EE-RHR:14d84008-42b3-422a-b60e-6ffd259c08b2",
+        "release_tag": "dce-harvest-32090536692"
+      },
+      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
+    },
+    {
+      "candidate_id": "LV-IUB:473",
+      "title": "Jauna šķeldas katla ar aprīkojumu uzstādīšana un palaišana.",
+      "buyer": null,
+      "portal": "LV_IUB",
+      "notice_url": "https://www.eis.gov.lv/EKEIS/Procurement/Edit/179901",
+      "deadline": null,
+      "estimated_value": null,
+      "currency": "EUR",
+      "review_stage": "DCE_AUTHENTICITY",
+      "gate_readiness": false,
+      "content_quality": "UNKNOWN_RETRIEVED_DOCUMENT",
+      "deadline_resolved": false,
+      "deadline_authority_status": "MISSING",
+      "evidence_gate_coverage": 0,
+      "priority_score": 33,
+      "spm_post_dce_score": 4,
+      "spm_fit_band": "LOW",
+      "spm_fit_reasons": [],
+      "spm_friction_signals": [],
+      "source_dce_run_id": 32121936886,
+      "source_shard": 15,
+      "procedure_aliases": [],
+      "artifact_locator": {
+        "dce_run_id": 32121936886,
+        "shard": 15,
+        "candidate_id": "LV-IUB:473",
+        "release_tag": "dce-harvest-32121936886"
+      },
+      "hot_ready_at": "2026-08-24T22:51:18.143479+00:00",
+      "review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "finalization_allowed": false,
+      "review_state": "PENDING_GPT_WEB",
+      "review_tick": false,
+      "review_key": "bd2e432513892de4a882ae8331e3e041abdd77119890881e6c6b77b5c7ceecdf",
+      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
+      "gpt_priority_score": 4,
+      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
+      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
+      "inbox_live_source": "existing_inbox",
+      "evidence_locator": {
+        "dce_run_id": 32121936886,
+        "shard": 15,
+        "candidate_id": "LV-IUB:473",
+        "release_tag": "dce-harvest-32121936886"
+      },
+      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
+    },
+    {
+      "candidate_id": "PL-BZP:08df44bf-51af-60f9-c1c5-d5000194460f",
+      "title": "Dostawa albumów o przyrodzie Magurskiego Parku Narodowego i Użańskiego Parku Narodowego",
+      "buyer": "Magurski Park Narodowy",
+      "portal": "PL_EZAMOWIENIA",
+      "notice_url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df44bf-51af-60f9-c1c5-d5000194460f",
+      "deadline": "2026-11-30T11:00:00+00:00",
+      "estimated_value": null,
+      "currency": null,
+      "review_stage": "DCE_AUTHENTICITY",
+      "gate_readiness": false,
+      "content_quality": "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED",
+      "deadline_resolved": false,
+      "deadline_authority_status": "MISSING",
+      "evidence_gate_coverage": 2,
+      "priority_score": 89,
+      "spm_post_dce_score": 13,
+      "spm_fit_band": "LOW",
+      "spm_fit_reasons": [],
+      "spm_friction_signals": [],
+      "source_dce_run_id": 45008910866,
+      "source_shard": 8,
+      "procedure_aliases": [],
+      "artifact_locator": {
+        "dce_run_id": 45008910866,
+        "shard": 8,
+        "candidate_id": "PL-BZP:08df44bf-51af-60f9-c1c5-d5000194460f",
+        "release_tag": "dce-harvest-45008910866"
+      },
+      "hot_ready_at": "2026-11-25T12:33:04.708380+00:00",
+      "review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "finalization_allowed": false,
+      "review_state": "PENDING_GPT_WEB",
+      "review_tick": false,
+      "review_key": "4b6f0cd1375e82a75f571e7e53e4e4b4893b54a28d62f3076dbb97108943282e",
+      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
+      "gpt_priority_score": 13,
+      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
+      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
+      "inbox_live_source": "existing_inbox",
+      "evidence_locator": {
+        "dce_run_id": 45008910866,
+        "shard": 8,
+        "candidate_id": "PL-BZP:08df44bf-51af-60f9-c1c5-d5000194460f",
+        "release_tag": "dce-harvest-45008910866"
       },
       "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
       "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
@@ -52516,7 +52706,7 @@
       "gpt_priority_score": 12,
       "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32046506625,
         "shard": 14,
@@ -53281,253 +53471,6 @@
       "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
     },
     {
-      "candidate_id": "CA:EN578-24ISC4/100",
-      "title": "Artificial Intelligence (AI) decision-making process visibility, traceability and compliance governance",
-      "buyer": null,
-      "portal": "CA_CANADABUYS",
-      "notice_url": null,
-      "deadline": "2026-12-08T14:00:00+00:00",
-      "estimated_value": null,
-      "currency": "CAD",
-      "review_stage": "DCE_AUTHENTICITY",
-      "gate_readiness": false,
-      "content_quality": "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED",
-      "deadline_resolved": false,
-      "deadline_authority_status": "MISSING",
-      "evidence_gate_coverage": 14,
-      "priority_score": 82,
-      "spm_post_dce_score": 22,
-      "spm_fit_band": "MAYBE",
-      "spm_fit_reasons": [],
-      "spm_friction_signals": [],
-      "source_dce_run_id": 45613087434,
-      "source_shard": 6,
-      "procedure_aliases": [],
-      "artifact_locator": {
-        "dce_run_id": 45613087434,
-        "shard": 6,
-        "candidate_id": "CA:EN578-24ISC4/100",
-        "release_tag": "dce-harvest-45613087434"
-      },
-      "hot_ready_at": "2026-11-28T13:07:09.827438+00:00",
-      "review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "finalization_allowed": false,
-      "review_state": "PENDING_GPT_WEB",
-      "review_tick": false,
-      "review_key": "5c1e18f1823ddf55d0e11cc9679be894acb5afa867ad0121ed2cb7a38eec12dd",
-      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
-      "gpt_priority_score": 22,
-      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
-      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
-      "evidence_locator": {
-        "dce_run_id": 45613087434,
-        "shard": 6,
-        "candidate_id": "CA:EN578-24ISC4/100",
-        "release_tag": "dce-harvest-45613087434"
-      },
-      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
-    },
-    {
-      "candidate_id": "EE-RHR:14d84008-42b3-422a-b60e-6ffd259c08b2",
-      "title": "Aravete keskkonnajaama projekteerimis- ja ehitustööd",
-      "buyer": "Järva Vallavalitsus",
-      "portal": "EE_RHR",
-      "notice_url": "https://riigihanked.riik.ee/rhr-web/#/procurement/10676706/general-info",
-      "deadline": null,
-      "estimated_value": null,
-      "currency": null,
-      "review_stage": "DCE_AUTHENTICITY",
-      "gate_readiness": false,
-      "content_quality": "UNKNOWN_RETRIEVED_DOCUMENT",
-      "deadline_resolved": false,
-      "deadline_authority_status": "MISSING",
-      "evidence_gate_coverage": 9,
-      "priority_score": 51,
-      "spm_post_dce_score": 15,
-      "spm_fit_band": "LOW",
-      "spm_fit_reasons": [],
-      "spm_friction_signals": [],
-      "source_dce_run_id": 32090536692,
-      "source_shard": 9,
-      "procedure_aliases": [],
-      "artifact_locator": {
-        "dce_run_id": 32090536692,
-        "shard": 9,
-        "candidate_id": "EE-RHR:14d84008-42b3-422a-b60e-6ffd259c08b2",
-        "release_tag": "dce-harvest-32090536692"
-      },
-      "hot_ready_at": "2026-08-24T22:51:16.595275+00:00",
-      "review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "finalization_allowed": false,
-      "review_state": "PENDING_GPT_WEB",
-      "review_tick": false,
-      "review_key": "503e2f4d7e8177e680bb189ea876586f4173a3426bc1061c53be12722cffbaa0",
-      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
-      "gpt_priority_score": 15,
-      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
-      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
-      "evidence_locator": {
-        "dce_run_id": 32090536692,
-        "shard": 9,
-        "candidate_id": "EE-RHR:14d84008-42b3-422a-b60e-6ffd259c08b2",
-        "release_tag": "dce-harvest-32090536692"
-      },
-      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
-    },
-    {
-      "candidate_id": "LV-IUB:473",
-      "title": "Jauna šķeldas katla ar aprīkojumu uzstādīšana un palaišana.",
-      "buyer": null,
-      "portal": "LV_IUB",
-      "notice_url": "https://www.eis.gov.lv/EKEIS/Procurement/Edit/179901",
-      "deadline": null,
-      "estimated_value": null,
-      "currency": "EUR",
-      "review_stage": "DCE_AUTHENTICITY",
-      "gate_readiness": false,
-      "content_quality": "UNKNOWN_RETRIEVED_DOCUMENT",
-      "deadline_resolved": false,
-      "deadline_authority_status": "MISSING",
-      "evidence_gate_coverage": 0,
-      "priority_score": 33,
-      "spm_post_dce_score": 4,
-      "spm_fit_band": "LOW",
-      "spm_fit_reasons": [],
-      "spm_friction_signals": [],
-      "source_dce_run_id": 32121936886,
-      "source_shard": 15,
-      "procedure_aliases": [],
-      "artifact_locator": {
-        "dce_run_id": 32121936886,
-        "shard": 15,
-        "candidate_id": "LV-IUB:473",
-        "release_tag": "dce-harvest-32121936886"
-      },
-      "hot_ready_at": "2026-08-24T22:51:18.143479+00:00",
-      "review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "finalization_allowed": false,
-      "review_state": "PENDING_GPT_WEB",
-      "review_tick": false,
-      "review_key": "bd2e432513892de4a882ae8331e3e041abdd77119890881e6c6b77b5c7ceecdf",
-      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
-      "gpt_priority_score": 4,
-      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
-      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
-      "evidence_locator": {
-        "dce_run_id": 32121936886,
-        "shard": 15,
-        "candidate_id": "LV-IUB:473",
-        "release_tag": "dce-harvest-32121936886"
-      },
-      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
-    },
-    {
-      "candidate_id": "PL-BZP:08df44bf-51af-60f9-c1c5-d5000194460f",
-      "title": "Dostawa albumów o przyrodzie Magurskiego Parku Narodowego i Użańskiego Parku Narodowego",
-      "buyer": "Magurski Park Narodowy",
-      "portal": "PL_EZAMOWIENIA",
-      "notice_url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df44bf-51af-60f9-c1c5-d5000194460f",
-      "deadline": "2026-11-30T11:00:00+00:00",
-      "estimated_value": null,
-      "currency": null,
-      "review_stage": "DCE_AUTHENTICITY",
-      "gate_readiness": false,
-      "content_quality": "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED",
-      "deadline_resolved": false,
-      "deadline_authority_status": "MISSING",
-      "evidence_gate_coverage": 2,
-      "priority_score": 89,
-      "spm_post_dce_score": 13,
-      "spm_fit_band": "LOW",
-      "spm_fit_reasons": [],
-      "spm_friction_signals": [],
-      "source_dce_run_id": 45008910866,
-      "source_shard": 8,
-      "procedure_aliases": [],
-      "artifact_locator": {
-        "dce_run_id": 45008910866,
-        "shard": 8,
-        "candidate_id": "PL-BZP:08df44bf-51af-60f9-c1c5-d5000194460f",
-        "release_tag": "dce-harvest-45008910866"
-      },
-      "hot_ready_at": "2026-11-25T12:33:04.708380+00:00",
-      "review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "finalization_allowed": false,
-      "review_state": "PENDING_GPT_WEB",
-      "review_tick": false,
-      "review_key": "4b6f0cd1375e82a75f571e7e53e4e4b4893b54a28d62f3076dbb97108943282e",
-      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
-      "gpt_priority_score": 13,
-      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
-      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
-      "evidence_locator": {
-        "dce_run_id": 45008910866,
-        "shard": 8,
-        "candidate_id": "PL-BZP:08df44bf-51af-60f9-c1c5-d5000194460f",
-        "release_tag": "dce-harvest-45008910866"
-      },
-      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
-    },
-    {
-      "candidate_id": "US-SAM:7bc1c9cd8e8a46969e37a1f65fac76c8",
-      "title": "TAILPIECE,UNION",
-      "buyer": "DEPT OF DEFENSE",
-      "portal": "US_SAM",
-      "notice_url": "https://sam.gov/opp/7bc1c9cd8e8a46969e37a1f65fac76c8/view",
-      "deadline": "2026-12-07T20:30:00+00:00",
-      "estimated_value": null,
-      "currency": null,
-      "review_stage": "DCE_AUTHENTICITY",
-      "gate_readiness": false,
-      "content_quality": "UNKNOWN_RETRIEVED_DOCUMENT",
-      "deadline_resolved": false,
-      "deadline_authority_status": "MISSING",
-      "evidence_gate_coverage": 0,
-      "priority_score": 89,
-      "spm_post_dce_score": 11,
-      "spm_fit_band": "LOW",
-      "spm_fit_reasons": [],
-      "spm_friction_signals": [],
-      "source_dce_run_id": 46247367996,
-      "source_shard": 9,
-      "procedure_aliases": [
-        "sam_opp:7bc1c9cd8e8a46969e37a1f65fac76c8"
-      ],
-      "artifact_locator": {
-        "dce_run_id": 46247367996,
-        "shard": 9,
-        "candidate_id": "US-SAM:7bc1c9cd8e8a46969e37a1f65fac76c8",
-        "release_tag": "dce-harvest-46247367996"
-      },
-      "hot_ready_at": "2026-11-29T09:32:51.456071+00:00",
-      "review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "finalization_allowed": false,
-      "review_state": "PENDING_GPT_WEB",
-      "review_tick": false,
-      "review_key": "631a8d09e7d3254b59d3f32209ec4c5b98ab852489ac722b69f0fee7c97aaa4e",
-      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
-      "gpt_priority_score": 11,
-      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
-      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "existing_inbox",
-      "evidence_locator": {
-        "dce_run_id": 46247367996,
-        "shard": 9,
-        "candidate_id": "US-SAM:7bc1c9cd8e8a46969e37a1f65fac76c8",
-        "release_tag": "dce-harvest-46247367996"
-      },
-      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
-      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
-    },
-    {
       "candidate_id": "DE-DOE:25699808:1",
       "title": "Elektroinstallation - Sanierung Sanitäranlagen und Umkleiden Waldhofbad, Waldhofstraße 4 in Wernigerode",
       "buyer": "Stadt Wernigerode",
@@ -53615,7 +53558,7 @@
       "gpt_priority_score": 15,
       "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32089273287,
         "shard": 18,
@@ -53664,7 +53607,7 @@
       "gpt_priority_score": 11,
       "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32457170077,
         "shard": 8,
@@ -53762,7 +53705,7 @@
       "gpt_priority_score": 7,
       "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32265660121,
         "shard": 4,
@@ -53814,12 +53757,63 @@
       "gpt_priority_score": 54,
       "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46187767728,
         "shard": 17,
         "candidate_id": "TED:792872-2026",
         "release_tag": "dce-harvest-46187767728"
+      },
+      "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
+    },
+    {
+      "candidate_id": "US-SAM:7bc1c9cd8e8a46969e37a1f65fac76c8",
+      "title": "TAILPIECE,UNION",
+      "buyer": "DEPT OF DEFENSE",
+      "portal": "US_SAM",
+      "notice_url": "https://sam.gov/opp/7bc1c9cd8e8a46969e37a1f65fac76c8/view",
+      "deadline": "2026-12-07T20:30:00+00:00",
+      "estimated_value": null,
+      "currency": null,
+      "review_stage": "DCE_AUTHENTICITY",
+      "gate_readiness": false,
+      "content_quality": "UNKNOWN_RETRIEVED_DOCUMENT",
+      "deadline_resolved": false,
+      "deadline_authority_status": "MISSING",
+      "evidence_gate_coverage": 0,
+      "priority_score": 89,
+      "spm_post_dce_score": 11,
+      "spm_fit_band": "LOW",
+      "spm_fit_reasons": [],
+      "spm_friction_signals": [],
+      "source_dce_run_id": 46247367996,
+      "source_shard": 9,
+      "procedure_aliases": [
+        "sam_opp:7bc1c9cd8e8a46969e37a1f65fac76c8"
+      ],
+      "artifact_locator": {
+        "dce_run_id": 46247367996,
+        "shard": 9,
+        "candidate_id": "US-SAM:7bc1c9cd8e8a46969e37a1f65fac76c8",
+        "release_tag": "dce-harvest-46247367996"
+      },
+      "hot_ready_at": "2026-11-29T09:32:51.456071+00:00",
+      "review_lane": "DCE_AUTHENTICITY_REPAIR",
+      "finalization_allowed": false,
+      "review_state": "PENDING_GPT_WEB",
+      "review_tick": false,
+      "review_key": "631a8d09e7d3254b59d3f32209ec4c5b98ab852489ac722b69f0fee7c97aaa4e",
+      "recommended_gpt_action": "GPT_WEB_VERIFY_DCE_AUTHENTICITY",
+      "gpt_priority_score": 11,
+      "upstream_signal": "DCE_AUTHENTICITY_REVIEW",
+      "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
+      "inbox_live_source": "existing_inbox",
+      "evidence_locator": {
+        "dce_run_id": 46247367996,
+        "shard": 9,
+        "candidate_id": "US-SAM:7bc1c9cd8e8a46969e37a1f65fac76c8",
+        "release_tag": "dce-harvest-46247367996"
       },
       "upstream_review_lane": "DCE_AUTHENTICITY_REPAIR",
       "inbox_lane": "DCE_AUTHENTICITY_REPAIR"
@@ -53863,7 +53857,7 @@
       "gpt_priority_score": 19,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32021740468,
         "shard": 18,
@@ -53912,7 +53906,7 @@
       "gpt_priority_score": 17,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32021740468,
         "shard": 21,
@@ -53961,7 +53955,7 @@
       "gpt_priority_score": 16,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32371311713,
         "shard": 0,
@@ -54010,7 +54004,7 @@
       "gpt_priority_score": 18,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 34695447769,
         "shard": 43,
@@ -54059,7 +54053,7 @@
       "gpt_priority_score": 15,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 44855126821,
         "shard": 17,
@@ -54108,7 +54102,7 @@
       "gpt_priority_score": 19,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32383561548,
         "shard": 0,
@@ -54159,7 +54153,7 @@
       "gpt_priority_score": 19,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32064225479,
         "shard": 1,
@@ -54208,7 +54202,7 @@
       "gpt_priority_score": 14,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46247367996,
         "shard": 3,
@@ -54257,7 +54251,7 @@
       "gpt_priority_score": 15,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32056472546,
         "shard": 8,
@@ -54308,7 +54302,7 @@
       "gpt_priority_score": 19,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32222879705,
         "shard": 8,
@@ -54357,7 +54351,7 @@
       "gpt_priority_score": 14,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32310906759,
         "shard": 7,
@@ -54406,7 +54400,7 @@
       "gpt_priority_score": 19,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 45939401404,
         "shard": 10,
@@ -54455,7 +54449,7 @@
       "gpt_priority_score": 14,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32481227683,
         "shard": 3,
@@ -54763,7 +54757,7 @@
       "gpt_priority_score": 14,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 46147163873,
         "shard": 12,
@@ -54812,7 +54806,7 @@
       "gpt_priority_score": 19,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32372433989,
         "shard": 7,
@@ -54863,7 +54857,7 @@
       "gpt_priority_score": 19,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32064225479,
         "shard": 9,
@@ -54912,7 +54906,7 @@
       "gpt_priority_score": 11,
       "upstream_signal": "DCE_REVIEW_READY",
       "finality": "NOT_A_VERDICT_GPT_WEB_MUST_REVIEW",
-      "inbox_live_source": "control/gpt_review_hot.json",
+      "inbox_live_source": "existing_inbox",
       "evidence_locator": {
         "dce_run_id": 32012976398,
         "shard": 5,
@@ -55302,8 +55296,8 @@
       "GENERIC_PUBLIC_PAGE": 4,
       "GR_KHMDHS": 2,
       "SK_UVO": 2,
-      "ZA_ETENDERS": 1,
       "LV_IUB": 1,
+      "ZA_ETENDERS": 1,
       "NO_DOFFIN": 2,
       "SCOTLAND_PCS": 1
     }
@@ -55313,7 +55307,7 @@
     "reviewed_ticks_total": 540,
     "excluded_already_reviewed": 0,
     "excluded_already_in_final_bank": 0,
-    "pending_before_visible_cap": 169,
+    "pending_before_visible_cap": 160,
     "pending_by_stage": {
       "BUSINESS_GATES": 140,
       "DCE_AUTHENTICITY": 20
@@ -55344,8 +55338,8 @@
       "GENERIC_PUBLIC_PAGE": 4,
       "GR_KHMDHS": 2,
       "SK_UVO": 2,
-      "ZA_ETENDERS": 1,
       "LV_IUB": 1,
+      "ZA_ETENDERS": 1,
       "NO_DOFFIN": 2,
       "SCOTLAND_PCS": 1
     }
