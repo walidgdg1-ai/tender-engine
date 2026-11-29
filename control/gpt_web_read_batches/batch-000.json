@@ -1,7 +1,7 @@
 {
   "schema": "GPT_WEB_READ_BATCH_V3_PROVENANCE_REFRESH",
-  "generated_at": "2026-11-29T09:34:51.068609+00:00",
-  "source_inbox_updated_at": "2026-11-29T09:34:49.911972+00:00",
+  "generated_at": "2026-11-29T09:44:16.301367+00:00",
+  "source_inbox_updated_at": "2026-11-29T09:44:14.678814+00:00",
   "latest_source_dce_run_id": 46247367996,
   "batch_index": 0,
   "start_rank": 1,
@@ -118,14 +118,14 @@
       "deadline_authority_status": "UNKNOWN_NO_DCE_DEADLINE_PARSED",
       "deadline_conflict": false,
       "authoritative_submission_date": null,
-      "source_dce_run_id": 46147163873,
-      "source_shard": 0,
-      "review_key": "4d2e1295be526684df680d25fcdb58aacc6482f87de28a2785ae8a90ca54f61f",
+      "source_dce_run_id": 46247367996,
+      "source_shard": 40,
+      "review_key": "538a21c675ebea18a02021ab7e0e6fbe6768331713a805306b3a667a602eaa53",
       "artifact_locator": {
-        "dce_run_id": 46147163873,
-        "shard": 0,
+        "dce_run_id": 46247367996,
+        "shard": 40,
         "candidate_id": "TED:801314-2026",
-        "release_tag": "dce-harvest-46147163873"
+        "release_tag": "dce-harvest-46247367996"
       },
       "evidence_quality": {
         "raw_status": null,
@@ -426,7 +426,7 @@
       ],
       "spm_friction_signals": [],
       "deadline_authority_status": "NOTICE_DATE_FOUND_BUT_UNLABELLED_IN_DCE_REVIEW_REQUIRED",
-      "deadline_conflict": true,
+      "deadline_conflict": false,
       "authoritative_submission_date": null,
       "source_dce_run_id": 46247367996,
       "source_shard": 13,
@@ -438,291 +438,14 @@
         "release_tag": "dce-harvest-46247367996"
       },
       "evidence_quality": {
-        "raw_status": "DOWNLOADED_PUBLIC",
-        "documents_with_text": 14,
-        "text_chars": 728727,
-        "attributed_compact_snippets": 25,
+        "raw_status": null,
+        "documents_with_text": null,
+        "text_chars": null,
+        "attributed_compact_snippets": 0,
         "artifact_lookup_required_snippets": 0,
-        "all_compact_snippets_document_attributed": true
+        "all_compact_snippets_document_attributed": false
       },
-      "evidence": {
-        "entity_geography": [
-          {
-            "text": "talAddress> 0 005eb9ed-1347-4ca3-bb29-9bc0db64e1ab CRITERION.EXCLUSION.CONVICTIONS.PARTICIPATION_IN_CRIMINAL_ORGANISATION Participation in a criminal organisation Has the economic operator itself or any person who is a member of its administrative, management or supervisory body or has powers of representation, decision or control therein been the subject of a conviction by final judgment for participation in a criminal organisation, by a conviction rendered at the most five years ago or in which an exclusion peri…",
-            "source": "files/espd-request_2_unpacked/espd-request.xml",
-            "source_url": null,
-            "source_sha256": "37ce2f268581e57961e7e6d74217281b366868897e5b438142631309ec873d14",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          },
-          {
-            "text": "EU-COM-GROW\" schemeVersionID=\"1.0\">c3ccfa31-0c5e-4e3a-a3fd-db9fb83d78d4 Issuer c27b7c4e-c837-4529-b867-ed55ce639db5 CRITERION.EXCLUSION.CONVICTIONS.CORRUPTION Corruption Has the economic operator itself or any person who is a member of its administrative, management or supervisory body or has powers of representation, decision or control therein been the subject of a conviction by final judgment for corruption, by a conviction rendered at the most five years ago or in which an exclusion period set out directly in …",
-            "source": "files/espd-request_2_unpacked/espd-request.xml",
-            "source_url": null,
-            "source_sha256": "37ce2f268581e57961e7e6d74217281b366868897e5b438142631309ec873d14",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          }
-        ],
-        "turnover_financial": [
-          {
-            "text": "PTION\"> 5cbf74d9-a1e2-4233-921d-8b298842ee7d Issuer 499efc97-2ac1-4af2-9e84-323c2ca67747 CRITERION.SELECTION.ECONOMIC_FINANCIAL_STANDING.TURNOVER.GENERAL_YEARLY General yearly turnover Its general yearly turnover for the number of financial years required in the relevant notice, the procurement documents or the ESPD is as follows: DIRECTIVE 2014/24/EU OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 26 February 2014 on public procurement and repealing Directive 2004/18/EC On public procurement and repealing Direct…",
-            "source": "files/espd-request_2_unpacked/espd-request.xml",
-            "source_url": null,
-            "source_sha256": "37ce2f268581e57961e7e6d74217281b366868897e5b438142631309ec873d14",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          },
-          {
-            "text": "eAgencyID=\"EU-COM-GROW\" schemeVersionID=\"1.0\">5cbf74d9-a1e2-4233-921d-8b298842ee7d Issuer 499efc97-2ac1-4af2-9e84-323c2ca67747 CRITERION.SELECTION.ECONOMIC_FINANCIAL_STANDING.TURNOVER.GENERAL_YEARLY General yearly turnover Its general yearly turnover for the number of financial years required in the relevant notice, the procurement documents or the ESPD is as follows: DIRECTIVE 2014/24/EU OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 26 February 2014 on public procurement and repealing Directive 2004/18/EC On p…",
-            "source": "files/espd-request_2_unpacked/espd-request.xml",
-            "source_url": null,
-            "source_sha256": "37ce2f268581e57961e7e6d74217281b366868897e5b438142631309ec873d14",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          }
-        ],
-        "references_experience": [
-          {
-            "text": ":Name> Has the economic operator itself or any person who is a member of its administrative, management or supervisory body or has powers of representation, decision or control therein been the subject of a conviction by final judgment for participation in a criminal organisation, by a conviction rendered at the most five years ago or in which an exclusion period set out directly in the conviction continues to be applicable? As defined in Article 2 of Council Framework Decision 2008/841/JHA of 24 October 2008 on t…",
-            "source": "files/espd-request_2_unpacked/espd-request.xml",
-            "source_url": null,
-            "source_sha256": "37ce2f268581e57961e7e6d74217281b366868897e5b438142631309ec873d14",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          },
-          {
-            "text": "cription> DIRECTIVE 2014/24/EU OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 26 February 2014 on public procurement and repealing Directive 2004/18/EC Directive 2014/24/EU EU_DIRECTIVE 57(1) http://eur-lex.europa.eu/legal-content/EN/TXT/?uri=celex:32014L0024 7c637c0c-7703-4389-ba52-02997a055bd7 974c8196-9d1c-419c-9ca9-45bb9f5fd59a Your answer? f5276600-a2b6-4ff6-a90e-b31fe19dae41",
-            "source": "files/espd-request_2_unpacked/espd-request.xml",
-            "source_url": null,
-            "source_sha256": "37ce2f268581e57961e7e6d74217281b366868897e5b438142631309ec873d14",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          }
-        ],
-        "certifications_partner": [
-          {
-            "text": "0\">15778db8-0d84-42ba-931b-774c1b3d3f9f Please specify bdf0601d-2480-4250-b870-658d0ee95be6 CRITERION.SELECTION.TECHNICAL_PROFESSIONAL_ABILITY.MANAGEMENT.ARTEFACTS.NO_AUTHENTICATED_ARTEFACTS For supply contracts: samples, descriptions or photographs without certification of authenticity For public supply contracts: The economic operator will supply the required samples, descriptions or photographs of the products to be supplied, which do not need to be accompanied by certifications of authenticity. DIRECTIVE 2014/…",
-            "source": "files/espd-request_2_unpacked/espd-request.xml",
-            "source_url": null,
-            "source_sha256": "37ce2f268581e57961e7e6d74217281b366868897e5b438142631309ec873d14",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          },
-          {
-            "text": "riaID\" schemeAgencyID=\"EU-COM-GROW\" schemeVersionID=\"1.0\">bdf0601d-2480-4250-b870-658d0ee95be6 CRITERION.SELECTION.TECHNICAL_PROFESSIONAL_ABILITY.MANAGEMENT.ARTEFACTS.NO_AUTHENTICATED_ARTEFACTS For supply contracts: samples, descriptions or photographs without certification of authenticity For public supply contracts: The economic operator will supply the required samples, descriptions or photographs of the products to be supplied, which do not need to be accompanied by certifications of authenticity. DIRECTIVE 20…",
-            "source": "files/espd-request_2_unpacked/espd-request.xml",
-            "source_url": null,
-            "source_sha256": "37ce2f268581e57961e7e6d74217281b366868897e5b438142631309ec873d14",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          }
-        ],
-        "insurance_bonds": [
-          {
-            "text": "5cbf74d9-a1e2-4233-921d-8b298842ee7d Issuer 7604bd40-4462-4086-8763-a50da51a869c CRITERION.SELECTION.ECONOMIC_FINANCIAL_STANDING.RISK_INDEMNITY_INSURANCE Professional risk indemnity insurance The insured amount in its professional risk indemnity insurance is the following: DIRECTIVE 2014/24/EU OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 26 February 2014 on public procurement and repealing Directive 2004/18/EC On public procurement and repealing Directive 2004/18/EC <ccv-cbc:JurisdictionLevelCode listID=\"Crite…",
-            "source": "files/espd-request_2_unpacked/espd-request.xml",
-            "source_url": null,
-            "source_sha256": "37ce2f268581e57961e7e6d74217281b366868897e5b438142631309ec873d14",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          },
-          {
-            "text": "COM-GROW\" schemeVersionID=\"1.0\">5cbf74d9-a1e2-4233-921d-8b298842ee7d Issuer 7604bd40-4462-4086-8763-a50da51a869c CRITERION.SELECTION.ECONOMIC_FINANCIAL_STANDING.RISK_INDEMNITY_INSURANCE Professional risk indemnity insurance The insured amount in its professional risk indemnity insurance is the following: DIRECTIVE 2014/24/EU OF THE EUROPEAN PARLIAMENT AND OF THE COUNCIL of 26 February 2014 on public procurement and repealing Directive 2004/18/EC On public procurement and repealing Directive 2004/18/EC EU_DIRECTIVE…",
-            "source": "files/espd-request_2_unpacked/espd-request.xml",
-            "source_url": null,
-            "source_sha256": "37ce2f268581e57961e7e6d74217281b366868897e5b438142631309ec873d14",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          }
-        ],
-        "subcontracting_consortium": [
-          {
-            "text": "5cbf74d9-a1e2-4233-921d-8b298842ee7d Issuer 612a1625-118d-4ea4-a6db-413184e7c0a8 CRITERION.SELECTION.TECHNICAL_PROFESSIONAL_ABILITY.MANAGEMENT.SUBCONTRACTING_PROPORTION Subcontracting proportion The economic operator intends possibly to subcontract the following proportion (i.e. percentage) of the contract. Please note that if the economic operator has decided to subcontract a part of the contract and relies on the subcontractor’s capacities to perform that part, then please fill in a separate ESPD for such subcon…",
-            "source": "files/espd-request_2_unpacked/espd-request.xml",
-            "source_url": null,
-            "source_sha256": "37ce2f268581e57961e7e6d74217281b366868897e5b438142631309ec873d14",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          },
-          {
-            "text": "AgencyID=\"EU-COM-GROW\" schemeVersionID=\"1.0\">5cbf74d9-a1e2-4233-921d-8b298842ee7d Issuer 612a1625-118d-4ea4-a6db-413184e7c0a8 CRITERION.SELECTION.TECHNICAL_PROFESSIONAL_ABILITY.MANAGEMENT.SUBCONTRACTING_PROPORTION Subcontracting proportion The economic operator intends possibly to subcontract the following proportion (i.e. percentage) of the contract. Please note that if the economic operator has decided to subcontract a part of the contract and relies on the subcontractor’s capacities to perform that part, then p…",
-            "source": "files/espd-request_2_unpacked/espd-request.xml",
-            "source_url": null,
-            "source_sha256": "37ce2f268581e57961e7e6d74217281b366868897e5b438142631309ec873d14",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          }
-        ],
-        "deliverables_scope": [
-          {
-            "text": "documentos em causa. O operador económico autoriza expressamente a autoridade ou entidade adjudicante, conforme indicada na parte I, a ter acesso aos documentos comprovativos das informações prestadas nas informações constantes da parte III e da parte IV do presente Documento Europeu Único de Contratação Pública para efeitos do procedimento de adjudicação estabelecido na parte I. Data, local e, quando exigido ou necessário, assinatura(s): Data - Local - Assinatura -22- ===== FILE: files/espd-request_2_unpacked/esp…",
-            "source": "files/espd-request_2_unpacked/espd-request.xml",
-            "source_url": null,
-            "source_sha256": "37ce2f268581e57961e7e6d74217281b366868897e5b438142631309ec873d14",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          },
-          {
-            "text": "dade adjudicante, conforme indicada na parte I, a ter acesso aos documentos comprovativos das informações prestadas nas informações constantes da parte III e da parte IV do presente Documento Europeu Único de Contratação Pública para efeitos do procedimento de adjudicação estabelecido na parte I. Data, local e, quando exigido ou necessário, assinatura(s): Data - Local - Assinatura -22- ===== FILE: files/espd-request_2_unpacked/espd-request.xml ===== <espd-req:ESPDRequest xmlns:espd-cbc=\"urn:grow:names:specificatio…",
-            "source": "files/espd-request_2_unpacked/espd-request.xml",
-            "source_url": null,
-            "source_sha256": "37ce2f268581e57961e7e6d74217281b366868897e5b438142631309ec873d14",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          }
-        ],
-        "sla_onsite": [
-          {
-            "text": "trato mantém-se em vigor desde 1 de janeiro de 2027, cessando os seus efeitos a 31 de dezembro de 2029, sem prejuízo das obrigações acessórias que devam perdurar para além da cessação do contrato, designadamente em matéria de sigilo e proteção de dados pessoais. CADERNO DE ENCARGOS SGC INSTITUTO PORTUGUÊS DE ONCOLOGIA DE LISBOA FRANCISCO GENTIL, EPE Serviço de Gestão de Compras Pág. 3 CAPÍTULO II OBRIGAÇÕES CONTRATUAIS SECÇÃO I OBRIGAÇÕES DO PRESTADOR DE SERVIÇOS SUBSECÇÃO I DISPOSIÇÕES GERAIS Cláusula 4.ª Obrigaç…",
-            "source": "files/Caderno Encargos_PI_1_2027.pdf",
-            "source_url": "https://community.vortal.biz/archive/api/PublicDownload/download?token=RDI0MThGOUQ1MUYyMDdEOUU2QUVGOEMwOUQzMUY0MjUxMUFFNDM1QTQzOUJBNTU5NTk4NTZGMzExMEM5RkI5QiNDYWRlcm5vIEVuY2FyZ29zX1BJXzFfMjAyNy5wZGYjeyJCdXllclBQSSI6IlBUMS5QUEkuMTQyMDcxNDc1IiwiQ29tcGFueUNvZGUiOiJWT1JUQUwifQ==",
-            "source_sha256": "81531adb9873afa6144def6f6c40a5814ef61063db1bdf1fb32ab6225d6c44bb",
-            "source_kind": "pdf",
-            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
-            "raw_machine_format": false,
-            "artifact_lookup_required": false
-          },
-          {
-            "text": "trato, entregar ao IPOLFG toda a documentação resultante da execução dos trabalhos, em formato eletrónico; i. Fornecer um total de 374 equipamentos, bem como os componentes, acessórios e consumíveis CADERNO DE ENCARGOS SGC INSTITUTO PORTUGUÊS DE ONCOLOGIA DE LISBOA FRANCISCO GENTIL, EPE Serviço de Gestão de Compras Pág. 4 de impressão e digitalização de documentos integrados e funcionando em rede (rede informática do IPOLFG); j. Prestar os serviços técnicos nas instalações do IPOLFG e/ou remotamente, com uma Equip…",
-            "source": "files/Caderno Encargos_PI_1_2027.pdf",
-            "source_url": "https://community.vortal.biz/archive/api/PublicDownload/download?token=RDI0MThGOUQ1MUYyMDdEOUU2QUVGOEMwOUQzMUY0MjUxMUFFNDM1QTQzOUJBNTU5NTk4NTZGMzExMEM5RkI5QiNDYWRlcm5vIEVuY2FyZ29zX1BJXzFfMjAyNy5wZGYjeyJCdXllclBQSSI6IlBUMS5QUEkuMTQyMDcxNDc1IiwiQ29tcGFueUNvZGUiOiJWT1JUQUwifQ==",
-            "source_sha256": "81531adb9873afa6144def6f6c40a5814ef61063db1bdf1fb32ab6225d6c44bb",
-            "source_kind": "pdf",
-            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
-            "raw_machine_format": false,
-            "artifact_lookup_required": false
-          }
-        ],
-        "term_value": [
-          {
-            "text": "na parte I, a ter acesso aos documentos comprovativos das informações prestadas nas informações constantes da parte III e da parte IV do presente Documento Europeu Único de Contratação Pública para efeitos do procedimento de adjudicação estabelecido na parte I. Data, local e, quando exigido ou necessário, assinatura(s): Data - Local - Assinatura -22- ===== FILE: files/espd-request_2_unpacked/espd-request.xml ===== <espd-req:ESPDRequest xmlns:espd-cbc=\"urn:grow:names:specification:ubl:schema:xsd:ESPD-CommonBasicCom…",
-            "source": "files/espd-request_2_unpacked/espd-request.xml",
-            "source_url": null,
-            "source_sha256": "37ce2f268581e57961e7e6d74217281b366868897e5b438142631309ec873d14",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          },
-          {
-            "text": "da na parte I, a ter acesso aos documentos comprovativos das informações prestadas nas informações constantes da parte III e da parte IV do presente Documento Europeu Único de Contratação Pública para efeitos do procedimento de adjudicação estabelecido na parte I. Data, local e, quando exigido ou necessário, assinatura(s): Data - Local - Assinatura -22- ===== FILE: files/espd-request_unpacked/espd-request.xml ===== <espd-req:ESPDRequest xmlns:espd-cbc=\"urn:grow:names:specification:ubl:schema:xsd:ESPD-CommonBasicCo…",
-            "source": "files/espd-request_unpacked/espd-request.xml",
-            "source_url": null,
-            "source_sha256": "37ce2f268581e57961e7e6d74217281b366868897e5b438142631309ec873d14",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          }
-        ],
-        "award_criteria": [
-          {
-            "text": "cbc:ID schemeID=\"CriterionRelatedIDs\" schemeAgencyID=\"EU-COM-GROW\" schemeVersionID=\"1.0\">5cbf74d9-a1e2-4233-921d-8b298842ee7d Issuer 3aaca389-4a7b-406b-a4b9-080845d127e7 CRITERION.SELECTION.TECHNICAL_PROFESSIONAL_ABILITY.TECHNICAL.TECHNICIANS_FOR_QUALITY_CONTROL Technicians or technical bodies for quality control It can call upon the following technicians or technical bodies, especially those responsible for quality control. For technicians or technical bodies not belonging directly to the economic operator's unde…",
-            "source": "files/espd-request_unpacked/espd-request.xml",
-            "source_url": null,
-            "source_sha256": "37ce2f268581e57961e7e6d74217281b366868897e5b438142631309ec873d14",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          }
-        ],
-        "forms_signatures": [
-          {
-            "text": "pm Resolução de digitalização (Preto e Cor) ≥ 600 x 600 dpi Disco Rígido com encriptação (HDD/SSD) ≥ 320 Gb PostScript Sim Finalizador agrafador, empilhador 2500 folhas, furador, booklet, dobrador C/Z, módulo eliminador de curvatura e módulo de inserção Sim (1 equipamento) b) Critérios Ecológicos – RCM 132/2023 O adjudicatário deverá garantir que os equipamentos disponibilizados no âmbito dos serviços a prestar devem seguir os seguintes requisitos/especificações: 1. Certificação dos equipamentos Blue Angel, Nordic…",
-            "source": "files/Caderno Encargos_PI_1_2027.pdf",
-            "source_url": "https://community.vortal.biz/archive/api/PublicDownload/download?token=RDI0MThGOUQ1MUYyMDdEOUU2QUVGOEMwOUQzMUY0MjUxMUFFNDM1QTQzOUJBNTU5NTk4NTZGMzExMEM5RkI5QiNDYWRlcm5vIEVuY2FyZ29zX1BJXzFfMjAyNy5wZGYjeyJCdXllclBQSSI6IlBUMS5QUEkuMTQyMDcxNDc1IiwiQ29tcGFueUNvZGUiOiJWT1JUQUwifQ==",
-            "source_sha256": "81531adb9873afa6144def6f6c40a5814ef61063db1bdf1fb32ab6225d6c44bb",
-            "source_kind": "pdf",
-            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
-            "raw_machine_format": false,
-            "artifact_lookup_required": false
-          },
-          {
-            "text": "ias a fim de os interessados ou concorrentes não serem prejudicados. 5. Os documentos submetidos na Plataforma Eletrónica devem ser assinados com recurso a assinatura eletrónica qualificada, nos termos do disposto nos n.os 2 a 6 do artigo 54.º da Lei n.º PROGRAMA DO PROCEDIMENTO SGC INSTITUTO PORTUGUÊS DE ONCOLOGIA DE LISBOA FRANCISCO GENTIL, EPE Serviço de Gestão de Compras Pág. 5 96/2015, de 17 de agosto. 6. No caso de a proposta ser apresentada por um agrupamento concorrente, deverá ser assinada eletronicamente…",
-            "source": "files/Programa Procedimento_PI_1_2027.pdf",
-            "source_url": "https://community.vortal.biz/archive/api/PublicDownload/download?token=QjQxMzM5NjY3OTU4RjA1Q0U1MzNDMjUxNjBGODVDMDkyOTQyQUM1NjlCQzAxMUY1OTQwREZEMEZFNDcwMEUzQiNQcm9ncmFtYSBQcm9jZWRpbWVudG9fUElfMV8yMDI3LnBkZiN7IkJ1eWVyUFBJIjoiUFQxLlBQSS4xNDIwNzE0NzUiLCJDb21wYW55Q29kZSI6IlZPUlRBTCJ9",
-            "source_sha256": "c8146c30f2029ed2c03ffa7d5193a88777d148d9c2a9d437e22049adb705c86b",
-            "source_kind": "pdf",
-            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
-            "raw_machine_format": false,
-            "artifact_lookup_required": false
-          }
-        ],
-        "submission": [
-          {
-            "text": "dditionalDocumentReference> <cbc:ID schemeAgencyID=\"EU-COM-GROW\" schemeAgencyName=\"DG GROW (European Commission)\" schemeVersionID=\"1.1\">26928/2026</cbc:ID> <cbc:DocumentTypeCode listID=\"ReferencesTypeCodes\" listAgencyID=\"EU-COM-GROW\" listVersionID=\"1.0\">NGOJ</cbc:DocumentTypeCode> </cac:AdditionalDocumentReference> </espd-req:ESPDRequest> ===== FILE: files/portal_page.txt ===== I want to join! Request search EN Public Area>Contract Notice Contract Notice - Public tender Title/Designation: PI/1/2027 - Prestação de …",
-            "source": "files/portal_page.txt",
-            "source_url": null,
-            "source_sha256": "6646cec3c10389eaaecacde78a512eda651319fe0ac9a6ab6e0064d445a1496c",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": false,
-            "artifact_lookup_required": false
-          },
-          {
-            "text": "Procedure Type VortalGOV - Open Tender CPV Classification CPV Main Vocabulary 79810000-5 - Printing services (CPV) Object Of The Contract Type of Contract Acquisition of Services Main site or location of works, place of delivery or of performance Rua Professor Lima Basto 1099-023 São Domingos de Benfica Lisboa PORTUGAL Base Price 380,000.000000 EUR Estimated Value 380,000.000000 EUR Scheduling Start Request Online Publishing Date 10/11/2026 10:32 Due date for receiving replies 09/12/2026 17:59 End Financial Settin…",
-            "source": "files/portal_page.txt",
-            "source_url": null,
-            "source_sha256": "6646cec3c10389eaaecacde78a512eda651319fe0ac9a6ab6e0064d445a1496c",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": false,
-            "artifact_lookup_required": false
-          }
-        ],
-        "ip_data_security": [
-          {
-            "text": "prestador de serviços e a cessão da posição contratual por qualquer das partes depende da autorização da outra, nos termos do CCP. 2. O contrato pode autorizar a cessão da posição contratual e a subcontratação a entidades nele identificadas. Cláusula 20.ª Dados pessoais 1. Para efeitos da execução e ao abrigo do contrato, o contraente público e o prestador de serviço/fornecedor vinculam-se ao estrito cumprimento da legislação europeia e nacional em matéria de dados pessoais, designadamente ao cumprimento das obrig…",
-            "source": "files/Caderno Encargos_PI_1_2027.pdf",
-            "source_url": "https://community.vortal.biz/archive/api/PublicDownload/download?token=RDI0MThGOUQ1MUYyMDdEOUU2QUVGOEMwOUQzMUY0MjUxMUFFNDM1QTQzOUJBNTU5NTk4NTZGMzExMEM5RkI5QiNDYWRlcm5vIEVuY2FyZ29zX1BJXzFfMjAyNy5wZGYjeyJCdXllclBQSSI6IlBUMS5QUEkuMTQyMDcxNDc1IiwiQ29tcGFueUNvZGUiOiJWT1JUQUwifQ==",
-            "source_sha256": "81531adb9873afa6144def6f6c40a5814ef61063db1bdf1fb32ab6225d6c44bb",
-            "source_kind": "pdf",
-            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
-            "raw_machine_format": false,
-            "artifact_lookup_required": false
-          },
-          {
-            "text": "atéria de dados pessoais, designadamente ao cumprimento das obrigações decorrentes do Regulamento Geral de Proteção de Dados - Regulamento (EU) 2016/679, de 27 de abril (doravante, RGPD), demais legislação que lhe seja aplicável relativa a dados pessoais e da Política de Confidencialidade, Privacidade, e Proteção de Dados Pessoais do IPO Lisboa (disponível no site do IPO Lisboa, em https://www.ipolisboa.min-saude.pt/encarregado-protecao-de-dados/), durante a vigência do contrato e, sempre que exigível, após a sua …",
-            "source": "files/Caderno Encargos_PI_1_2027.pdf",
-            "source_url": "https://community.vortal.biz/archive/api/PublicDownload/download?token=RDI0MThGOUQ1MUYyMDdEOUU2QUVGOEMwOUQzMUY0MjUxMUFFNDM1QTQzOUJBNTU5NTk4NTZGMzExMEM5RkI5QiNDYWRlcm5vIEVuY2FyZ29zX1BJXzFfMjAyNy5wZGYjeyJCdXllclBQSSI6IlBUMS5QUEkuMTQyMDcxNDc1IiwiQ29tcGFueUNvZGUiOiJWT1JUQUwifQ==",
-            "source_sha256": "81531adb9873afa6144def6f6c40a5814ef61063db1bdf1fb32ab6225d6c44bb",
-            "source_kind": "pdf",
-            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
-            "raw_machine_format": false,
-            "artifact_lookup_required": false
-          }
-        ]
-      },
+      "evidence": {},
       "provenance_override": null,
       "evidence_instruction": "A compact snippet without document path+SHA is navigation evidence only. Follow artifact_locator before resolving a mandatory gate from legacy/unattributed material. Raw machine-format text is display-cleaned but must still be checked against its source artifact.",
       "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
