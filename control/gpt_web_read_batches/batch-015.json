@@ -1,8 +1,8 @@
 {
   "schema": "GPT_WEB_READ_BATCH_V3_PROVENANCE_REFRESH",
-  "generated_at": "2026-11-29T18:16:10.690172+00:00",
-  "source_inbox_updated_at": "2026-11-29T18:16:09.317753+00:00",
-  "latest_source_dce_run_id": 46293008509,
+  "generated_at": "2026-11-30T00:05:20.260508+00:00",
+  "source_inbox_updated_at": "2026-11-30T00:05:19.240575+00:00",
+  "latest_source_dce_run_id": 46326145215,
   "batch_index": 15,
   "start_rank": 151,
   "end_rank": 160,
@@ -36,6 +36,48 @@
         "shard": 7,
         "candidate_id": "UK_PCS_OCDS:rls-111-NOV518317",
         "release_tag": "dce-harvest-32310906759"
+      },
+      "evidence_quality": {
+        "raw_status": null,
+        "documents_with_text": null,
+        "text_chars": null,
+        "attributed_compact_snippets": 0,
+        "artifact_lookup_required_snippets": 0,
+        "all_compact_snippets_document_attributed": false
+      },
+      "evidence": {},
+      "provenance_override": null,
+      "evidence_instruction": "A compact snippet without document path+SHA is navigation evidence only. Follow artifact_locator before resolving a mandatory gate from legacy/unattributed material. Raw machine-format text is display-cleaned but must still be checked against its source artifact.",
+      "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
+    },
+    {
+      "candidate_id": "PL-BZP:08df4b00-ac1c-e094-9ef4-5c0001e7eff3",
+      "title": "Druk wraz z transportem do siedziby zamawiającego Miejskiego Serwisu Informacyjnego - Gliwice - 2027-2028",
+      "buyer": "Miasto Gliwice",
+      "portal": "PL_EZAMOWIENIA",
+      "notice_url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df4b00-ac1c-e094-9ef4-5c0001e7eff3",
+      "deadline": "2026-12-03T08:00:00+00:00",
+      "estimated_value": null,
+      "currency": null,
+      "review_stage": "BUSINESS_GATES",
+      "gate_readiness": true,
+      "content_quality": "SUBSTANTIVE_DCE_PRESENT",
+      "evidence_gate_coverage": 3,
+      "spm_post_dce_score": 14,
+      "spm_fit_band": "LOW",
+      "spm_fit_reasons": [],
+      "spm_friction_signals": [],
+      "deadline_authority_status": "UNLABELLED_DCE_DEADLINE_CONFLICT_REVIEW_REQUIRED",
+      "deadline_conflict": false,
+      "authoritative_submission_date": null,
+      "source_dce_run_id": 46147163873,
+      "source_shard": 12,
+      "review_key": "7028705f0fcd339e7434e830fcf5fb52cbff9e2ae44d6d6105502bb91939fc7b",
+      "artifact_locator": {
+        "dce_run_id": 46147163873,
+        "shard": 12,
+        "candidate_id": "PL-BZP:08df4b00-ac1c-e094-9ef4-5c0001e7eff3",
+        "release_tag": "dce-harvest-46147163873"
       },
       "evidence_quality": {
         "raw_status": null,
@@ -300,48 +342,6 @@
       "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
     },
     {
-      "candidate_id": "PL-BZP:08df4b00-ac1c-e094-9ef4-5c0001e7eff3",
-      "title": "Druk wraz z transportem do siedziby zamawiającego Miejskiego Serwisu Informacyjnego - Gliwice - 2027-2028",
-      "buyer": "Miasto Gliwice",
-      "portal": "PL_EZAMOWIENIA",
-      "notice_url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df4b00-ac1c-e094-9ef4-5c0001e7eff3",
-      "deadline": "2026-12-03T08:00:00+00:00",
-      "estimated_value": null,
-      "currency": null,
-      "review_stage": "BUSINESS_GATES",
-      "gate_readiness": true,
-      "content_quality": "SUBSTANTIVE_DCE_PRESENT",
-      "evidence_gate_coverage": 3,
-      "spm_post_dce_score": 14,
-      "spm_fit_band": "LOW",
-      "spm_fit_reasons": [],
-      "spm_friction_signals": [],
-      "deadline_authority_status": "UNLABELLED_DCE_DEADLINE_CONFLICT_REVIEW_REQUIRED",
-      "deadline_conflict": false,
-      "authoritative_submission_date": null,
-      "source_dce_run_id": 46147163873,
-      "source_shard": 12,
-      "review_key": "7028705f0fcd339e7434e830fcf5fb52cbff9e2ae44d6d6105502bb91939fc7b",
-      "artifact_locator": {
-        "dce_run_id": 46147163873,
-        "shard": 12,
-        "candidate_id": "PL-BZP:08df4b00-ac1c-e094-9ef4-5c0001e7eff3",
-        "release_tag": "dce-harvest-46147163873"
-      },
-      "evidence_quality": {
-        "raw_status": null,
-        "documents_with_text": null,
-        "text_chars": null,
-        "attributed_compact_snippets": 0,
-        "artifact_lookup_required_snippets": 0,
-        "all_compact_snippets_document_attributed": false
-      },
-      "evidence": {},
-      "provenance_override": null,
-      "evidence_instruction": "A compact snippet without document path+SHA is navigation evidence only. Follow artifact_locator before resolving a mandatory gate from legacy/unattributed material. Raw machine-format text is display-cleaned but must still be checked against its source artifact.",
-      "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
-    },
-    {
       "candidate_id": "TED:205030-2024",
       "title": "Belgium – Hotel, restaurant and retail trade services – Deelnemen aan een marktconsultatie in het station van ANTWERPEN-CENTRAAL concept LOT FOOD ( 4 ruimtes)",
       "buyer": "SNCB",
@@ -468,175 +468,73 @@
       "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
     },
     {
-      "candidate_id": "EE-RHR:cd3ef8c3-f24a-43d6-b1bf-42f15417b4cd",
-      "title": "2028. aasta laulu- ja tantsupeo „OLEMISE VIIS“ meenete kontsessioon",
-      "buyer": "Eesti Laulu- ja Tantsupeo Sihtasutus",
-      "portal": "EE_RHR",
-      "notice_url": "https://riigihanked.riik.ee/rhr-web/#/procurement/10990744/general-info",
-      "deadline": "2026-12-08T10:00:00+00:00",
+      "candidate_id": "PL-BZP:08df4b85-b548-94c2-9ef4-5c0001e7f52e",
+      "title": "DRUK I DOSTAWA WYDAWNICTW ORAZ MIESIĘCZNIKA „TWÓJ DORADCA ROLNICZY RYNEK” NA RZECZ DOLNOŚLĄSKIEGO OŚRODKA DORADZTWA ROLNICZEGO Z SIEDZIBĄ WE WROCŁAWIU",
+      "buyer": "DOLNOŚLĄSKI OŚRODEK DORADZTWA ROLNICZEGO",
+      "portal": "PL_EZAMOWIENIA",
+      "notice_url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df4b85-b548-94c2-9ef4-5c0001e7f52e",
+      "deadline": "2026-12-08T08:00:00+00:00",
       "estimated_value": null,
       "currency": null,
       "review_stage": null,
       "gate_readiness": true,
       "content_quality": "SUBSTANTIVE_DCE_PRESENT",
-      "evidence_gate_coverage": 8,
-      "spm_post_dce_score": 18,
+      "evidence_gate_coverage": 2,
+      "spm_post_dce_score": 13,
       "spm_fit_band": "LOW",
       "spm_fit_reasons": [],
       "spm_friction_signals": [],
-      "deadline_authority_status": "UNKNOWN_NO_DCE_DEADLINE_PARSED",
+      "deadline_authority_status": "CONSISTENT_AUTHORITATIVE_SUBMISSION_DATE",
       "deadline_conflict": false,
-      "authoritative_submission_date": null,
-      "source_dce_run_id": 46293008509,
-      "source_shard": 26,
-      "review_key": "413652cee1e881efa942333e6fe9cf3c25d3b1160ccb459d1fbe98f8afa78c55",
+      "authoritative_submission_date": "2026-12-08",
+      "source_dce_run_id": 46326145215,
+      "source_shard": 10,
+      "review_key": "a619570337cdb82f3651da1d6ae5f21280b91248c56eca3bee987a28b8eb3494",
       "artifact_locator": {
-        "dce_run_id": 46293008509,
-        "shard": 26,
-        "candidate_id": "EE-RHR:cd3ef8c3-f24a-43d6-b1bf-42f15417b4cd",
-        "release_tag": "dce-harvest-46293008509"
+        "dce_run_id": 46326145215,
+        "shard": 10,
+        "candidate_id": "PL-BZP:08df4b85-b548-94c2-9ef4-5c0001e7f52e",
+        "release_tag": "dce-harvest-46326145215"
       },
       "evidence_quality": {
         "raw_status": null,
         "documents_with_text": null,
         "text_chars": null,
-        "attributed_compact_snippets": 12,
+        "attributed_compact_snippets": 3,
         "artifact_lookup_required_snippets": 0,
         "all_compact_snippets_document_attributed": true
       },
       "evidence": {
-        "entity_geography": [
-          {
-            "text": "ionaalselt vähem ja arvutatakse valemiga: \"pakkumuse väärtus\" / \"suurim väärtus\" * \"osakaal\". ===== FILE: files/files_unpacked/317145_vastavustingimused.pdf ===== 1 / 3 Koostatud 30.10.2026 11:28:56 https://riigihanked.riik.ee/rhr-web/#/procurement/10990744/general-info VASTAVUSTINGIMUSED Viitenumber: 317145 Hankija: Eesti Laulu- ja Tantsupeo Sihtasutus (90005188) Hange: 2028. aasta laulu- ja tantsupeo „OLEMISE VIIS“ meenete kontsessioon EL NÕUKOGU SANKTSIOON. ALLTÖÖVÕTJAD JA TARNIJAD. Pakkuja kinnitab, et ta ei k…",
-            "source": "files/files_unpacked/317145_vastavustingimused.pdf",
-            "source_url": null,
-            "source_sha256": "0a5850886aa7cdd068db6b2b1a86019c9744287957db4a97bb64ff29064c16e2",
-            "source_kind": "pdf",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": false,
-            "artifact_lookup_required": false
-          },
-          {
-            "text": "1 või 2 nimetatud isiku, asutuse või muu üksuse esindaja või tegutseb sellise isiku juhiste alusel. Hankija lükkab tagasi pakkumuse, mille alusel sõlmitav hankeleping oleks RSanS § 7 lg 1 alusel tühine. Määrust kohaldatakse riigihangetele alates rahvusvahelisest piirmäärast. NÕUKOGU MÄÄRUS (EL) 2022/576, 8. aprill 2022, millega muudetakse määrust (EL) nr 833/2014, mis käsitleb piiravaid meetmeid seoses Venemaa tegevusega, mis destabiliseerib olukorda Ukrainas. Küsimused ettevõtjale: 1. Pakkuja kinnitab, et ta ei k…",
-            "source": "files/files_unpacked/317145_vastavustingimused.pdf",
-            "source_url": null,
-            "source_sha256": "0a5850886aa7cdd068db6b2b1a86019c9744287957db4a97bb64ff29064c16e2",
-            "source_kind": "pdf",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": false,
-            "artifact_lookup_required": false
-          }
-        ],
-        "turnover_financial": [
-          {
-            "text": "alueDataTypeCode listID=\"ResponseDataType\" listAgencyID=\"EU-COM-GROW\" listVersionID=\"2.0.2\">EVIDENCE_IDENTIFIER d3dfb714-f558-4512-bbc5-e456fa2339de CRITERION.SELECTION.ECONOMIC_FINANCIAL_STANDING.TURNOVER.SPECIFIC_AVERAGE Keskmine konkreetne käive Ettevõtja keskmine konkreetne aastakäive lepinguga hõlmatud valdkonnas on asjaomases teates, hankedokumentides või Euroopa ühtses hankedokumendis nõutud aastate jooksul järgmine: c753a2c5-59e6-4970-b6eb-27224e96bf76 RHS § 100 lg 1 p 4 „andmed pakkuja või taotleja netokä…",
-            "source": "files/files_unpacked/317145_ESPD_v2.0_laiendatud.xml",
-            "source_url": null,
-            "source_sha256": "9293781d55440546140e967e536fbd31d711841abea691c6b6ca7921c35330c3",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          }
-        ],
-        "certifications_partner": [
-          {
-            "text": "EVIDENCE_IDENTIFIER 5a8dea31-5db9-4e03-862b-07810aa6a7fd CRITERION.OTHER.EO_DATA.CONTRIBUTIONS_CERTIFICATES Ettevõtja kinnitused maksude tasumise kohta Kas ettevõtja saab esitada tõendi sotsiaalkindlustusmaksete ja maksude tasumise kohta või esitada teabe, mis võimaldaks avaliku sektori hankijal või võrgustiku sektori hankijal saada sellise teabe otse ükskõik millise liikmesriigi tasuta andmebaasist? c753a2c5-59e6-4970-b6eb-27224e96bf76 <cbc:Descripti",
-            "source": "files/files_unpacked/317145_ESPD_v2.0_laiendatud.xml",
-            "source_url": null,
-            "source_sha256": "9293781d55440546140e967e536fbd31d711841abea691c6b6ca7921c35330c3",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          }
-        ],
-        "subcontracting_consortium": [
-          {
-            "text": "EVIDENCE_IDENTIFIER 72c0c4b1-ca50-4667-9487-461f3eed4ed7 CRITERION.OTHER.EO_DATA.SUBCONTRACTS_WITH_THIRD_PARTIES Teave nende allhankijate kohta, kelle näitajatele ettevõtja ei tugine Kas ettevõtja kavatseb sõlmida lepingu mis tahes osa kohta allhanke kolmanda isikuga? c753a2c5-59e6-4970-b6eb-27224e96bf76 <cbc:LocaleCode listID=\"LanguageCodeEU\" listAgencyName=\"E",
-            "source": "files/files_unpacked/317145_ESPD_v2.0_laiendatud.xml",
-            "source_url": null,
-            "source_sha256": "9293781d55440546140e967e536fbd31d711841abea691c6b6ca7921c35330c3",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          }
-        ],
-        "deliverables_scope": [
-          {
-            "text": "===== FILE: files/files_unpacked/317145_ESPD_v2.0_laiendatud.xml ===== <QualificationApplicationRequest xmlns:ext=\"urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2\" xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:QualificationApplicationRequest-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:efac=\"http://data.europa.eu/p27/eforms-ubl-extension-aggregate-componen…",
-            "source": "files/files_unpacked/317145_ESPD_v2.0_laiendatud.xml",
-            "source_url": null,
-            "source_sha256": "9293781d55440546140e967e536fbd31d711841abea691c6b6ca7921c35330c3",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          }
-        ],
         "sla_onsite": [
           {
-            "text": "onID=\"2.0.2\">CRITERION.EXCLUSION.CONVICTIONS.PARTICIPATION_IN_CRIMINAL_ORGANISATION Osalemine kuritegelikus organisatsioonis Kas ettevõtja ise või tema haldus-, juht- või järelevalveorgani liige või isik, kellel on volitused seda ettevõtjat esindada, tema nimel otsuseid teha või teda kontrollida, on lõpliku süüdimõistva kohtuotsusega süüdi mõistetud kuritegelikus organisatsioonis osalemise eest kõige rohkem viimase viie aasta jooksul või kehtib süüdimõistvas kohtuotsuses sätestatud kõrvalejäämise kohustus endiselt…",
-            "source": "files/files_unpacked/317145_ESPD_v2.0_laiendatud.xml",
+            "text": "awo dostępu do swoich danych oraz otrzymania ich kopii; 2) prawo do sprostowania (poprawiania) swoich danych osobowych; 3) prawo do ograniczenia przetwarzania danych osobowych; 4) prawo do sprzeciwu oraz usunięcia danych osobowych; 5) prawo do wniesienia skargi do Prezes UODO (na adres Urzędu Ochrony Danych Osobowych, ul. Stanisława Moniuszki 1A, 00-014 Warszawa). ===== FILE: files/portal_page_http.txt ===== Postępowanie: DRUK I DOSTAWA WYDAWNICTW ORAZ MIESIĘCZNIKA „TWÓJ DORADCA ROLNICZY RYNEK” NA RZECZ DOLNOŚLĄSK…",
+            "source": "files/portal_page_http.txt",
             "source_url": null,
-            "source_sha256": "9293781d55440546140e967e536fbd31d711841abea691c6b6ca7921c35330c3",
+            "source_sha256": "6d49c77453f408724e0eed71025b97dcce38d86ec161334b9a2753a5f46aba72",
             "source_kind": "text",
             "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
+            "raw_machine_format": false,
             "artifact_lookup_required": false
           },
           {
-            "text": "esindada, tema nimel otsuseid teha või teda kontrollida, on karistatud kuritegelikus ühenduses osalemise eest\". Kui hankemenetlusest kõrvaldamise alus esineb, võib ettevõtja soovi korral esitada tõendeid selle kohta, et ta on võtnud meetmeid oma usaldusväärsuse taastamiseks. Heastamise võimalus on ettevõtjal juhul, kui tegemist on rahvusvahelist piirmäära ületava hankega või hankija on selle hanke alusdokumentides ette näinud. ET 7c637c0c-7703-4389-ba52-02997a055bd7 ON* 8a42266c5fb24e32ff421942459d66ac-1.1 Mis on …",
-            "source": "files/files_unpacked/317145_ESPD_v2.0_laiendatud.xml",
+            "text": "Osobowych, ul. Stanisława Moniuszki 1A, 00-014 Warszawa). ===== FILE: files/portal_page_http.txt ===== Postępowanie: DRUK I DOSTAWA WYDAWNICTW ORAZ MIESIĘCZNIKA „TWÓJ DORADCA ROLNICZY RYNEK” NA RZECZ DOLNOŚLĄSKIEGO OŚRODKA DORADZTWA ROLNICZEGO Z SIEDZIBĄ WE WROCŁAWIU (Nr wewn. sprawy: AG.260.31.2026) - Platforma Zakupowa @{ appsTranslations[resolvedActiveApplication] } Załóż profil wykonawcy Zaloguj się Zaloguj się Zamknij Wykonawca Zamawiający Powrót do wyboru Logowanie jako zamawiający Zamknij Podaj adres e-mail…",
+            "source": "files/portal_page_http.txt",
             "source_url": null,
-            "source_sha256": "9293781d55440546140e967e536fbd31d711841abea691c6b6ca7921c35330c3",
+            "source_sha256": "6d49c77453f408724e0eed71025b97dcce38d86ec161334b9a2753a5f46aba72",
             "source_kind": "text",
             "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
+            "raw_machine_format": false,
             "artifact_lookup_required": false
           }
         ],
-        "term_value": [
+        "ip_data_security": [
           {
-            "text": "===== FILE: files/files_unpacked/317145_ESPD_v2.0_laiendatud.xml ===== <QualificationApplicationRequest xmlns:ext=\"urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2\" xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:QualificationApplicationRequest-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:efac=\"http://data.europa.eu/p27/eforms-ubl-extension-aggregate-componen…",
-            "source": "files/files_unpacked/317145_ESPD_v2.0_laiendatud.xml",
-            "source_url": null,
-            "source_sha256": "9293781d55440546140e967e536fbd31d711841abea691c6b6ca7921c35330c3",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          },
-          {
-            "text": "D_v2.0_laiendatud.xml ===== <QualificationApplicationRequest xmlns:ext=\"urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2\" xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:QualificationApplicationRequest-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:efac=\"http://data.europa.eu/p27/eforms-ubl-extension-aggregate-components/1\" xmlns:efbc=\"http://data.europa.eu/p27…",
-            "source": "files/files_unpacked/317145_ESPD_v2.0_laiendatud.xml",
-            "source_url": null,
-            "source_sha256": "9293781d55440546140e967e536fbd31d711841abea691c6b6ca7921c35330c3",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          }
-        ],
-        "forms_signatures": [
-          {
-            "text": "===== FILE: files/files_unpacked/317145_ESPD_v2.0_laiendatud.xml ===== <QualificationApplicationRequest xmlns:ext=\"urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2\" xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:QualificationApplicationRequest-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:efac=\"http://data.europa.eu/p27/eforms-ubl-extension-aggregate-componen…",
-            "source": "files/files_unpacked/317145_ESPD_v2.0_laiendatud.xml",
-            "source_url": null,
-            "source_sha256": "9293781d55440546140e967e536fbd31d711841abea691c6b6ca7921c35330c3",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": true,
-            "artifact_lookup_required": false
-          },
-          {
-            "text": "N</cbc:TypeCode> <cbc:ValueDataTypeCode listID=\"ResponseDataType\" listAgencyID=\"EU-COM-GROW\" listVersionID=\"2.0.2\">EVIDENCE_IDENTIFIER</cbc:ValueDataTypeCode> </cac:TenderingCriterionProperty> </cac:SubsidiaryTenderingCriterionPropertyGroup> </cac:TenderingCriterionPropertyGroup> </cac:TenderingCriterion> </QualificationApplicationRequest> ===== FILE: files/files_unpacked/317145_hankepass_taiendavate_selgitustega.pdf ===== 1 / 21 Koostatud 30.10.2026 11:01:13 https://riigihanked.riik.ee/rhr-web/#/procurement/10990…",
-            "source": "files/files_unpacked/317145_hankepass_taiendavate_selgitustega.pdf",
-            "source_url": null,
-            "source_sha256": "443e2a1881a4c8f2e1b5a798d3c12dc7be0738c7aaf5920d813ac20b5a9557d5",
+            "text": "ieprzerwanie do upływu terminu związania ofertą lub złożył wniosek o zwrot wadium w przypadku, o którym mowa w art. 98 ust. 2 pkt 3; 15. oferta wariantowa nie została złożona lub nie spełnia minimalnych wymagań określonych przez zamawiającego, w przypadku gdy zamawiający wymagał jej złożenia; 16. jej przyjęcie naruszałoby bezpieczeństwo publiczne lub istotny interes bezpieczeństwa państwa, a tego bezpieczeństwa lub interesu nie można zagwarantować w inny sposób; 17. obejmuje ona urządzenia informatyczne lub oprogr…",
+            "source": "files/SWZ z za_cznikami DRUK 2027-2028.pdf",
+            "source_url": "https://platformazakupowa.pl/file/get_new/4708a17c5ab34da094d11d5c33e975e2.pdf",
+            "source_sha256": "3f1a74f1951217918a91551ec782150e5d4c1d3d645e23e64b7cd83f727f076d",
             "source_kind": "pdf",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
             "raw_machine_format": false,
             "artifact_lookup_required": false
           }
