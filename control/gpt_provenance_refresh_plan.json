@@ -1,12 +1,12 @@
 {
   "schema": "DCE_PROVENANCE_REFRESH_PLAN_V4_REAL_SHARD_ARTIFACT_NAME",
-  "source_inbox_updated_at": "2026-11-30T06:07:02.467659+00:00",
-  "eligible_legacy_reviews": 114,
-  "selected": 3,
+  "source_inbox_updated_at": "2026-12-01T08:49:00.554684+00:00",
+  "eligible_legacy_reviews": 115,
+  "selected": 5,
   "release_count": 2,
   "release_tags": [
     "dce-harvest-44580039881",
-    "dce-harvest-45292950461"
+    "dce-harvest-45008910866"
   ],
   "items": [
     {
@@ -21,26 +21,48 @@
       "portal": "IRELAND_ETENDERS"
     },
     {
-      "candidate_id": "IE:9461617",
-      "dce_run_id": 45292950461,
-      "source_shard": 13,
-      "workflow_artifact_name": "dce-shard-13",
-      "release_tag": "dce-harvest-45292950461",
-      "archive_name": "candidate-IE-9461617.tar.gz",
+      "candidate_id": "TED:790327-2026",
+      "dce_run_id": 45008910866,
+      "source_shard": 0,
+      "workflow_artifact_name": "dce-shard-0",
+      "release_tag": "dce-harvest-45008910866",
+      "archive_name": "candidate-TED-790327-2026.tar.gz",
       "spm_fit_band": "HOT",
-      "score": 71,
-      "portal": "IRELAND_ETENDERS"
+      "score": 69,
+      "portal": "TED"
     },
     {
-      "candidate_id": "IE:9437374",
-      "dce_run_id": 45292950461,
-      "source_shard": 8,
-      "workflow_artifact_name": "dce-shard-8",
-      "release_tag": "dce-harvest-45292950461",
-      "archive_name": "candidate-IE-9437374.tar.gz",
-      "spm_fit_band": "HOT",
-      "score": 67,
-      "portal": "IRELAND_ETENDERS"
+      "candidate_id": "TED:779855-2026",
+      "dce_run_id": 45008910866,
+      "source_shard": 4,
+      "workflow_artifact_name": "dce-shard-4",
+      "release_tag": "dce-harvest-45008910866",
+      "archive_name": "candidate-TED-779855-2026.tar.gz",
+      "spm_fit_band": "GOOD",
+      "score": 60,
+      "portal": "TED"
+    },
+    {
+      "candidate_id": "PL-BZP:08df46fa-c229-33ab-7343-eb000163b214",
+      "dce_run_id": 45008910866,
+      "source_shard": 0,
+      "workflow_artifact_name": "dce-shard-0",
+      "release_tag": "dce-harvest-45008910866",
+      "archive_name": "candidate-PL-BZP-08df46fa-c229-33ab-7343-eb000163b214.tar.gz",
+      "spm_fit_band": "GOOD",
+      "score": 40,
+      "portal": "PL_EZAMOWIENIA"
+    },
+    {
+      "candidate_id": "CY-EPPS:9297719",
+      "dce_run_id": 45008910866,
+      "source_shard": 0,
+      "workflow_artifact_name": "dce-shard-0",
+      "release_tag": "dce-harvest-45008910866",
+      "archive_name": "candidate-CY-EPPS-9297719.tar.gz",
+      "spm_fit_band": "MAYBE",
+      "score": 21,
+      "portal": "CYPRUS_EPPS"
     }
   ],
   "policy": "HOT/GOOD/MAYBE legacy evidence only. Exact dce-shard-<source_shard> workflow artifact is preferred because it contains the original worker output; immutable canonical release bundle is fallback. No procurement fact or verdict is changed."
