@@ -1,6 +1,6 @@
 {
   "schema": "DCE_AUTHENTICITY_BACKLOG_DIAGNOSTIC_V1",
-  "latest_source_dce_run_id": 46484166997,
+  "latest_source_dce_run_id": 46608715181,
   "total_inbox_rows": 160,
   "dce_authenticity_rows": 20,
   "portal_counts": {
@@ -8,13 +8,13 @@
     "DE_DOE": 2,
     "ES_PLACSP": 2,
     "GENERIC_PUBLIC_PAGE": 2,
-    "GR_KHMDHS": 2,
     "PL_EZAMOWIENIA": 2,
     "SK_UVO": 2,
     "TED": 2,
-    "WORLD_BANK": 1,
+    "WORLD_BANK": 2,
     "ZA_ETENDERS": 1,
     "EE_RHR": 1,
+    "GR_KHMDHS": 1,
     "LV_IUB": 1
   },
   "status_counts": {
@@ -45,14 +45,6 @@
     },
     {
       "portal": "GENERIC_PUBLIC_PAGE",
-      "blocked": 2,
-      "likely_public_recovery_target": 0,
-      "reason_counts": {
-        "NON_AUTHORITATIVE": 2
-      }
-    },
-    {
-      "portal": "GR_KHMDHS",
       "blocked": 2,
       "likely_public_recovery_target": 0,
       "reason_counts": {
@@ -92,6 +84,14 @@
       }
     },
     {
+      "portal": "WORLD_BANK",
+      "blocked": 2,
+      "likely_public_recovery_target": 0,
+      "reason_counts": {
+        "NON_AUTHORITATIVE": 2
+      }
+    },
+    {
       "portal": "EE_RHR",
       "blocked": 1,
       "likely_public_recovery_target": 0,
@@ -100,7 +100,7 @@
       }
     },
     {
-      "portal": "LV_IUB",
+      "portal": "GR_KHMDHS",
       "blocked": 1,
       "likely_public_recovery_target": 0,
       "reason_counts": {
@@ -108,7 +108,7 @@
       }
     },
     {
-      "portal": "WORLD_BANK",
+      "portal": "LV_IUB",
       "blocked": 1,
       "likely_public_recovery_target": 0,
       "reason_counts": {
@@ -159,12 +159,12 @@
         "notice_url": "https://pubblicitalegale.anticorruzione.it/bandi/fe511593-3ec0-4bd8-8a9a-44dccbe35655?ricercaArchivio=false"
       },
       {
-        "candidate_id": "GR-KHMDHS:26PROC020184671",
-        "portal": "GR_KHMDHS",
-        "title": "Διακήρυξη Ηλεκτρονικού Δημόσιου Ανοιχτού διαγωνισμού με Α/Α ΕΣΗΔΗΣ: 590119 (\"Υπηρεσίες Εκτύπωσης\", ΣΤ065)",
-        "buyer": "ΥΠΟΥΡΓΕΙΟ ΜΕΤΑΝΑΣΤΕΥΣΗΣ ΚΑΙ ΑΣΥΛΟΥ",
+        "candidate_id": "PL-BZP:08df43dd-e77f-9d37-c1c5-d500019431ab",
+        "portal": "PL_EZAMOWIENIA",
+        "title": "Zakup licencji wsparcia Producenta systemu low code",
+        "buyer": "UNIWERSYTET MEDYCZNY W LUBLINIE",
         "status": "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED",
-        "notice_url": "https://cerpp.eprocurement.gov.gr/upgkimdis/unprotected/home.xhtml?referenceNumber=26PROC020184671"
+        "notice_url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df43dd-e77f-9d37-c1c5-d500019431ab"
       }
     ],
     "AUTH_REQUIRED": [
