@@ -125,7 +125,6 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **TED:807756-2026** · FRA · p=68 · deadline=2026-12-16T01:00:00+00:00 · blockers=none · France – Printing services – Accord-cadre à bons de commande pour l'impression des éditions de Jura Tourisme et Attractivité
 - **TED:788635-2026** · FRA · p=68 · deadline=2026-12-21T01:00:00+00:00 · blockers=none · France – Multi-modal courier services – Service d'externalisation de la gestion de l'impression des documents, de leur mise sous pli et affranchissement des courriers sortants de la MDPH du Val de Marne.
 - **TED:812596-2026** · FRA · p=68 · deadline=2026-12-23T01:00:00+00:00 · blockers=none · France – Digital printing services – 2026EPC0011 - IMPRESSION ET FABRICATION DE SUPPORT DE COMMUNICATION ET DE SIGNALETIQUE EVENEMENTIELLE
-- **TED:762945-2026** · FRA · p=66 · deadline=2026-12-03T02:00:00+00:00 · blockers=none · France – Printing services – Accord-cadre de services de publications et d'impression de 2027 à 2030 (5 lots) Groupement de commande entre le Ville de Menton et le Centre Communal d'Aide Sociale de la Ville de Menton pour l'achat de prestations d'imprimerie
 - **TED:795129-2026** · FRA · p=66 · deadline=2026-12-15T02:00:00+00:00 · blockers=none · France – Printing services – Impression de divers documents pour la commune de Choisy-le-Roi
 - **TED:812154-2026** · FRA · p=66 · deadline=2026-12-23T01:00:00+00:00 · blockers=none · France – Printing services – Impression des supports de Communication de la Ville de Beaucaire - Relance du lot n°6
 - **TED:819219-2026** · FRA · p=66 · deadline=2026-12-23T21:59:00+00:00 · blockers=none · France – Reprographic services – 26SERV09 - Accord-cadre à bons de commande de prestations de travaux d'impression de produits de communication
@@ -134,6 +133,7 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **FR-BOAMP:26-100852** · FR · p=64 · deadline=2026-12-03T11:00:00+00:00 · blockers=none · IMPRESSION, FAÇONNAGE, MISE SOUS PLI ET ROUTAGE DE SUPPORTS DE COMMUNICATION POUR LES SERVICES DU DEPARTEMENT DE LOT-ET-GARONNE - 4 Lots
 - **FR-BOAMP:26-108087** · FR · p=64 · deadline=2026-12-03T12:00:00+00:00 · blockers=none · TRAVAUX D'IMPRESSION
 - **FR-BOAMP:26-106419** · FR · p=64 · deadline=2026-12-04T11:00:00+00:00 · blockers=none · Le présent marché a pour objet le maquettage, l’impression et le routage de la revue 17ECO de la Chambre de Commerce et d’Industrie Charente-Maritime.
+- **FR-BOAMP:26-104187** · FR · p=64 · deadline=2026-12-08T12:00:00+00:00 · blockers=none · 2026-032 - Prestation E-Mailing et hébergement des diffusions presse
 
 ## promo_goods
 - **TED:805980-2026** · FRA · p=60 · deadline=2026-12-17T01:00:00+00:00 · blockers=none · France – Exhibition, fair and congress organisation services – Prestations de gestion et d'exploitation des stands modulaires d'OPCO Mobilités
