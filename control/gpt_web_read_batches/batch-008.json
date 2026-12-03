@@ -1,13 +1,58 @@
 {
   "schema": "GPT_WEB_READ_BATCH_V3_PROVENANCE_REFRESH",
-  "generated_at": "2026-12-03T04:18:08.914521+00:00",
-  "source_inbox_updated_at": "2026-12-02T06:17:14.911113+00:00",
-  "latest_source_dce_run_id": 46822242969,
+  "generated_at": "2026-12-03T07:10:40.249002+00:00",
+  "source_inbox_updated_at": "2026-12-03T07:10:38.654431+00:00",
+  "latest_source_dce_run_id": 47054525754,
   "batch_index": 8,
   "start_rank": 81,
   "end_rank": 90,
   "count": 10,
   "items": [
+    {
+      "candidate_id": "EE-RHR:1e092b50-7f3e-408f-846c-9a85bb2352d8",
+      "title": "Dokumendiskännerid, nendega seotud tarkvara litsentsid ja tootetugi",
+      "buyer": "Siseministeeriumi infotehnoloogia- ja arenduskeskus",
+      "portal": "EE_RHR",
+      "notice_url": "https://riigihanked.riik.ee/rhr-web/#/procurement/10939804/general-info",
+      "deadline": "2026-12-10T13:00:00+00:00",
+      "estimated_value": 2000000.0,
+      "currency": "EUR",
+      "review_stage": "BUSINESS_GATES",
+      "gate_readiness": true,
+      "content_quality": "SUBSTANTIVE_DCE_PRESENT",
+      "evidence_gate_coverage": 10,
+      "spm_post_dce_score": 30,
+      "spm_fit_band": "MAYBE",
+      "spm_fit_reasons": [
+        "application-support",
+        "software-resale"
+      ],
+      "spm_friction_signals": [],
+      "deadline_authority_status": "UNKNOWN_NO_DCE_DEADLINE_PARSED",
+      "deadline_conflict": false,
+      "authoritative_submission_date": null,
+      "source_dce_run_id": 45613087434,
+      "source_shard": 16,
+      "review_key": "7d68137c33fed9cfd1c4bc285fbe44d3c26ecf2d955fd3b9abbf6e88c45ad7b9",
+      "artifact_locator": {
+        "dce_run_id": 45613087434,
+        "shard": 16,
+        "candidate_id": "EE-RHR:1e092b50-7f3e-408f-846c-9a85bb2352d8",
+        "release_tag": "dce-harvest-45613087434"
+      },
+      "evidence_quality": {
+        "raw_status": null,
+        "documents_with_text": null,
+        "text_chars": null,
+        "attributed_compact_snippets": 0,
+        "artifact_lookup_required_snippets": 0,
+        "all_compact_snippets_document_attributed": false
+      },
+      "evidence": {},
+      "provenance_override": null,
+      "evidence_instruction": "A compact snippet without document path+SHA is navigation evidence only. Follow artifact_locator before resolving a mandatory gate from legacy/unattributed material. Raw machine-format text is display-cleaned but must still be checked against its source artifact.",
+      "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
+    },
     {
       "candidate_id": "MT-EPPS:14304553",
       "title": "SPD1/2026/065 - Tender for the Printing and Delivery of THINK Magazines for the Marketing, Communications and Alumni Office of the University of Malta",
@@ -29,7 +74,7 @@
       "spm_friction_signals": [],
       "deadline_authority_status": "CONSISTENT_AUTHORITATIVE_SUBMISSION_DATE",
       "deadline_conflict": false,
-      "authoritative_submission_date": null,
+      "authoritative_submission_date": "2026-12-14",
       "source_dce_run_id": 46608715181,
       "source_shard": 8,
       "review_key": "8fc212c10290e206b5d8eba86d7264e29bc3c474975d593ecbabc2a8b2157f94",
@@ -40,14 +85,269 @@
         "release_tag": "dce-harvest-46608715181"
       },
       "evidence_quality": {
-        "raw_status": null,
-        "documents_with_text": null,
-        "text_chars": null,
-        "attributed_compact_snippets": 0,
+        "raw_status": "DOWNLOADED_PUBLIC",
+        "documents_with_text": 11,
+        "text_chars": 78629,
+        "attributed_compact_snippets": 23,
         "artifact_lookup_required_snippets": 0,
-        "all_compact_snippets_document_attributed": false
+        "all_compact_snippets_document_attributed": true
       },
-      "evidence": {},
+      "evidence": {
+        "entity_geography": [
+          {
+            "text": "SECTION 1 - Exclusion (including Blacklisting) and Selection Criteria We hereby confirm that both the contractor and any sub-contractor/s, if any, engaged throughout the execution of the contract do not fall under any of the exclusion grounds or are blacklisted under any offence listed under Part VI of the Public Procurement Regulations as per Instructions to Tenderers. I Confirm SECTION 2 - Eligibility and Administrative Information Tenderer’s Declaration - In response to your invitation to tender for this contra…",
+            "source": "files/18607_14304553_unpacked/1_c4t_14304553_1.xml",
+            "source_url": null,
+            "source_sha256": "35e234a79774f6680a8889a5279cf77c760d9fa2d02083fd41e9a9cd1af3ca03",
+            "source_kind": "text",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "d-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> We hereby confirm that both the contractor and any sub-contractor/s, if any, engaged throughout the execution of the contract do not fall under any of the exclusion grounds or are blacklisted under any offence listed under Part VI of the Public Procurement Regulations as per Instructions to Tenderers. I Confirm SECTION 2 - Eligibility and Administrative Information Tenderer’s Declaration - In response to your invitation to tender for this co…",
+            "source": "files/18607_14304553_unpacked/1_c4t_14304553_1.xml",
+            "source_url": null,
+            "source_sha256": "35e234a79774f6680a8889a5279cf77c760d9fa2d02083fd41e9a9cd1af3ca03",
+            "source_kind": "text",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "artifact_lookup_required": false
+          }
+        ],
+        "references_experience": [
+          {
+            "text": "derers.]]> 100 <![CDATA[In addition to the confirmations outlined in the TTO, I/We declare that, as part of our technical offer, we confirm that the supplies will be delivered and that the services or works will be carried out in full compliance with the Technical Specifications/Terms of Reference (Section 3) and as detailed in the Financial Bid Form/Bill of Quantities. Furthermore, I/We assume full and sole responsibility for ensuring adherence to all relevant standards, laws, and regulations governing the suppli…",
+            "source": "files/18607_14304553_unpacked/1_c4t_14304553_1.xml",
+            "source_url": null,
+            "source_sha256": "35e234a79774f6680a8889a5279cf77c760d9fa2d02083fd41e9a9cd1af3ca03",
+            "source_kind": "text",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "ls=\"50\"> <label>If Applicable, kindly submit the name of the sub-contractor/s and the relative percentage of works, services or supplies to be subcontracted.</label> <value/> <relevant-doc/> </criterion> </section> </envelope> <pub-key>MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCHuDOwrYtZdHbZ5Mfbp/2x/5tcjycfvuiin86Oml45yXApb4kzHVKRhLQL6xXIMbvEZCCDxgIMjPRR0+sy4UkldoEgf7MSmGWCjXfEf7vGu1+5wGvby8hSDll4p7+qrOS08MsgTeCD8yynd+9MzHhsu2Dq/FgonDJShNt2S8ajjwIDAQAB</pub-key> </c4t> ===== FILE: files/18607_14304553_unpacked/2_Tende…",
+            "source": "files/18607_14304553_unpacked/2_Tender Document.pdf",
+            "source_url": null,
+            "source_sha256": "da8881cc9f81dfcf6199e5e8fa564fa06ef997d72466c4d0cb19b998a131ba04",
+            "source_kind": "pdf",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ],
+        "certifications_partner": [
+          {
+            "text": "e/> We are not bankrupt or under an administration appointed by the Court, or under proceedings leading to a declaration of bankruptcy. We also declare that we have not been convicted criminally, or found guilty of professional misconduct. Furthermore, we are up-to-date in the payment of social security contributions and other taxes. We accept that we shall be excluded from participation in the award of this tender if compliance certificates in respect of these declarations are not submitted by the indicated dates…",
+            "source": "files/18607_14304553_unpacked/1_c4t_14304553_1.xml",
+            "source_url": null,
+            "source_sha256": "35e234a79774f6680a8889a5279cf77c760d9fa2d02083fd41e9a9cd1af3ca03",
+            "source_kind": "text",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "l be packed by sturdy packages to eliminate damages due to logistical arrangements up to the destination and accordingly marked and labelled with regards to the handling procedures during transit. 29.3 The packaging shall remain the property of the Contractor, subject to respect for the environment. 29.5 Each delivery is to be accompanied by a packing list and other delivery documents, which are to clearly indicate the Contract Number. 29.6 All relevant packages are to be marked as follows: THINK Magazine Universi…",
+            "source": "files/18607_14304553_unpacked/2_Tender Document.pdf",
+            "source_url": null,
+            "source_sha256": "da8881cc9f81dfcf6199e5e8fa564fa06ef997d72466c4d0cb19b998a131ba04",
+            "source_kind": "pdf",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ],
+        "insurance_bonds": [
+          {
+            "text": "<pub-key>MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCHuDOwrYtZdHbZ5Mfbp/2x/5tcjycfvuiin86Oml45yXApb4kzHVKRhLQL6xXIMbvEZCCDxgIMjPRR0+sy4UkldoEgf7MSmGWCjXfEf7vGu1+5wGvby8hSDll4p7+qrOS08MsgTeCD8yynd+9MzHhsu2Dq/FgonDJShNt2S8ajjwIDAQAB</pub-key> </c4t> ===== FILE: files/18607_14304553_unpacked/2_Tender Document.pdf ===== Version 2.8 Departmental e-procurement document 1 Reference number: SPD1/2026/065 SUPPLIES TENDER FOR THE PRINTING AND DELIVERY OF THINK MAGAZINES FOR THE MARKETING, COMMUNICATIONS & ALUMNI OFFICE OF THE UN…",
+            "source": "files/18607_14304553_unpacked/2_Tender Document.pdf",
+            "source_url": null,
+            "source_sha256": "da8881cc9f81dfcf6199e5e8fa564fa06ef997d72466c4d0cb19b998a131ba04",
+            "source_kind": "pdf",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "Bond, the contractor is to be requested to; either submit a separate Performance Guarantee for the additional contract; or else submit a new Single Bond to cover the new total contracts value or submit an amendment to the original Single Bond specifying the new amount. If an Economic Operator chooses to make use of the Single Bond, he must submit a letter from the respective Contracting Authority specifying that the amount of the Single Bond covers the new Contract, otherwise the new Contract Agreement would not b…",
+            "source": "files/18607_14304553_unpacked/2_Tender Document.pdf",
+            "source_url": null,
+            "source_sha256": "da8881cc9f81dfcf6199e5e8fa564fa06ef997d72466c4d0cb19b998a131ba04",
+            "source_kind": "pdf",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ],
+        "subcontracting_consortium": [
+          {
+            "text": "ry=\"1\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> This tender is valid for a period of 90 days from the final date for submission of tenders. If our tender is accepted, we undertake to provide a Performance Guarantee of 4 percent of the contract value as dictated by the applicable General Conditions. Agreed Power of Attorney (In case of a Joint Venture/Consortium/Group of Economic Operators this section is mandatory) (In case of a Joint Venture/Consortium/Group of Economic Ope…",
+            "source": "files/18607_14304553_unpacked/1_c4t_14304553_1.xml",
+            "source_url": null,
+            "source_sha256": "35e234a79774f6680a8889a5279cf77c760d9fa2d02083fd41e9a9cd1af3ca03",
+            "source_kind": "text",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "uded-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> This tender is valid for a period of 90 days from the final date for submission of tenders. If our tender is accepted, we undertake to provide a Performance Guarantee of 4 percent of the contract value as dictated by the applicable General Conditions. Agreed Power of Attorney (In case of a Joint Venture/Consortium/Group of Economic Operators this section is mandatory) (In case of a Joint Venture/Consortium/Group of Economic Operators) We …",
+            "source": "files/18607_14304553_unpacked/1_c4t_14304553_1.xml",
+            "source_url": null,
+            "source_sha256": "35e234a79774f6680a8889a5279cf77c760d9fa2d02083fd41e9a9cd1af3ca03",
+            "source_kind": "text",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "artifact_lookup_required": false
+          }
+        ],
+        "deliverables_scope": [
+          {
+            "text": "eneral directive, standard regime File Associated : ===== FILE: files/18607_14304553_unpacked/1_c4t_14304553_1.xml ===== SECTION 1 - Technical Specifications 100 For Internal Use: Section 1: Compliant? 100",
+            "source": "files/18607_14304553_unpacked/1_c4t_14304553_1.xml",
+            "source_url": null,
+            "source_sha256": "35e234a79774f6680a8889a5279cf77c760d9fa2d02083fd41e9a9cd1af3ca03",
+            "source_kind": "text",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "the Instructions to Tenderers.]]> 100 <![CDATA[In addition to the confirmations outlined in the TTO, I/We declare that, as part of our technical offer, we confirm that the supplies will be delivered and that the services or works will be carried out in full compliance with the Technical Specifications/Terms of Reference (Section 3) and as detailed in the Financial Bid Form/Bill of Quantities. Furthermore, I/We assume full and sole responsibility for ensuring adherence to all relevant standards, laws, and regulatio…",
+            "source": "files/18607_14304553_unpacked/1_c4t_14304553_1.xml",
+            "source_url": null,
+            "source_sha256": "35e234a79774f6680a8889a5279cf77c760d9fa2d02083fd41e9a9cd1af3ca03",
+            "source_kind": "text",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "artifact_lookup_required": false
+          }
+        ],
+        "sla_onsite": [
+          {
+            "text": "Agreed We note that we take full responsibility to submit the electronic documentation required well before the tender submission deadline in order to avoid last minute upload restrictions. We agree that the GoM will not be responsible for late submissions due to reasons outside its control, such as internet latency, service unavailability, online payment failure and internet access. Agreed This tender is valid for a period of 90 days from the final date for submission of tenders. If our tender is accepted, we und…",
+            "source": "files/18607_14304553_unpacked/1_c4t_14304553_1.xml",
+            "source_url": null,
+            "source_sha256": "35e234a79774f6680a8889a5279cf77c760d9fa2d02083fd41e9a9cd1af3ca03",
+            "source_kind": "text",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "<![CDATA[The provisions of this tender are without prejudice to the obligations of the SPD/Contracting Authority in terms of the Freedom of Information Act (Cap. 496 of the Laws of Malta). The SPD/Contracting Authority, prior to disclosure of any information to a third party in relation any provision of this tender, which has not yet been made public, shall consult the tenderer in accordance with the provisions of the said Act, pertinent subsidiary legislation and the Code of Practice issued pursuant to the Act. S…",
+            "source": "files/18607_14304553_unpacked/1_c4t_14304553_1.xml",
+            "source_url": null,
+            "source_sha256": "35e234a79774f6680a8889a5279cf77c760d9fa2d02083fd41e9a9cd1af3ca03",
+            "source_kind": "text",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "artifact_lookup_required": false
+          }
+        ],
+        "term_value": [
+          {
+            "text": "D1/2026/065 ­ Tender for the Printing and Delivery of THINK Magazines for the Marketing, Communications and Alumni Office of the University of Malta https://ted.europa.eu/TED Page 1/4 Description: SPD1/2026/065 ­ Tender for the Printing and Delivery of THINK Magazines for the Marketing, Communications and Alumni Office of the University of Malta 5.1.1 Purpose Main nature of the contract: Supplies Main classification (cpv): 22200000 Newspapers, journals, periodicals and magazines 5.1.2 Place of performance Country …",
+            "source": "files/18607_14304553_unpacked/14304553_National Contract notice - general directive, standard regime_0.pdf",
+            "source_url": null,
+            "source_sha256": "7fa22de2e08315b1df656d52f8e890ea1ccbe425b0f9f71ce41527a02c9964c9",
+            "source_kind": "pdf",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "nder for the Printing and Delivery of THINK Magazines for the Marketing, Communications and Alumni Office of the University of Malta https://ted.europa.eu/TED Page 1/4 Description: SPD1/2026/065 ­ Tender for the Printing and Delivery of THINK Magazines for the Marketing, Communications and Alumni Office of the University of Malta 5.1.1 Purpose Main nature of the contract: Supplies Main classification (cpv): 22200000 Newspapers, journals, periodicals and magazines 5.1.2 Place of performance Country subdivision (NUT…",
+            "source": "files/18607_14304553_unpacked/14304553_National Contract notice - general directive, standard regime_0.pdf",
+            "source_url": null,
+            "source_sha256": "7fa22de2e08315b1df656d52f8e890ea1ccbe425b0f9f71ce41527a02c9964c9",
+            "source_kind": "pdf",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ],
+        "award_criteria": [
+          {
+            "text": "- Cycle 1 File Associated :<1_c4t_14304553_1.xml > #Addend a ID N/A Status Final Title Tender Document File Associated :<2_Tender Document.pdf > #Addend a ID N/A Status Final Title Forms File Associated :<3_Forms.zip > #Addend a ID 1 Status Final Title Clarifcation Note 1 File Associated :<4_Clarifcation Note 1 .pdf > List of Notices #Addend a ID 1 Status Published Title National Contract notice - general directive, standard regime File Associated :<14304553_National Contract notice - general directive, standard r…",
+            "source": "files/18607_14304553_unpacked/2_Tender Document.pdf",
+            "source_url": null,
+            "source_sha256": "da8881cc9f81dfcf6199e5e8fa564fa06ef997d72466c4d0cb19b998a131ba04",
+            "source_kind": "pdf",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ],
+        "forms_signatures": [
+          {
+            "text": "otice - general directive, standard regime.pdf > ===== FILE: files/18607_14304553_unpacked/1_c4t_14304553_1.xml ===== SECTION 1 - Technical Specifications 100 For Internal Use: Section 1: Compliant? 100 <op",
+            "source": "files/18607_14304553_unpacked/1_c4t_14304553_1.xml",
+            "source_url": null,
+            "source_sha256": "35e234a79774f6680a8889a5279cf77c760d9fa2d02083fd41e9a9cd1af3ca03",
+            "source_kind": "text",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "type=\"technical\" name=\"envelope.type.technical\" id=\"1597399534760\" pos=\"2\" sequence=\"1\" isWeighted=\"false\" extraInfo=\"\"> SECTION 1 - Technical Specifications 100 For Internal Use: Section 1: Compliant? 100 Yes No 100 0 <criterion level=\"2\" pos=\"2\" id=\"1793017268823\" mandatory=\"1\" included-in",
+            "source": "files/18607_14304553_unpacked/1_c4t_14304553_1.xml",
+            "source_url": null,
+            "source_sha256": "35e234a79774f6680a8889a5279cf77c760d9fa2d02083fd41e9a9cd1af3ca03",
+            "source_kind": "text",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "artifact_lookup_required": false
+          }
+        ],
+        "submission": [
+          {
+            "text": "documents Languages in which the procurement documents are officially available: English Languages in which the procurement documents (or their parts) are unofficially available: English Address of the procurement documents: https://www.etenders.gov.mt/epps/cft/listContractDocuments.do? resourceId=14304553 5.1.12 Terms of procurement Terms of submission: Electronic submission: Required Address for submission: https://www.etenders.gov.mt/epps/cft/viewTenders.do?resourceId=14304553 Languages in which tenders or requ…",
+            "source": "files/18607_14304553_unpacked/14304553_National Contract notice - general directive, standard regime_0.pdf",
+            "source_url": null,
+            "source_sha256": "7fa22de2e08315b1df656d52f8e890ea1ccbe425b0f9f71ce41527a02c9964c9",
+            "source_kind": "pdf",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "pening date: 14/12/2026 10:00 +01:00 Place: https://www.etenders.gov.mt/epps/cft/prepareViewCfTWS.do?resourceId=14304553 Terms of contract: The execution of the contract must be performed within the framework of sheltered employment programmes: No Electronic invoicing: Required Electronic ordering will be used: no Electronic payment will be used: no https://ted.europa.eu/TED Page 2/4 5.1.15 Techniques Framework agreement: No framework agreement Information about the dynamic purchasing system: No dynamic purchase s…",
+            "source": "files/18607_14304553_unpacked/14304553_National Contract notice - general directive, standard regime_0.pdf",
+            "source_url": null,
+            "source_sha256": "7fa22de2e08315b1df656d52f8e890ea1ccbe425b0f9f71ce41527a02c9964c9",
+            "source_kind": "pdf",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ],
+        "ip_data_security": [
+          {
+            "text": "ws: February: 1,500 copies May: 1,500 copies August: 4,000 copies November: 1,200 copies 3.5 Publications shall be securely packed in suitable quantities to prevent damage during handling and transportation. Packs shall be clearly labelled with the publication title and quantity contained therein. Magazines are to be packaged in cardboard boxes of 25–30 copies and delivered to the Marketing, Communications & Alumni office on pallets, wrapped in plastic. Boxes should have a label indicating ‘University of Malta’, t…",
+            "source": "files/18607_14304553_unpacked/2_Tender Document.pdf",
+            "source_url": null,
+            "source_sha256": "da8881cc9f81dfcf6199e5e8fa564fa06ef997d72466c4d0cb19b998a131ba04",
+            "source_kind": "pdf",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "] | N/A 3.5 | Publications shall be securely packed in suitable quantities to prevent damage during handling and transportation. Packs shall be clearly labelled with the publication title and quantity contained therein. Magazines are to be packaged in cardboard boxes of 25–30 copies and delivered to the Marketing, Communications & Alumni office on pallets, wrapped in plastic. Boxes should have a label indicating ‘University of Malta’, the name of the publication, issue number, and number of copies. | Technical Spe…",
+            "source": "files/18607_14304553_unpacked/3_Forms_unpacked/Forms/Technical Offer Form.docx",
+            "source_url": null,
+            "source_sha256": "bf4082f18b5309d17c4b461d0a59969e363c725457b004a62454ca9f3695caf6",
+            "source_kind": "docx",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ]
+      },
       "provenance_override": null,
       "evidence_instruction": "A compact snippet without document path+SHA is navigation evidence only. Follow artifact_locator before resolving a mandatory gate from legacy/unattributed material. Raw machine-format text is display-cleaned but must still be checked against its source artifact.",
       "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
@@ -368,7 +668,7 @@
       "spm_fit_reasons": [],
       "spm_friction_signals": [],
       "deadline_authority_status": "UNLABELLED_DCE_DEADLINE_CONFLICT_REVIEW_REQUIRED",
-      "deadline_conflict": false,
+      "deadline_conflict": true,
       "authoritative_submission_date": null,
       "source_dce_run_id": 46363156491,
       "source_shard": 4,
@@ -380,56 +680,291 @@
         "release_tag": "dce-harvest-46363156491"
       },
       "evidence_quality": {
-        "raw_status": null,
-        "documents_with_text": null,
-        "text_chars": null,
-        "attributed_compact_snippets": 0,
+        "raw_status": "DOWNLOADED_PUBLIC",
+        "documents_with_text": 37,
+        "text_chars": 8868800,
+        "attributed_compact_snippets": 25,
         "artifact_lookup_required_snippets": 0,
-        "all_compact_snippets_document_attributed": false
+        "all_compact_snippets_document_attributed": true
       },
-      "evidence": {},
-      "provenance_override": null,
-      "evidence_instruction": "A compact snippet without document path+SHA is navigation evidence only. Follow artifact_locator before resolving a mandatory gate from legacy/unattributed material. Raw machine-format text is display-cleaned but must still be checked against its source artifact.",
-      "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
-    },
-    {
-      "candidate_id": "MT-EPPS:14276868",
-      "title": "SPD7/2026/047 - SERVICES - FRAMEWORK CONTRACT FOR THE PROVISION OF VIDEOGRAPHIC SERVICES TO COVER GOVERNMENT ACTIVITIES IN GOZO FOR THE DEPARTMENT OF INFORMATION (DOI)",
-      "buyer": "Sectoral Procurement Directorate",
-      "portal": "MALTA_EPPS",
-      "notice_url": "https://www.etenders.gov.mt/epps/notices/viewPublishedContractNotice.do?resourceId=14276868&documentId=14282985&noticeType=16&extId=a4984bcd-d36b-47b8-b2f3-69855a683226&lang=en&noticeId=14282980&isNational=true",
-      "deadline": "2026-12-09T09:30:00+01:00",
-      "estimated_value": 24960.0,
-      "currency": "EUR",
-      "review_stage": "BUSINESS_GATES",
-      "gate_readiness": true,
-      "content_quality": "SUBSTANTIVE_DCE_PRESENT",
-      "evidence_gate_coverage": 13,
-      "spm_post_dce_score": 23,
-      "spm_fit_band": "MAYBE",
-      "spm_fit_reasons": [],
-      "spm_friction_signals": [],
-      "deadline_authority_status": "DCE_MULTIPLE_SUBMISSION_DEADLINES_REVIEW_REQUIRED",
-      "deadline_conflict": false,
-      "authoritative_submission_date": null,
-      "source_dce_run_id": 46212227741,
-      "source_shard": 14,
-      "review_key": "2200472bd79f16001a60989c1da1398665d4e4cbcdbdac9f63ce5c1ce09adfc9",
-      "artifact_locator": {
-        "dce_run_id": 46212227741,
-        "shard": 14,
-        "candidate_id": "MT-EPPS:14276868",
-        "release_tag": "dce-harvest-46212227741"
+      "evidence": {
+        "entity_geography": [
+          {
+            "text": "connections, a leak tightness test may be acceptable. If special requirements for tightness exist (e.g. dangerous fluid), the leak test shall be carried out with an appropriate high pressure and application of adequate sensitive leak detection methods 6.3 Assessment of protection [art 10 (2c)] If, as a result of the assessment of the integration and/or the hazard analysis, an assembly is to be equipped with protective devices (see EN 764-7), the assessment of the safe-guarding must include at least the following: …",
+            "source": "files/INSPEKTOR_1-2_2026_WEB.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKTOR_1-2_2026_WEB.pdf",
+            "source_sha256": "76ae49eab07baa8ee9c09023000b4bef1e8c7ab2d31cae98d3f095aecfee39bb",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "3.1.1 Hazard analysis: All reasonably foreseeable conditions shall be considered (e.g. Normal operation, start-up, normal and emergency shutdown, transient modes, commissioning, standby, draining, purging, venting etc.). In particular one by one consideration of the possible malfunctions (related to pressure or temperature). One single malfunction should not lead to exceeding the design limits of any equipment. Examples are:  Malfunction of cooling system  Rupture of one pipe in a heat exchanger  Closing or ope…",
+            "source": "files/INSPEKTOR_1-2_2026_WEB.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKTOR_1-2_2026_WEB.pdf",
+            "source_sha256": "76ae49eab07baa8ee9c09023000b4bef1e8c7ab2d31cae98d3f095aecfee39bb",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ],
+        "references_experience": [
+          {
+            "text": "sięciu lat jest on skutecznie i bezpiecznie magazynowany jest m.in. w Teesside w Wielkiej Brytanii oraz w po- bliżu Zatoki Meksykańskiej w Teksasie (tabela 1). Tabela 1. Kawerny solne do magazynowania wodoru w Stanach Zjednoczonych i Wielkiej Brytanii [8] Geologia / Geology Clemens (USA) Moss Bluff (USA) Teesside (UK) Operator / Operator wysad solny / domal salt wysad solny / domal salt złoże pokładowe / bedded salt Magazynowany płyn / Stored fluid Conoco Philips Praxair Sabic Petroleum Data powstania [rok] / Comm…",
+            "source": "files/INSPEKTOR_1-2022_WCAG.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKTOR_1-2022_WCAG.pdf",
+            "source_sha256": "574593afba998dec064a9f5c7bac6499d43707d88871fbbadd637908feefc872",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "cznego Tytuł normy/specyfikacji/raportu technicznego ISO/DTR 3242 Blockchain and distributed ledger technologies – Use cases ISO/WD TR 6039 Blockchain and distributed ledger technologies – Identifiers of subjects and objects for the design of blockchain systems ISO/WD TR 6277 Blockchain and distributed ledger technologies – Data flow mo- del for blockchain and DLT use cases ISO/WD 22739 Blockchain and distributed ledger technologies — Vocabulary (2 edycja) ISO/DTR 23249 Blockchain and distributed ledger technologi…",
+            "source": "files/INSPEKTOR_2_2021_www_17MB_1.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKTOR_2_2021_www_17MB_1.pdf",
+            "source_sha256": "7a424ac16576ba49058d251011c0b71b3e1a3c472895f2f435d6d9d28edd63bf",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ],
+        "certifications_partner": [
+          {
+            "text": "z Wojciechem Manajem, Dyrektorem Centralnego Laboratorium Dozoru Technicznego. Laboratoria mobilne są częścią tworzonej przez UDT sie- ci badawczej. Urząd oferuje wsparcie diagnostyczne w ramach swojej działalności, tym samym zapewniając bezpieczną eksploatację urzą- dzeń technicznych. Obecne zagrożenie epidemiologiczne rewiduje gotowość poszczegól- nych przedsiębiorstw do utrzymania ciągłości działania. Standard ISO 22301 ma więcej elementów i wymagań niż te, które wiążą się z podjęty- mi przez organizację działa…",
+            "source": "files/INSPEKOR_4_2020_www4.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKOR_4_2020_www4.pdf",
+            "source_sha256": "e687d8f04ffab94603c6145a727a995a5d7ef6b6c8bec0fa415447eea57d143b",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "ny, związany z chęcią zwiększenia bezpieczeństwa amoniakalnej instalacji ziębniczej poprzez ograniczenie potencjalnych konsekwencji uwolnienia tego czynnika. Doświadczenia i obserwacje dotyczące różnic pomiędzy realizacją bez- pośrednią analiz HAZOP a realizacją tych analiz w wersji on-line przed- stawia ekspert UDT w kolejnym materiale. Na tle wypracowanych doświadczeń w realizacji analiz bezpośrednich opisuje możliwości pro- wadzenia analiz zdalnie. W dalszej części numeru prezentujemy relację z wręczenia certyf…",
+            "source": "files/INSPEKOR_4_2020_www4.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKOR_4_2020_www4.pdf",
+            "source_sha256": "e687d8f04ffab94603c6145a727a995a5d7ef6b6c8bec0fa415447eea57d143b",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ],
+        "staffing_team": [
+          {
+            "text": "ziłoby, że przypadkowe otwarcie zaworu HV-1 oraz jednoczesna awaria kryzy RO-1 jest niewiarygodna. Jednak kryza ograniczająca RO-1 może być potencjalnym źródłem awarii ukry- tej. Konserwacja i weryfikacja kryz po zamontowaniu bardzo często jest minimalna, a awarie nie są rozpatrywane do momentu ich wystąpienia. W zależności od warunków pracy i doboru materiałów, kryza RO-1 może ulec erozji lub korozji, lub po remoncie może być zainstalowana inna z nieprawidłową średnicą. PRZYKŁAD 3 Przepływ zwrotny przez pompę, pr…",
+            "source": "files/INSPEKTOR_1-2_2026_WEB.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKTOR_1-2_2026_WEB.pdf",
+            "source_sha256": "76ae49eab07baa8ee9c09023000b4bef1e8c7ab2d31cae98d3f095aecfee39bb",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "noczesna awaria kryzy RO-1 jest niewiarygodna. Jednak kryza ograniczająca RO-1 może być potencjalnym źródłem awarii ukry- tej. Konserwacja i weryfikacja kryz po zamontowaniu bardzo często jest minimalna, a awarie nie są rozpatrywane do momentu ich wystąpienia. W zależności od warunków pracy i doboru materiałów, kryza RO-1 może ulec erozji lub korozji, lub po remoncie może być zainstalowana inna z nieprawidłową średnicą. PRZYKŁAD 3 Przepływ zwrotny przez pompę, przebicie wysokiego ciśnienia na stronę niskociśnienio…",
+            "source": "files/INSPEKTOR_1-2_2026_WEB.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKTOR_1-2_2026_WEB.pdf",
+            "source_sha256": "76ae49eab07baa8ee9c09023000b4bef1e8c7ab2d31cae98d3f095aecfee39bb",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ],
+        "insurance_bonds": [
+          {
+            "text": "s. Certyfikacji i Oceny Zgodności Wyrobów UDT, w panelu III wygłosiła referat pt. „Functional Safety Management – Cyber- bezpieczeństwo w obszarze SAFETY”. Eks- pert przypomniała, że systemy komputerowe stosowane w organizacji powinny być zin- tegrowane, zarówno w obszarze SECURITY, jak i SAFETY oraz przybliżyła znaczenie tych określeń. Omówiła m.in. korelację między bezpieczeństwem funkcjonalnym i cyberbez- pieczeństwem. Odniosła się też do poziomów nienaruszalności bezpieczeństwa SIL (Safety Integrity Levels) dl…",
+            "source": "files/INSPEKTOR_2_2021_www_17MB_1.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKTOR_2_2021_www_17MB_1.pdf",
+            "source_sha256": "7a424ac16576ba49058d251011c0b71b3e1a3c472895f2f435d6d9d28edd63bf",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "a- nia awaryjnego – Zasady projektowania. 7. PN-EN 60947-5-5:2002/A1:2007 Aparatura rozdzielcza i sterownicza ni- skonapięciowa Część 5-5 – Aparaty i łączniki sterownicze – Elektryczne urządzenia zatrzymania awaryjnego z funkcją blokady mechanicznej. 8. F unctional safety of machine controls (IFA Report 2/2017e) Application of EN ISO 13849. https://www.dguv.de/medien/ifa/en/pub/rep/pdf/re- ports-2019/report0217e/rep0217e.pdf 9. Siste ma - Darmowe narzędzie do zastosowań komercyjnych. Safety Inte- grity Software To…",
+            "source": "files/INSPEKTOR_4_2023_WCAG.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKTOR_4_2023_WCAG.pdf",
+            "source_sha256": "1888dbc50776570df9b7deef1e421a669b0dd94d685cd21c6f8609876ab56100",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ],
+        "subcontracting_consortium": [
+          {
+            "text": "re many organisations that design pressure equipment that is subsequently fabricated by another organisation. Is it permissible for the company responsible for the design to obtain an EU-Type examination – design type certificate and the fabricator obtain an appropriate certifica- te for the manufacturing phase, e.g. Modules F (Conformity to type based on pressure equipment verification)? Anserw No. Even if different organisations can be involved, the directive clearly indica- tes that there can be only one manufa…",
+            "source": "files/INSPEKTOR_1-2_2026_WEB.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKTOR_1-2_2026_WEB.pdf",
+            "source_sha256": "76ae49eab07baa8ee9c09023000b4bef1e8c7ab2d31cae98d3f095aecfee39bb",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "e already been selected. Bełchatów and Konin are front-runners, both sites plan to decommission large coal-fired units in the near future, leaving well-developed industrial infrastructure and a skilled technical workforce in place. Połaniec and Ko- zienice are also under consideration as reserve locations, facing similar conditions. The construction of Poland’s second nuclear power plant is inc luded in the updated Polish Nuclear Energy Programme (PPEJ). The final decision on technology selection is expected by mi…",
+            "source": "files/INSPEKTOR_EJ_WCAG.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKTOR_EJ_WCAG.pdf",
+            "source_sha256": "e27a0baf34c01f8ecabcbeac7a7b100a70c76348161be250e8a95237b25d8cd3",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ],
+        "deliverables_scope": [
+          {
+            "text": "amy się zapewnić warunki do efek- tywnego wykorzystania czasu przeznaczonego na pracę zespo- łu analitycznego, tak aby wartość merytoryczna nie ucierpiała w wy- niku zaburzeń w procesie komuni- kacji zespołu. Liczymy, że wkrótce znikną ograniczenia i, przynajmniej częściowo, wrócimy do analiz w bez- pośrednich spotkaniach. Wspieramy rozwój, dbamy o bezpieczeństwo. Wykaz źródeł: [1] PN-EN 61882:2016 [2] normy serii EN 61508/61511 [3] http://www.hdtv.com.pl/ na podstawie Carlton Bale.com [4] opracowanie własne na po…",
+            "source": "files/INSPEKOR_4_2020_www4.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKOR_4_2020_www4.pdf",
+            "source_sha256": "e687d8f04ffab94603c6145a727a995a5d7ef6b6c8bec0fa415447eea57d143b",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "zawodnione struktury porowate. Od kilkudziesięciu lat jest on skutecznie i bezpiecznie magazynowany jest m.in. w Teesside w Wielkiej Brytanii oraz w po- bliżu Zatoki Meksykańskiej w Teksasie (tabela 1). Tabela 1. Kawerny solne do magazynowania wodoru w Stanach Zjednoczonych i Wielkiej Brytanii [8] Geologia / Geology Clemens (USA) Moss Bluff (USA) Teesside (UK) Operator / Operator wysad solny / domal salt wysad solny / domal salt złoże pokładowe / bedded salt Magazynowany płyn / Stored fluid Conoco Philips Praxair …",
+            "source": "files/INSPEKTOR_1-2022_WCAG.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKTOR_1-2022_WCAG.pdf",
+            "source_sha256": "574593afba998dec064a9f5c7bac6499d43707d88871fbbadd637908feefc872",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ],
+        "sla_onsite": [
+          {
+            "text": "w Polsce jednostki certyfikującej systemy, która otrzy- mała akredytację PCA w zakresie normy PN-EN ISO 50001. UDT-CERT oce- niła i potwierdziła pełne wdrożenie oraz stosowanie Systemu Zarządzania Energią w KGHM Polska Miedź S.A. oraz „Energetyka” sp. z o.o. Polecam również artykuł dotyczący dostępności cyfrowej, informacyjnej, komunikacyjnej i architektonicznej w UDT. W trudnym czasie pandemii warto pamiętać, że osoby ze szczególnymi potrzebami są obecne w na- szym otoczeniu, a wpływ na dostępność ma każdy z nas.…",
+            "source": "files/INSPEKOR_4_2020_www4.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKOR_4_2020_www4.pdf",
+            "source_sha256": "e687d8f04ffab94603c6145a727a995a5d7ef6b6c8bec0fa415447eea57d143b",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "mi. Największy udział w tej grupie spo- ł ecznej mają osoby z różnymi t ypami niepełnosprawności oraz seniorzy. Zmiany demograficzne i starzenie się społeczeństwa to zjawiska, któ- rych skutki dostrzegalne są w coraz szerszej perspektywie, a seniorzy mają coraz większy udział w spo- łeczeństwie. Drugą grupę osób ze szczególnymi potrzebami stanowią osoby niepełnosprawne, które we- dług ostatnich danych Pełnomocnika Rządu ds. Osób Niepełnosprawnych stanowiły około 12% ludności Polski (blisko 5 mln osób). Biorąc pod …",
+            "source": "files/INSPEKOR_4_2020_www4.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKOR_4_2020_www4.pdf",
+            "source_sha256": "e687d8f04ffab94603c6145a727a995a5d7ef6b6c8bec0fa415447eea57d143b",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ],
+        "term_value": [
+          {
+            "text": "etyn Urzędu Dozoru Technicznego Biuletyn Urzędu Dozoru Technicznego INSPEKTOR  OZE ENERGETYKA JĄDROWA NUCLEAR ENERGY NUCLEAR ENERGYENERGETYKA JĄDROWA  GEOPOLITICS Military events with international consequences, including Russia’s inva- sion of Ukraine have made it clear how vital energy independence and di- versification of supply sources have become - particularly when it comes to energy resources. This vulnerability is further compounded by the fragility of global supply chains, which was starkly exposed du…",
+            "source": "files/INSPEKTOR_EJ_WCAG.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKTOR_EJ_WCAG.pdf",
+            "source_sha256": "e27a0baf34c01f8ecabcbeac7a7b100a70c76348161be250e8a95237b25d8cd3",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "uclear safety and radiological protection, in particular refueling or loading machines. 14) Handling and lifting equipment not listed in item 13, used for the movement of people or loads within a limited range, together with lifting accessories and interchangeable equipment. ‣ Regulation of the Council of Ministers, in § 2( 2), specifies that “the equipment listed in § 2(1), items 1–12, shall be subject to technical inspection together with their mounting elements and support structu- res, pressure and safety acce…",
+            "source": "files/INSPEKTOR_EJ_WCAG.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKTOR_EJ_WCAG.pdf",
+            "source_sha256": "e27a0baf34c01f8ecabcbeac7a7b100a70c76348161be250e8a95237b25d8cd3",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ],
+        "award_criteria": [
+          {
+            "text": "mblies called “sub-assemblies”. However for any given assembly there can be only one manufacturer, even if per below, it incorporates some “sub-assemblies”. Principles for the Assessment of Assemblies (Version 17. June 2014) Accepted by CABF PED/SPVD 2014-06-17 (previous document N 13/046 rev2) Page 7 of 11 6.2.3.2.2 The measures for performing other tests must be shown by the manufacturer in a test concept and defined in a test plan. To confirm the measures planned, the test plan should be approved by the notifie…",
+            "source": "files/INSPEKTOR_CHEMIA_WCAG.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKTOR_CHEMIA_WCAG.pdf",
+            "source_sha256": "cac2159d4e2d4abb9a42da5522702f906b61fb08150d30acbf576aafd53c9174",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "er staged approvals. The final document in the documentation approval process is the report on the approval of documentation for nuclear power plant equipment. The report contains: ‣‣ data of the applicant, ‣‣ the scope of the approval, ‣‣ the name of the equipment and basic technical data, ‣‣ identification of the designer, manufacturer and operator, ‣‣ reference requirements on the basis of which the approval was carried out, ‣‣ a list of the documentation components submitted for approval, ‣‣ supplementary info…",
+            "source": "files/INSPEKTOR_EJ_WCAG.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKTOR_EJ_WCAG.pdf",
+            "source_sha256": "e27a0baf34c01f8ecabcbeac7a7b100a70c76348161be250e8a95237b25d8cd3",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ],
+        "forms_signatures": [
+          {
+            "text": "James Elliot” [3], która zmieniła świat „twórcom norm”, nie tylko dla sektora dźwigowego. W decyzji tej TSUE orzekł, że normy są częścią prawa UE a Komisja Europejska w zakresie, w jakim sprawuje kontrolę nad ich przygotowaniem lub publikacją, rów- nież ponosi za nie odpowiedzialność. Po tym fakcie Komisja Europejska wprowadziła ścisłą kontrolę jakości wszystkich norm zharmonizowanych, korzystając z zewnętrznych organizacji m.in. przez tzw. konsultantów HAS (ang. Consultants - Harmonized Standards Consultants). Oc…",
+            "source": "files/INSPEKTOR_1_2025_WCAG.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKTOR_1_2025_WCAG.pdf",
+            "source_sha256": "73d0e06b102f231ba5b955d96298c8191da43e649bd7ae7cb8948ae2ab09521e",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "GANIZOWANYM PRZEZ UDT PN. „PODSTAWOWE ZASADY PROJEKTOWANIA RUROCIĄGÓW PRZEMYSŁOWYCH WG NORMY PN-EN 13480 Z 2017 R.”. SZKOLE- NIE JEST KIEROWANE NIE TYLKO DO OSÓB ROZPOCZYNAJĄCYCH DZIAŁANIA ZWIĄZANE Z PROJEKTOWA- NIEM, LUB WERYFIKACJĄ DOKUMENTACJI PROJEKTOWEJ ALE RÓWNIEŻ TYCH, KTÓRZY KTÓRE POSIADAJĄ JUŻ PEWIEN POZIOM WIEDZY W TYM ZAKRESIE. W TAKIM PRZYPADKU, BĘDZIE TO OKAZJA DO ODŚWIE- ŻENIA LUB UGRUNTOWANIA WIEDZY ORAZ ZAPOZNANIA SIĘ ZE ZMIANAMI W SERII NORM PN-EN 13480 W STOSUNKU DO POPRZEDNICH WYDAŃ. 2/2019 INS…",
+            "source": "files/INSPEKTOR_22019_www-1.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKTOR_22019_www-1.pdf",
+            "source_sha256": "e3b7fc167819905667c65335de1f2d47300377039734c15dad03e4959a81ba55",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ],
+        "submission": [
+          {
+            "text": "o define, by regulation, the technical inspection requirements applicable to technical equipment and devices specified in implementing acts issued under Article 5 (4). These requirements may cover the following areas: 1) design, 2) materials and components used in manufacturing, repair, or modern- ization, 3) manufacturing, 4) operation, 5) repair and modernization, 6) decommissioning. In particular, the regulation may specify requirements concerning con- struction, strength calculations, design, accessories, mark…",
+            "source": "files/INSPEKTOR_EJ_WCAG.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKTOR_EJ_WCAG.pdf",
+            "source_sha256": "e27a0baf34c01f8ecabcbeac7a7b100a70c76348161be250e8a95237b25d8cd3",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ],
+        "ip_data_security": [
+          {
+            "text": "ej działań w najtrudniejszych warunkach. Przeznaczona jest dla wszystkich organizacji, które chcą:  ustanowić, wdrożyć, utrzymać i doskonalić system zarządzania ciągłością działania;  zapewnić zgodność z ustanowio- ną polityką ciągłości biznesu;  certyfikować system zarządzania ciągłością działania;  deklarować zgodność z między- narodowym standardem ISO 22301. Obserwowane przez UDT-CERT zwiększone zainteresowanie wdro- żeniem i certyfikacją systemów zarządzania ciągłością działania, po części związane z COVID…",
+            "source": "files/INSPEKOR_4_2020_www4.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKOR_4_2020_www4.pdf",
+            "source_sha256": "e687d8f04ffab94603c6145a727a995a5d7ef6b6c8bec0fa415447eea57d143b",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "ić dany temat, z uwzględnieniem kwestii, które są najbardziej interesujące dla słuchaczy, z jednoczesnym zachowaniem rygoru sanitarnego wynikającego z sytuacji pandemicznej. Kilka zrealizowanych webinariów opisano poniżej. PROJEKTOWANIE, WyTWARzANIE I EKSPLOATACJA RUROCIągóW PRzESyłOWyCh ORAz TEChNOLOgICzNyCh gAzU zIEMNEgO 19.10.2020 R. Szkolenie online zrealizowane było przez Biuro UDT w Gliwicach. Wykłady poprowadzili Piotr Krajcer z Biura UDT w Częstochowie oraz Włodzimierz Jeźmirski z Oddziału UDT w Katowicach…",
+            "source": "files/INSPEKOR_4_2020_www4.pdf",
+            "source_url": "https://www.udt.gov.pl/images/kampania/biuletyn/pdf/INSPEKOR_4_2020_www4.pdf",
+            "source_sha256": "e687d8f04ffab94603c6145a727a995a5d7ef6b6c8bec0fa415447eea57d143b",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ]
       },
-      "evidence_quality": {
-        "raw_status": null,
-        "documents_with_text": null,
-        "text_chars": null,
-        "attributed_compact_snippets": 0,
-        "artifact_lookup_required_snippets": 0,
-        "all_compact_snippets_document_attributed": false
-      },
-      "evidence": {},
       "provenance_override": null,
       "evidence_instruction": "A compact snippet without document path+SHA is navigation evidence only. Follow artifact_locator before resolving a mandatory gate from legacy/unattributed material. Raw machine-format text is display-cleaned but must still be checked against its source artifact.",
       "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
