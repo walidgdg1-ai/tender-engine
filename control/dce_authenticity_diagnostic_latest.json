@@ -1,16 +1,16 @@
 {
   "schema": "DCE_AUTHENTICITY_BACKLOG_DIAGNOSTIC_V1",
-  "latest_source_dce_run_id": 47054525754,
+  "latest_source_dce_run_id": 47283990224,
   "total_inbox_rows": 160,
-  "dce_authenticity_rows": 20,
+  "dce_authenticity_rows": 21,
   "portal_counts": {
-    "TED": 2,
-    "US_SAM": 2,
+    "TED": 3,
     "DE_DOE": 2,
     "ES_PLACSP": 2,
     "GENERIC_PUBLIC_PAGE": 2,
     "PL_EZAMOWIENIA": 2,
     "SK_UVO": 2,
+    "US_SAM": 2,
     "WORLD_BANK": 2,
     "ZA_ETENDERS": 1,
     "EE_RHR": 1,
@@ -18,15 +18,23 @@
     "LV_IUB": 1
   },
   "status_counts": {
-    "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED": 10,
-    "UNKNOWN_RETRIEVED_DOCUMENT": 10
+    "UNKNOWN_RETRIEVED_DOCUMENT": 11,
+    "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED": 10
   },
   "reason_counts": {
-    "NON_AUTHORITATIVE": 19,
+    "NON_AUTHORITATIVE": 20,
     "AUTH_REQUIRED": 1
   },
   "method_counts": {},
   "recovery_opportunities": [
+    {
+      "portal": "TED",
+      "blocked": 3,
+      "likely_public_recovery_target": 0,
+      "reason_counts": {
+        "NON_AUTHORITATIVE": 3
+      }
+    },
     {
       "portal": "DE_DOE",
       "blocked": 2,
@@ -61,14 +69,6 @@
     },
     {
       "portal": "SK_UVO",
-      "blocked": 2,
-      "likely_public_recovery_target": 0,
-      "reason_counts": {
-        "NON_AUTHORITATIVE": 2
-      }
-    },
-    {
-      "portal": "TED",
       "blocked": 2,
       "likely_public_recovery_target": 0,
       "reason_counts": {
@@ -135,14 +135,6 @@
         "notice_url": "https://ted.europa.eu/en/notice/-/detail/765706-2026"
       },
       {
-        "candidate_id": "US-SAM:30115ed550d34a278f1477cda61e16b1",
-        "portal": "US_SAM",
-        "title": "Flight System Team Systems Integration and Technical Expertise",
-        "buyer": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION",
-        "status": "UNKNOWN_RETRIEVED_DOCUMENT",
-        "notice_url": "https://sam.gov/opp/30115ed550d34a278f1477cda61e16b1/view"
-      },
-      {
         "candidate_id": "DE-DOE:93503885-9bed-4b3b-bf52-1fe9917eeb06:01",
         "portal": "DE_DOE",
         "title": "Messe Augsburg: großflächiger Werbedruck für die Werbeflächen auf dem Messegelände",
@@ -165,6 +157,14 @@
         "buyer": null,
         "status": "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED",
         "notice_url": "https://pubblicitalegale.anticorruzione.it/bandi/fe511593-3ec0-4bd8-8a9a-44dccbe35655?ricercaArchivio=false"
+      },
+      {
+        "candidate_id": "PL-BZP:08df43dd-e77f-9d37-c1c5-d500019431ab",
+        "portal": "PL_EZAMOWIENIA",
+        "title": "Zakup licencji wsparcia Producenta systemu low code",
+        "buyer": "UNIWERSYTET MEDYCZNY W LUBLINIE",
+        "status": "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED",
+        "notice_url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df43dd-e77f-9d37-c1c5-d500019431ab"
       }
     ],
     "AUTH_REQUIRED": [
