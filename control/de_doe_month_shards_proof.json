@@ -1,50 +1,16 @@
 {
   "schema": "DE_DOE_MONTH_SHARDS_FULL_PROOF_V2",
-  "release_tag": "de-doe-month-shards-47247990560",
+  "release_tag": "de-doe-month-shards-47501923483",
   "listing_contract": "DE_DOE_OFFICIAL_MONTHLY_OCDS_SHARDED_V2",
   "first_official_month": "2022-12",
   "last_requested_month": "2026-12",
   "months_requested": 49,
-  "months_completed": 46,
-  "source_releases_seen_sum": 1132978,
-  "raw_materialized": 1113424,
+  "months_completed": 49,
+  "source_releases_seen_sum": 1202222,
+  "raw_materialized": 1181400,
   "current_materialized": 0,
-  "enumeration_complete": false,
+  "enumeration_complete": true,
   "live_coverage_credit_allowed": false,
-  "errors": [
-    {
-      "month": "2025-05",
-      "type": "SHARD_INCOMPLETE",
-      "errors": [
-        {
-          "type": "DE_MONTH_FETCH_FAILED",
-          "month": "2025-05",
-          "error": "RuntimeError('DE_DOE_MONTH_FAILED month=2025-05: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host=\\'oeffentlichevergabe.de\\', port=443): Max retries exceeded with url: /api/notice-exports?pubMonth=2025-05&format=ocds.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host=\\'oeffentlichevergabe.de\\', port=443) at 0x70d0c44eec00>, \\'Connection to oeffentlichevergabe.de timed out. (connect timeout=180)\\'))\"))')"
-        }
-      ]
-    },
-    {
-      "month": "2026-01",
-      "type": "SHARD_INCOMPLETE",
-      "errors": [
-        {
-          "type": "DE_MONTH_FETCH_FAILED",
-          "month": "2026-01",
-          "error": "RuntimeError('DE_DOE_MONTH_FAILED month=2026-01: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host=\\'oeffentlichevergabe.de\\', port=443): Max retries exceeded with url: /api/notice-exports?pubMonth=2026-01&format=ocds.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host=\\'oeffentlichevergabe.de\\', port=443) at 0x7a362cef2b10>, \\'Connection to oeffentlichevergabe.de timed out. (connect timeout=180)\\'))\"))')"
-        }
-      ]
-    },
-    {
-      "month": "2026-02",
-      "type": "SHARD_INCOMPLETE",
-      "errors": [
-        {
-          "type": "DE_MONTH_FETCH_FAILED",
-          "month": "2026-02",
-          "error": "RuntimeError('DE_DOE_MONTH_FAILED month=2026-02: ConnectTimeout(MaxRetryError(\"HTTPSConnectionPool(host=\\'oeffentlichevergabe.de\\', port=443): Max retries exceeded with url: /api/notice-exports?pubMonth=2026-02&format=ocds.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host=\\'oeffentlichevergabe.de\\', port=443) at 0x7f15634eeba0>, \\'Connection to oeffentlichevergabe.de timed out. (connect timeout=180)\\'))\"))')"
-        }
-      ]
-    }
-  ],
+  "errors": [],
   "pass": false
 }
