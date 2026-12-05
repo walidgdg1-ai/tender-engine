@@ -1,32 +1,39 @@
 {
   "schema": "DCE_AUTHENTICITY_BACKLOG_DIAGNOSTIC_V1",
-  "latest_source_dce_run_id": 47440057609,
+  "latest_source_dce_run_id": 47475359643,
   "total_inbox_rows": 160,
-  "dce_authenticity_rows": 20,
+  "dce_authenticity_rows": 25,
   "portal_counts": {
-    "TED": 2,
+    "TED": 7,
+    "US_SAM": 2,
     "DE_DOE": 2,
     "ES_PLACSP": 2,
     "GENERIC_PUBLIC_PAGE": 2,
     "PL_EZAMOWIENIA": 2,
     "SK_UVO": 2,
-    "US_SAM": 2,
     "WORLD_BANK": 2,
-    "ZA_ETENDERS": 1,
+    "ZA_ETENDERS": 2,
     "EE_RHR": 1,
-    "GR_KHMDHS": 1,
     "LV_IUB": 1
   },
   "status_counts": {
-    "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED": 10,
-    "UNKNOWN_RETRIEVED_DOCUMENT": 10
+    "UNKNOWN_RETRIEVED_DOCUMENT": 15,
+    "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED": 10
   },
   "reason_counts": {
-    "NON_AUTHORITATIVE": 19,
+    "NON_AUTHORITATIVE": 24,
     "AUTH_REQUIRED": 1
   },
   "method_counts": {},
   "recovery_opportunities": [
+    {
+      "portal": "TED",
+      "blocked": 7,
+      "likely_public_recovery_target": 0,
+      "reason_counts": {
+        "NON_AUTHORITATIVE": 7
+      }
+    },
     {
       "portal": "DE_DOE",
       "blocked": 2,
@@ -68,14 +75,6 @@
       }
     },
     {
-      "portal": "TED",
-      "blocked": 2,
-      "likely_public_recovery_target": 0,
-      "reason_counts": {
-        "NON_AUTHORITATIVE": 2
-      }
-    },
-    {
       "portal": "US_SAM",
       "blocked": 2,
       "likely_public_recovery_target": 0,
@@ -92,15 +91,16 @@
       }
     },
     {
-      "portal": "EE_RHR",
-      "blocked": 1,
+      "portal": "ZA_ETENDERS",
+      "blocked": 2,
       "likely_public_recovery_target": 0,
       "reason_counts": {
+        "AUTH_REQUIRED": 1,
         "NON_AUTHORITATIVE": 1
       }
     },
     {
-      "portal": "GR_KHMDHS",
+      "portal": "EE_RHR",
       "blocked": 1,
       "likely_public_recovery_target": 0,
       "reason_counts": {
@@ -114,14 +114,6 @@
       "reason_counts": {
         "NON_AUTHORITATIVE": 1
       }
-    },
-    {
-      "portal": "ZA_ETENDERS",
-      "blocked": 1,
-      "likely_public_recovery_target": 0,
-      "reason_counts": {
-        "AUTH_REQUIRED": 1
-      }
     }
   ],
   "samples_by_reason": {
@@ -133,6 +125,14 @@
         "buyer": "Υφυπουργείο Έρευνας Καινοτομίας και Ψηφιακής Πολιτικής",
         "status": "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED",
         "notice_url": "https://ted.europa.eu/en/notice/-/detail/765706-2026"
+      },
+      {
+        "candidate_id": "US-SAM:30115ed550d34a278f1477cda61e16b1",
+        "portal": "US_SAM",
+        "title": "Flight System Team Systems Integration and Technical Expertise",
+        "buyer": "NATIONAL AERONAUTICS AND SPACE ADMINISTRATION",
+        "status": "UNKNOWN_RETRIEVED_DOCUMENT",
+        "notice_url": "https://sam.gov/opp/30115ed550d34a278f1477cda61e16b1/view"
       },
       {
         "candidate_id": "DE-DOE:93503885-9bed-4b3b-bf52-1fe9917eeb06:01",
@@ -157,14 +157,6 @@
         "buyer": null,
         "status": "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED",
         "notice_url": "https://pubblicitalegale.anticorruzione.it/bandi/fe511593-3ec0-4bd8-8a9a-44dccbe35655?ricercaArchivio=false"
-      },
-      {
-        "candidate_id": "PL-BZP:08df43dd-e77f-9d37-c1c5-d500019431ab",
-        "portal": "PL_EZAMOWIENIA",
-        "title": "Zakup licencji wsparcia Producenta systemu low code",
-        "buyer": "UNIWERSYTET MEDYCZNY W LUBLINIE",
-        "status": "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED",
-        "notice_url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df43dd-e77f-9d37-c1c5-d500019431ab"
       }
     ],
     "AUTH_REQUIRED": [
