@@ -1,55 +1,13 @@
 {
   "schema": "GPT_WEB_READ_BATCH_V3_PROVENANCE_REFRESH",
-  "generated_at": "2026-12-05T21:02:13.836538+00:00",
-  "source_inbox_updated_at": "2026-12-05T21:02:12.746602+00:00",
-  "latest_source_dce_run_id": 47568176271,
+  "generated_at": "2026-12-06T02:05:03.471060+00:00",
+  "source_inbox_updated_at": "2026-12-06T02:05:02.190329+00:00",
+  "latest_source_dce_run_id": 47595802690,
   "batch_index": 13,
   "start_rank": 131,
   "end_rank": 140,
   "count": 10,
   "items": [
-    {
-      "candidate_id": "DE-DOE:25699808:1",
-      "title": "Elektroinstallation - Sanierung Sanitäranlagen und Umkleiden Waldhofbad, Waldhofstraße 4 in Wernigerode",
-      "buyer": "Stadt Wernigerode",
-      "portal": "DE_DOE",
-      "notice_url": "https://oeffentlichevergabe.de/ui/de/search/details?noticeId=25699808",
-      "deadline": null,
-      "estimated_value": null,
-      "currency": null,
-      "review_stage": "DCE_AUTHENTICITY",
-      "gate_readiness": false,
-      "content_quality": "UNKNOWN_RETRIEVED_DOCUMENT",
-      "evidence_gate_coverage": 0,
-      "spm_post_dce_score": 7,
-      "spm_fit_band": "LOW",
-      "spm_fit_reasons": [],
-      "spm_friction_signals": [],
-      "deadline_authority_status": "MISSING",
-      "deadline_conflict": false,
-      "authoritative_submission_date": null,
-      "source_dce_run_id": 32455618483,
-      "source_shard": 0,
-      "review_key": "8cc467acb34d8148562646b25c31fcc0a9ce97eda9fed176ede5af07d21c37ed",
-      "artifact_locator": {
-        "dce_run_id": 32455618483,
-        "shard": 0,
-        "candidate_id": "DE-DOE:25699808:1",
-        "release_tag": "dce-harvest-32455618483"
-      },
-      "evidence_quality": {
-        "raw_status": null,
-        "documents_with_text": null,
-        "text_chars": null,
-        "attributed_compact_snippets": 0,
-        "artifact_lookup_required_snippets": 0,
-        "all_compact_snippets_document_attributed": false
-      },
-      "evidence": {},
-      "provenance_override": null,
-      "evidence_instruction": "A compact snippet without document path+SHA is navigation evidence only. Follow artifact_locator before resolving a mandatory gate from legacy/unattributed material. Raw machine-format text is display-cleaned but must still be checked against its source artifact.",
-      "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
-    },
     {
       "candidate_id": "ES-PLACSP:https:_contrataciondelestado.es_sindicacion_licitacionesPerfilContratante_17603512",
       "title": "Consejo de Gobierno Insular del Cabildo Insular de Tenerife",
@@ -164,14 +122,37 @@
         "release_tag": "dce-harvest-47475359643"
       },
       "evidence_quality": {
-        "raw_status": null,
-        "documents_with_text": null,
-        "text_chars": null,
-        "attributed_compact_snippets": 0,
+        "raw_status": "DOWNLOADED_PUBLIC",
+        "documents_with_text": 14,
+        "text_chars": 120008,
+        "attributed_compact_snippets": 2,
         "artifact_lookup_required_snippets": 0,
-        "all_compact_snippets_document_attributed": false
+        "all_compact_snippets_document_attributed": true
       },
-      "evidence": {},
+      "evidence": {
+        "sla_onsite": [
+          {
+            "text": "ę „zleć ekspertom”, a w polu uwagi podaj dane konsorcjanta lub konsorcjantów – nasz pracownik pomoże Ci wówczas w przygotowaniu gwarancji, ponieważ dane nie pobiorą się z systemu automatycznie. WAŻNE: w przypadku konsorcjum gwarancję może kupić jedynie lider konsorcjum lub konsorcjant wskazany do zakupienia gwarancji w umowie konsorcjum Wszystkie gwarancje wysyłane są w formie elektronicznej na email podany w procesie zakupu. Open Nexus Sp. z o.o., Bolesława Krzywoustego 3, 61-144 Poznań 22 101 02 02 | platformaza…",
+            "source": "files/portal_page_http.txt",
+            "source_url": null,
+            "source_sha256": "48809d63f69a8dd75ce8e2f83bd7cab50b4a0fdc2843cb3b078cfc6f479b8011",
+            "source_kind": "text",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "gwarancji w umowie konsorcjum Wszystkie gwarancje wysyłane są w formie elektronicznej na email podany w procesie zakupu. Open Nexus Sp. z o.o., Bolesława Krzywoustego 3, 61-144 Poznań 22 101 02 02 | platformazakupowa.pl | cwk@platformazakupowa.pl ===== FILE: files/portal_page_http.txt ===== - Platforma Zakupowa @{ appsTranslations[resolvedActiveApplication] } Załóż profil wykonawcy Zaloguj się Zaloguj się Zamknij Wykonawca Zamawiający Powrót do wyboru Logowanie jako zamawiający Zamknij Podaj adres e-mail Podaj has…",
+            "source": "files/portal_page_http.txt",
+            "source_url": null,
+            "source_sha256": "48809d63f69a8dd75ce8e2f83bd7cab50b4a0fdc2843cb3b078cfc6f479b8011",
+            "source_kind": "text",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ]
+      },
       "provenance_override": null,
       "evidence_instruction": "A compact snippet without document path+SHA is navigation evidence only. Follow artifact_locator before resolving a mandatory gate from legacy/unattributed material. Raw machine-format text is display-cleaned but must still be checked against its source artifact.",
       "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
@@ -303,48 +284,6 @@
       "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
     },
     {
-      "candidate_id": "PL-BZP:08df4ee8-e28a-3b66-9ef4-5c0001e82267",
-      "title": "Podniesienie poziomu cyberbezpieczeństwa w usługach wodociągowych Gminy Janowiec",
-      "buyer": "Gmina Janowiec",
-      "portal": "PL_EZAMOWIENIA",
-      "notice_url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df4ee8-e28a-3b66-9ef4-5c0001e82267",
-      "deadline": "2026-12-08T08:00:00+00:00",
-      "estimated_value": null,
-      "currency": null,
-      "review_stage": "BUSINESS_GATES",
-      "gate_readiness": true,
-      "content_quality": "SUBSTANTIVE_DCE_PRESENT",
-      "evidence_gate_coverage": 3,
-      "spm_post_dce_score": 13,
-      "spm_fit_band": "LOW",
-      "spm_fit_reasons": [],
-      "spm_friction_signals": [],
-      "deadline_authority_status": "CONSISTENT_AUTHORITATIVE_SUBMISSION_DATE",
-      "deadline_conflict": false,
-      "authoritative_submission_date": null,
-      "source_dce_run_id": 47054525754,
-      "source_shard": 4,
-      "review_key": "02547e23655a04d204795993c0190c95aaa9ebd7914d5ddbd79769a351204dc0",
-      "artifact_locator": {
-        "dce_run_id": 47054525754,
-        "shard": 4,
-        "candidate_id": "PL-BZP:08df4ee8-e28a-3b66-9ef4-5c0001e82267",
-        "release_tag": "dce-harvest-47054525754"
-      },
-      "evidence_quality": {
-        "raw_status": null,
-        "documents_with_text": null,
-        "text_chars": null,
-        "attributed_compact_snippets": 0,
-        "artifact_lookup_required_snippets": 0,
-        "all_compact_snippets_document_attributed": false
-      },
-      "evidence": {},
-      "provenance_override": null,
-      "evidence_instruction": "A compact snippet without document path+SHA is navigation evidence only. Follow artifact_locator before resolving a mandatory gate from legacy/unattributed material. Raw machine-format text is display-cleaned but must still be checked against its source artifact.",
-      "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
-    },
-    {
       "candidate_id": "EE-RHR:8552a8f3-abbf-47d8-8215-d7451ad5f554",
       "title": "Trammide ostmine",
       "buyer": "Aktsiaselts Tallinna Linnatransport",
@@ -387,6 +326,105 @@
       "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
     },
     {
+      "candidate_id": "PL-BZP:08df4ee8-e28a-3b66-9ef4-5c0001e82267",
+      "title": "Podniesienie poziomu cyberbezpieczeństwa w usługach wodociągowych Gminy Janowiec",
+      "buyer": "Gmina Janowiec",
+      "portal": "PL_EZAMOWIENIA",
+      "notice_url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df4ee8-e28a-3b66-9ef4-5c0001e82267",
+      "deadline": "2026-12-08T08:00:00+00:00",
+      "estimated_value": null,
+      "currency": null,
+      "review_stage": "BUSINESS_GATES",
+      "gate_readiness": true,
+      "content_quality": "SUBSTANTIVE_DCE_PRESENT",
+      "evidence_gate_coverage": 3,
+      "spm_post_dce_score": 13,
+      "spm_fit_band": "LOW",
+      "spm_fit_reasons": [],
+      "spm_friction_signals": [],
+      "deadline_authority_status": "CONSISTENT_AUTHORITATIVE_SUBMISSION_DATE",
+      "deadline_conflict": false,
+      "authoritative_submission_date": "2026-12-08",
+      "source_dce_run_id": 47054525754,
+      "source_shard": 4,
+      "review_key": "02547e23655a04d204795993c0190c95aaa9ebd7914d5ddbd79769a351204dc0",
+      "artifact_locator": {
+        "dce_run_id": 47054525754,
+        "shard": 4,
+        "candidate_id": "PL-BZP:08df4ee8-e28a-3b66-9ef4-5c0001e82267",
+        "release_tag": "dce-harvest-47054525754"
+      },
+      "evidence_quality": {
+        "raw_status": "DOWNLOADED_PUBLIC",
+        "documents_with_text": 3,
+        "text_chars": 44816,
+        "attributed_compact_snippets": 5,
+        "artifact_lookup_required_snippets": 0,
+        "all_compact_snippets_document_attributed": true
+      },
+      "evidence": {
+        "certifications_partner": [
+          {
+            "text": "IKACJA WYKONAWCÓW 5.1.) Zamawiający przewiduje fakultatywne podstawy wykluczenia: Nie 5.3.) Warunki udziału w postępowaniu: Tak 5.4.) Nazwa i opis warunków udziału w postępowaniu. 1. Część 1 – zdolność techniczna lub zawodowa 1. Wykonawca wykaże, że w okresie ostatnich 3 lat przed upływem terminu składania ofert, a jeżeli okres prowadzenia działalności jest krótszy – w tym okresie, wykonał należycie co najmniej 2 zamówienia obejmujące dostawę i wdrożenie infrastruktury serwerowej o wartości co najmniej 100 000,00 …",
+            "source": "files/2026_BZP 00568456_01.pdf",
+            "source_url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df4ee8-e28a-3b66-9ef4-5c0001e82267",
+            "source_sha256": "62094b1f035b5c4ec2e06adf374e527ffa563263d7f940b77752ad5b3330e5cd",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "0 000,00 zł brutto. 5.5.) Zamawiający wymaga złożenia oświadczenia, o którym mowa w art.125 ust. 1 ustawy: Tak 5.7.) Wykaz podmiotowych środków dowodowych na potwierdzenie spełniania warunków udziału w postępowaniu: Zamawiający wezwie wykonawcę, którego oferta została najwyżej oceniona w danej części, do złożenia w terminie nie krótszym niż 5 dni aktualnych podmiotowych środków dowodowych wskazanych poniżej. Część 1 – podmiotowe środki dowodowe • wykaz wykonanych dostaw lub usług zgodny z Załącznikiem nr 7 wraz z …",
+            "source": "files/2026_BZP 00568456_01.pdf",
+            "source_url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df4ee8-e28a-3b66-9ef4-5c0001e82267",
+            "source_sha256": "62094b1f035b5c4ec2e06adf374e527ffa563263d7f940b77752ad5b3330e5cd",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ],
+        "staffing_team": [
+          {
+            "text": "D AO AI AQ AG AN SA AR AM AW AU AT AZ BS BH BD BB BE BZ BJ BM BT BY MM BO BQ BA BW BR BN VG IO BG BF BI CL CN HR CW CY TD ME DK DM DJ EG EC ER EE ET FK RU FJ PH FI TF FR GA GM GH GI GR GD GL GE GU GG GY GF GP GT GN GW GQ HT HM ES NL HN HK IN ID IQ IR IE IS IL JM JP YE JE JO YU KY KH CM CA QA KZ KE KG KI CO KM CG KR KP CR CU KW LA LS LB LR LY LI LT LU LV MK MG MO MW MV MY ML MT MP MA MQ MR MU YT MX FM MD MC MN MS MZ NA NR NP DE NE NG NI NO NC NZ OM PK PW PS PA PG PY PE PF PT PR DO CZ CF CD RE ZA RW RO BL LC MF SV A…",
+            "source": "files/portal_page_http.txt",
+            "source_url": null,
+            "source_sha256": "f73160084f4520e7a01f79de59d0835f3e2d4309621028342bab99ba99a6d381",
+            "source_kind": "text",
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ],
+        "ip_data_security": [
+          {
+            "text": "===== FILE: files/2026_BZP 00568456_01.pdf ===== Ogłoszenie o zamówieniu Dostawy Podniesienie poziomu cyberbezpieczeństwa w usługach wodociągowych Gminy Janowiec SEKCJA I - ZAMAWIAJĄCY 1.1.) Rola zamawiającego Postępowanie prowadzone jest samodzielnie przez zamawiającego 1.2.) Nazwa zamawiającego: Gmina Janowiec 1.4) Krajowy Numer Identyfikacyjny: REGON 431019750 1.5) Adres zamawiającego 1.5.1.) Ulica: Radomska 2 1.5.2.) Miejscowość: Janowiec 1.5.3.) Kod pocztowy: 24-123 1.5.4.) Województwo: lubelskie 1.5.5.) Kraj…",
+            "source": "files/2026_BZP 00568456_01.pdf",
+            "source_url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df4ee8-e28a-3b66-9ef4-5c0001e82267",
+            "source_sha256": "62094b1f035b5c4ec2e06adf374e527ffa563263d7f940b77752ad5b3330e5cd",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          },
+          {
+            "text": "ubelskie 1.5.5.) Kraj: Polska 1.5.6.) Lokalizacja NUTS 3: PL815 - Puławski 1.5.7.) Numer telefonu: 81 8815800 1.5.9.) Adres poczty elektronicznej: gmina@janowiec.pl 1.5.10.) Adres strony internetowej zamawiającego: www.janowiec.pl 1.6.) Rodzaj zamawiającego: Zamawiający publiczny - jednostka sektora finansów publicznych - jednostka samorządu terytorialnego 1.7.) Przedmiot działalności zamawiającego: Ogólne usługi publiczne SEKCJA II – INFORMACJE PODSTAWOWE 2.1.) Ogłoszenie dotyczy: Zamówienia publicznego 2.2.) Ogł…",
+            "source": "files/2026_BZP 00568456_01.pdf",
+            "source_url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df4ee8-e28a-3b66-9ef4-5c0001e82267",
+            "source_sha256": "62094b1f035b5c4ec2e06adf374e527ffa563263d7f940b77752ad5b3330e5cd",
+            "source_kind": "pdf",
+            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
+            "raw_machine_format": false,
+            "artifact_lookup_required": false
+          }
+        ]
+      },
+      "provenance_override": null,
+      "evidence_instruction": "A compact snippet without document path+SHA is navigation evidence only. Follow artifact_locator before resolving a mandatory gate from legacy/unattributed material. Raw machine-format text is display-cleaned but must still be checked against its source artifact.",
+      "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
+    },
+    {
       "candidate_id": "ES-PLACSP:https:_contrataciondelestado.es_sindicacion_PlataformasAgregadasSinMenores_20071324",
       "title": "Director Gerente del Servicio Navarro de Salud - Osasunbidea",
       "buyer": null,
@@ -414,6 +452,48 @@
         "shard": 21,
         "candidate_id": "ES-PLACSP:https:_contrataciondelestado.es_sindicacion_PlataformasAgregadasSinMenores_20071324",
         "release_tag": "dce-harvest-32021740468"
+      },
+      "evidence_quality": {
+        "raw_status": null,
+        "documents_with_text": null,
+        "text_chars": null,
+        "attributed_compact_snippets": 0,
+        "artifact_lookup_required_snippets": 0,
+        "all_compact_snippets_document_attributed": false
+      },
+      "evidence": {},
+      "provenance_override": null,
+      "evidence_instruction": "A compact snippet without document path+SHA is navigation evidence only. Follow artifact_locator before resolving a mandatory gate from legacy/unattributed material. Raw machine-format text is display-cleaned but must still be checked against its source artifact.",
+      "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
+    },
+    {
+      "candidate_id": "IT-PVL:4636a335-f754-42e8-93c6-b32539087354",
+      "title": "Fornitura di n. 6 sistemi di scansione mobili su ruota – a funzionalità autonoma, senza necessità di allaccio alla rete elettrica e di alcuna infrastruttura - dotati di motrice e con sala di comando integrata a bordo del veicolo, per la scansione radiografica di container, autotreni e altri mezzi di trasporto.",
+      "buyer": "AGENZIA DELLE DOGANE E DEI MONOPOLI",
+      "portal": "GENERIC_PUBLIC_PAGE",
+      "notice_url": "https://pubblicitalegale.anticorruzione.it/bandi/4636a335-f754-42e8-93c6-b32539087354?ricercaArchivio=false",
+      "deadline": null,
+      "estimated_value": 19859400.0,
+      "currency": "EUR",
+      "review_stage": "BUSINESS_GATES",
+      "gate_readiness": true,
+      "content_quality": "SUBSTANTIVE_DCE_PRESENT",
+      "evidence_gate_coverage": 6,
+      "spm_post_dce_score": 16,
+      "spm_fit_band": "LOW",
+      "spm_fit_reasons": [],
+      "spm_friction_signals": [],
+      "deadline_authority_status": "DCE_MULTIPLE_UNLABELLED_DEADLINE_DATES_REVIEW_REQUIRED",
+      "deadline_conflict": false,
+      "authoritative_submission_date": null,
+      "source_dce_run_id": 32371311713,
+      "source_shard": 0,
+      "review_key": "181512ad8d6cae1517aa12030ced2f92d8e3bf9017899ababf9a0bc36fb25095",
+      "artifact_locator": {
+        "dce_run_id": 32371311713,
+        "shard": 0,
+        "candidate_id": "IT-PVL:4636a335-f754-42e8-93c6-b32539087354",
+        "release_tag": "dce-harvest-32371311713"
       },
       "evidence_quality": {
         "raw_status": null,
