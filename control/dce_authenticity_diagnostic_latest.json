@@ -1,10 +1,10 @@
 {
   "schema": "DCE_AUTHENTICITY_BACKLOG_DIAGNOSTIC_V1",
-  "latest_source_dce_run_id": 47521000115,
+  "latest_source_dce_run_id": 47722233745,
   "total_inbox_rows": 160,
-  "dce_authenticity_rows": 22,
+  "dce_authenticity_rows": 20,
   "portal_counts": {
-    "TED": 4,
+    "TED": 2,
     "DE_DOE": 2,
     "ES_PLACSP": 2,
     "GENERIC_PUBLIC_PAGE": 2,
@@ -12,28 +12,21 @@
     "SK_UVO": 2,
     "US_SAM": 2,
     "WORLD_BANK": 2,
-    "ZA_ETENDERS": 2,
+    "ZA_ETENDERS": 1,
+    "CYPRUS_EPPS": 1,
     "EE_RHR": 1,
     "LV_IUB": 1
   },
   "status_counts": {
-    "UNKNOWN_RETRIEVED_DOCUMENT": 12,
-    "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED": 10
+    "UNKNOWN_RETRIEVED_DOCUMENT": 11,
+    "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED": 9
   },
   "reason_counts": {
-    "NON_AUTHORITATIVE": 21,
+    "NON_AUTHORITATIVE": 19,
     "AUTH_REQUIRED": 1
   },
   "method_counts": {},
   "recovery_opportunities": [
-    {
-      "portal": "TED",
-      "blocked": 4,
-      "likely_public_recovery_target": 0,
-      "reason_counts": {
-        "NON_AUTHORITATIVE": 4
-      }
-    },
     {
       "portal": "DE_DOE",
       "blocked": 2,
@@ -75,6 +68,14 @@
       }
     },
     {
+      "portal": "TED",
+      "blocked": 2,
+      "likely_public_recovery_target": 0,
+      "reason_counts": {
+        "NON_AUTHORITATIVE": 2
+      }
+    },
+    {
       "portal": "US_SAM",
       "blocked": 2,
       "likely_public_recovery_target": 0,
@@ -91,11 +92,10 @@
       }
     },
     {
-      "portal": "ZA_ETENDERS",
-      "blocked": 2,
+      "portal": "CYPRUS_EPPS",
+      "blocked": 1,
       "likely_public_recovery_target": 0,
       "reason_counts": {
-        "AUTH_REQUIRED": 1,
         "NON_AUTHORITATIVE": 1
       }
     },
@@ -113,6 +113,14 @@
       "likely_public_recovery_target": 0,
       "reason_counts": {
         "NON_AUTHORITATIVE": 1
+      }
+    },
+    {
+      "portal": "ZA_ETENDERS",
+      "blocked": 1,
+      "likely_public_recovery_target": 0,
+      "reason_counts": {
+        "AUTH_REQUIRED": 1
       }
     }
   ],
