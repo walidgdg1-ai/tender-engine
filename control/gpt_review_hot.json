@@ -1,8 +1,8 @@
 {
   "schema": "GPT_REVIEW_HOT_V3",
-  "updated_at": "2026-12-07T08:52:29.217784+00:00",
+  "updated_at": "2026-12-07T08:52:33.740124+00:00",
   "latest_dce_run_id": 47782704289,
-  "latest_shard": 28,
+  "latest_shard": 24,
   "generation_reset": false,
   "count": 40,
   "items": [
@@ -1914,13 +1914,280 @@
       "deadline": "2027-01-04T02:00:00+00:00",
       "estimated_value": 300000.0,
       "currency": "EUR",
-      "review_stage": "BUSINESS_GATES",
-      "gate_readiness": true,
-      "content_quality": "SUBSTANTIVE_DCE_PRESENT",
-      "deadline_resolved": false,
-      "deadline_authority_status": "UNKNOWN_NO_DCE_DEADLINE_PARSED",
-      "evidence_gate_coverage": 8,
+      "preliminary_score": 89,
       "priority_score": 89,
+      "content_quality": "SUBSTANTIVE_DCE_PRESENT",
+      "gate_readiness": true,
+      "deadline_authority": {
+        "status": "UNKNOWN_NO_DCE_DEADLINE_PARSED",
+        "conflict": false,
+        "notice_deadline_raw": "2027-01-04T02:00:00+00:00",
+        "notice_deadline_date": "2027-01-04",
+        "authoritative_submission_date": null,
+        "submission_deadline_candidates": [],
+        "query_deadline_candidates": [],
+        "dce_deadline_candidates": [],
+        "labelled_evidence": [],
+        "evidence": [],
+        "context_stats": {
+          "gate_contexts": 0,
+          "corpus_contexts": 0,
+          "unique_contexts": 0
+        },
+        "rule": "Only dates locally attached to tender/bid/quotation submission or requests-to-participate language can automatically resolve bid timing. Query/clarification dates are never accepted as submission deadlines. Missing/ambiguous submission evidence remains review-required before FINAL_SUPER_GREEN."
+      },
+      "deadline_authority_status": "UNKNOWN_NO_DCE_DEADLINE_PARSED",
+      "deadline_resolved": false,
+      "evidence_gate_coverage": 8,
+      "evidence_by_gate": {
+        "entity_geography": [
+          {
+            "text": "l\" - (\"pakkumuse väärtus\" - madalaim väärtus\") / \"suurim väärtus\" * \"osakaal\". ===== FILE: files/files_unpacked/317860_vastavustingimused.pdf ===== 1 / 3 Koostatud 18.11.2026 15:41:30 https://riigihanked.riik.ee/rhr-web/#/procurement/11067884/general-info VASTAVUSTINGIMUSED Viitenumber: 317860 Hankija: Riigi Tugiteenuste Keskus (70007340) Hange: Õppekirjanduse kirjastamise ja trükiteenuse tellimine I kooliastmele (Eesti Keele Instituut) EL NÕUKOGU SANKTSIOON. ALLTÖÖVÕTJAD JA TARNIJAD. Pakkuja kinnitab, et ta ei kaasa üle 10% hankelepingu maksumusest hankelepingu täitmisele alltöövõtjaid ega tarnijaid, kes on: 1. Vene Föderatsiooni kodanik, resident või Vene Föderatsioonis asutatud ettevõtja, sh füüsilisest isikust ettevõtja, juriidiline isik, asutus või muu üksus; 2. rohkem kui 50% ulatuses otseselt või kaudselt punktis 1 nimetatud isiku, asutuse või muu üksuse omandis; 3. punktis 1 või 2 nimetatud isiku, asutuse või muu üksuse esindaja või tegutseb sellise isiku juhiste alusel. Hankija lükkab tagasi pakkumuse, mille alusel sõlmitav hankeleping oleks RSanS § 7 lg 1 alusel tühine. Määrust kohaldatakse riigihangetele alates rahvusvahelisest piirmäärast. NÕUKOGU MÄÄRUS (EL) 2022/576, 8. aprill 2022, millega muudetakse määrust (EL) nr 833/2014, mis käsitleb piiravaid meetmeid seoses Venema",
+            "source": "files/files_unpacked/317860_vastavustingimused.pdf",
+            "source_url": null,
+            "source_sha256": "7e6df74f95180b9fa151bf3a625f49ca44abaa5f00a5555faf26ebfbb2e001af",
+            "source_kind": "pdf",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 340833,
+            "corpus_end": 342141,
+            "match": "resident"
+          },
+          {
+            "text": "1 või 2 nimetatud isiku, asutuse või muu üksuse esindaja või tegutseb sellise isiku juhiste alusel. Hankija lükkab tagasi pakkumuse, mille alusel sõlmitav hankeleping oleks RSanS § 7 lg 1 alusel tühine. Määrust kohaldatakse riigihangetele alates rahvusvahelisest piirmäärast. NÕUKOGU MÄÄRUS (EL) 2022/576, 8. aprill 2022, millega muudetakse määrust (EL) nr 833/2014, mis käsitleb piiravaid meetmeid seoses Venemaa tegevusega, mis destabiliseerib olukorda Ukrainas. Küsimused ettevõtjale: 1. Pakkuja kinnitab, et ta ei kaasa üle 10% hankelepingu maksumusest hankelepingu täitmisele alltöövõtjaid ega tarnijaid, kes on: 1. Vene Föderatsiooni kodanik, resident või Vene Föderatsioonis asutatud ettevõtja, sh füüsilisest isikust ettevõtja, juriidiline isik, asutus või muu üksus; 2. rohkem kui 50% ulatuses otseselt või kaudselt punktis 1 nimetatud isiku, asutuse või muu üksuse omandis; 3. punktis 1 või 2 nimetatud isiku, asutuse või muu üksuse esindaja või tegutseb sellise isiku juhiste alusel. (Raadionupp valikutega \"Jah/Ei\") ÜHISPAKKUJATE VOLIKIRI Ühispakkujad nimetavad riigihankega ning hankelepingu sõlmimise ja täitmisega seotud toimingute tegemiseks endi seast volitatud esindaja. Küsimused ettevõtjale: 1. Kas tegemist on ühispakkumusega? (Raadionupp valikutega \"Jah/Ei\") 2. Kui tegemist on ühispak",
+            "source": "files/files_unpacked/317860_vastavustingimused.pdf",
+            "source_url": null,
+            "source_sha256": "7e6df74f95180b9fa151bf3a625f49ca44abaa5f00a5555faf26ebfbb2e001af",
+            "source_kind": "pdf",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 341728,
+            "corpus_end": 343036,
+            "match": "resident"
+          }
+        ],
+        "turnover_financial": [],
+        "references_experience": [
+          {
+            "text": "eDataTypeCode listID=\"ResponseDataType\" listAgencyID=\"EU-COM-GROW\" listVersionID=\"2.0.2\">EVIDENCE_IDENTIFIER</cbc:ValueDataTypeCode> </cac:TenderingCriterionProperty> </cac:SubsidiaryTenderingCriterionPropertyGroup> </cac:TenderingCriterionPropertyGroup> </cac:TenderingCriterion> <cac:TenderingCriterion> <cbc:ID schemeID=\"CriteriaTaxonomy\" schemeAgencyID=\"EU-COM-GROW\" schemeVersionID=\"2.0.2\">5e506c16-26ab-4e32-bb78-b27f87dc0565</cbc:ID> <cbc:CriterionTypeCode listID=\"CriteriaTypeCode\" listAgencyID=\"EU-COM-GROW\" listVersionID=\"2.0.2\">CRITERION.SELECTION.TECHNICAL_PROFESSIONAL_ABILITY.REFERENCES.SERVICES_DELIVERY_PERFORMANCE</cbc:CriterionTypeCode> <cbc:Name>Teenuslepingute puhul: täpsustatud liiki teenuste osutamine</cbc:Name> <cbc:Description languageID=\"ET\">Ainult teenuste riigihankelepingute puhul: \"nimekiri hankija kindlaksmääratud tunnustele vastavate teenuste osutamise lepingutest, mis on täidetud riigihanke algamisele eelneva 36 kuu jooksul, koos teabega nende maksumuse, kuupäevade ja teiste lepingupoolte kohta.\" Avaliku sektori hankijad võivad võtta arvesse rohkem kui kolme aasta vanuseid kogemusi.</cbc:Description> <cac:Legislation> <cbc:ID schemeID=\"CriteriaTaxonomy\" schemeAgencyID=\"EU-",
+            "source": "files/files_unpacked/317860_ESPD_v2.0_laiendatud.xml",
+            "source_url": null,
+            "source_sha256": "e53ca3013728281d5d31cc8a3893a6641a48eb7fac101cfe9eee2191208229f8",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 217893,
+            "corpus_end": 219203,
+            "match": "REFERENCES"
+          }
+        ],
+        "certifications_partner": [
+          {
+            "text": "<cbc:ValueDataTypeCode listID=\"ResponseDataType\" listAgencyID=\"EU-COM-GROW\" listVersionID=\"2.0.2\">EVIDENCE_IDENTIFIER</cbc:ValueDataTypeCode> </cac:TenderingCriterionProperty> </cac:SubsidiaryTenderingCriterionPropertyGroup> </cac:TenderingCriterionPropertyGroup> </cac:TenderingCriterion> <cac:TenderingCriterion> <cbc:ID schemeID=\"CriteriaTaxonomy\" schemeAgencyID=\"EU-COM-GROW\" schemeVersionID=\"2.0.2\">5a8dea31-5db9-4e03-862b-07810aa6a7fd</cbc:ID> <cbc:CriterionTypeCode listID=\"CriteriaTypeCode\" listAgencyID=\"EU-COM-GROW\" listVersionID=\"2.0.2\">CRITERION.OTHER.EO_DATA.CONTRIBUTIONS_CERTIFICATES</cbc:CriterionTypeCode> <cbc:Name>Ettevõtja kinnitused maksude tasumise kohta</cbc:Name> <cbc:Description languageID=\"ET\">Kas ettevõtja saab esitada tõendi sotsiaalkindlustusmaksete ja maksude tasumise kohta või esitada teabe, mis võimaldaks avaliku sektori hankijal või võrgustiku sektori hankijal saada sellise teabe otse ükskõik millise liikmesriigi tasuta andmebaasist?</cbc:Description> <cac:Legislation> <cbc:ID schemeID=\"CriteriaTaxonomy\" schemeAgencyID=\"EU-COM-GROW\" schemeVersionID=\"2.0.2\">c753a2c5-59e6-4970-b6eb-27224e96bf76</cbc:ID> <cbc:Title languageID=\"ET\"/> <cbc:Descripti",
+            "source": "files/files_unpacked/317860_ESPD_v2.0_laiendatud.xml",
+            "source_url": null,
+            "source_sha256": "e53ca3013728281d5d31cc8a3893a6641a48eb7fac101cfe9eee2191208229f8",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 271139,
+            "corpus_end": 272450,
+            "match": "CERTIFICATE"
+          }
+        ],
+        "staffing_team": [],
+        "insurance_bonds": [],
+        "subcontracting_consortium": [
+          {
+            "text": "<cbc:ValueDataTypeCode listID=\"ResponseDataType\" listAgencyID=\"EU-COM-GROW\" listVersionID=\"2.0.2\">EVIDENCE_IDENTIFIER</cbc:ValueDataTypeCode> </cac:TenderingCriterionProperty> </cac:SubsidiaryTenderingCriterionPropertyGroup> </cac:TenderingCriterionPropertyGroup> </cac:TenderingCriterion> <cac:TenderingCriterion> <cbc:ID schemeID=\"CriteriaTaxonomy\" schemeAgencyID=\"EU-COM-GROW\" schemeVersionID=\"2.0.2\">72c0c4b1-ca50-4667-9487-461f3eed4ed7</cbc:ID> <cbc:CriterionTypeCode listID=\"CriteriaTypeCode\" listAgencyID=\"EU-COM-GROW\" listVersionID=\"2.0.2\">CRITERION.OTHER.EO_DATA.SUBCONTRACTS_WITH_THIRD_PARTIES</cbc:CriterionTypeCode> <cbc:Name>Teave nende allhankijate kohta, kelle näitajatele ettevõtja ei tugine</cbc:Name> <cbc:Description languageID=\"ET\">Kas ettevõtja kavatseb sõlmida lepingu mis tahes osa kohta allhanke kolmanda isikuga?</cbc:Description> <cac:Legislation> <cbc:ID schemeID=\"CriteriaTaxonomy\" schemeAgencyID=\"EU-COM-GROW\" schemeVersionID=\"2.0.2\">c753a2c5-59e6-4970-b6eb-27224e96bf76</cbc:ID> <cbc:Title languageID=\"ET\"/> <cbc:Description languageID=\"ET\"/> <cac:Language> <cbc:LocaleCode listID=\"LanguageCodeEU\" listAgencyName=\"E",
+            "source": "files/files_unpacked/317860_ESPD_v2.0_laiendatud.xml",
+            "source_url": null,
+            "source_sha256": "e53ca3013728281d5d31cc8a3893a6641a48eb7fac101cfe9eee2191208229f8",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 260543,
+            "corpus_end": 261854,
+            "match": "SUBCONTRACT"
+          }
+        ],
+        "deliverables_scope": [
+          {
+            "text": "===== FILE: files/files_unpacked/317860_ESPD_v2.0_laiendatud.xml ===== <?xml version=\"1.0\" encoding=\"UTF-8\"?> <QualificationApplicationRequest xmlns:ext=\"urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2\" xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:QualificationApplicationRequest-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:efac=\"http://data.europa.eu/p27/eforms-ubl-extension-aggregate-components/1\" xmlns:efbc=\"http://data.europa.eu/p27/eforms-ubl-extension-basic-components/1\" xmlns:efext=\"http://data.europa.eu/p27/eforms-ubl-extensions/1\"> <cbc:UBLVersionID schemeAgencyID=\"OASIS-UBL-TC\">2.2</cbc:UBLVersionID> <cbc:CustomizationID schemeAgencyID=\"CEN-BII\"",
+            "source": "files/files_unpacked/317860_ESPD_v2.0_laiendatud.xml",
+            "source_url": null,
+            "source_sha256": "e53ca3013728281d5d31cc8a3893a6641a48eb7fac101cfe9eee2191208229f8",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 0,
+            "corpus_end": 834,
+            "match": "specification"
+          },
+          {
+            "text": "stID=\"PropertyGroupType\" listAgencyID=\"EU-COM-GROW\" listVersionID=\"2.0.2\">ON*</cbc:PropertyGroupTypeCode> <cac:TenderingCriterionProperty> <cbc:ID schemeID=\"CriteriaTaxonomy\" schemeAgencyID=\"EU-COM-GROW\" schemeVersionID=\"2.0.2\">8b872fb8365dbbaf6c3343fc9cb93081-1.1</cbc:ID> <cbc:Description languageID=\"ET\">Minimaalne teostatud tööde arv</cbc:Description> <cbc:TypeCode listID=\"CriterionElementType\" listAgencyID=\"EU-COM-GROW\" listVersionID=\"2.0.2\">REQUIREMENT</cbc:TypeCode> <cbc:ValueDataTypeCode listID=\"ResponseDataType\" listAgencyID=\"EU-COM-GROW\" listVersionID=\"2.0.2\">QUANTITY_INTEGER</cbc:ValueDataTypeCode> <cbc:ExpectedValueNumeric>1</cbc:ExpectedValueNumeric> </cac:TenderingCriterionProperty> <cac:SubsidiaryTenderingCriterionPropertyGroup> <cbc:ID schemeID=\"CriteriaTaxonomy\" schemeAgencyID=\"EU-COM-GROW\" schemeVersionID=\"2.0.2\">53c9aad8-dc80-48f8-85d9-755c2aab8e95</cbc:ID> <cbc:PropertyGroupTypeCode listID=\"PropertyGroupType\" listAgencyID=\"EU-COM-GROW\" listVersionID=\"2.0.2\">ON*</cbc:PropertyGroupTypeCode> <cac:TenderingCriterionProperty> <cbc:ID schemeID=\"CriteriaTaxonomy\" schemeAgencyID=\"EU-COM-GROW\" sche",
+            "source": "files/files_unpacked/317860_ESPD_v2.0_laiendatud.xml",
+            "source_url": null,
+            "source_sha256": "e53ca3013728281d5d31cc8a3893a6641a48eb7fac101cfe9eee2191208229f8",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 220626,
+            "corpus_end": 221934,
+            "match": "QUANTITY"
+          }
+        ],
+        "sla_onsite": [
+          {
+            "text": "onID=\"2.0.2\">CRITERION.EXCLUSION.CONVICTIONS.PARTICIPATION_IN_CRIMINAL_ORGANISATION</cbc:CriterionTypeCode> <cbc:Name>Osalemine kuritegelikus organisatsioonis</cbc:Name> <cbc:Description languageID=\"ET\">Kas ettevõtja ise või tema haldus-, juht- või järelevalveorgani liige või isik, kellel on volitused seda ettevõtjat esindada, tema nimel otsuseid teha või teda kontrollida, on lõpliku süüdimõistva kohtuotsusega süüdi mõistetud kuritegelikus organisatsioonis osalemise eest kõige rohkem viimase viie aasta jooksul või kehtib süüdimõistvas kohtuotsuses sätestatud kõrvalejäämise kohustus endiselt?</cbc:Description> <cac:Legislation> <cbc:ID schemeID=\"CriteriaTaxonomy\" schemeAgencyID=\"EU-COM-GROW\" schemeVersionID=\"2.0.2\">c753a2c5-59e6-4970-b6eb-27224e96bf76</cbc:ID> <cbc:Title languageID=\"ET\">RHS § 95 lg 1 p 1 \"keda või kelle haldus-, juhtimis- või järelevalveorgani liiget, prokuristi või muud isikut, kellel on volitus seda ettevõtjat esindada, tema nimel otsuseid teha või teda kontrollida, on karistatud kuritegelikus ühenduses osalemise eest\". Kui hankemenetlusest kõrvaldamise alus esineb, võib ettevõtja soovi korral esitada tõendeid selle kohta, et ta on võtnud meetmeid oma usaldusväärsuse taastamiseks. Heastamise võimalus on ettevõtjal juh",
+            "source": "files/files_unpacked/317860_ESPD_v2.0_laiendatud.xml",
+            "source_url": null,
+            "source_sha256": "e53ca3013728281d5d31cc8a3893a6641a48eb7fac101cfe9eee2191208229f8",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 4105,
+            "corpus_end": 5408,
+            "match": "sla"
+          },
+          {
+            "text": "esindada, tema nimel otsuseid teha või teda kontrollida, on karistatud kuritegelikus ühenduses osalemise eest\". Kui hankemenetlusest kõrvaldamise alus esineb, võib ettevõtja soovi korral esitada tõendeid selle kohta, et ta on võtnud meetmeid oma usaldusväärsuse taastamiseks. Heastamise võimalus on ettevõtjal juhul, kui tegemist on rahvusvahelist piirmäära ületava hankega või hankija on selle hanke alusdokumentides ette näinud.</cbc:Description> <cac:Language> <cbc:LocaleCode listID=\"LanguageCodeEU\" listAgencyName=\"EU-COM-GROW\" listVersionID=\"2.0.2\">ET</cbc:LocaleCode> </cac:Language> </cac:Legislation> <cac:TenderingCriterionPropertyGroup> <cbc:ID schemeID=\"CriteriaTaxonomy\" schemeAgencyID=\"EU-COM-GROW\" schemeVersionID=\"2.0.2\">7c637c0c-7703-4389-ba52-02997a055bd7</cbc:ID> <cbc:PropertyGroupTypeCode listID=\"PropertyGroupType\" listAgencyID=\"EU-COM-GROW\" listVersionID=\"2.0.2\">ON*</cbc:PropertyGroupTypeCode> <cac:TenderingCriterionProperty> <cbc:ID schemeID=\"CriteriaTaxonomy\" schemeAgencyID=\"EU-COM-GROW\" schemeVersionID=\"2.0.2\">8a42266c5fb24e32ff421942459d66ac-1.1</cbc:ID> <cbc:Description languageID=\"ET\">Mis on Teie vastus?</cbc:Description> <cbc:",
+            "source": "files/files_unpacked/317860_ESPD_v2.0_laiendatud.xml",
+            "source_url": null,
+            "source_sha256": "e53ca3013728281d5d31cc8a3893a6641a48eb7fac101cfe9eee2191208229f8",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 5727,
+            "corpus_end": 7030,
+            "match": "sla"
+          },
+          {
+            "text": "TypeCode> <cbc:Name>Korruptsioon</cbc:Name> <cbc:Description languageID=\"ET\">Kas ettevõtja ise või tema haldus-, juht- või järelevalveorgani liige või isik, kellel on volitused seda ettevõtjat esindada, tema nimel otsuseid teha või teda kontrollida, on lõpliku süüdimõistva kohtuotsusega süüdi mõistetud korruptsiooni eest kõige rohkem viimase viie aasta jooksul või kehtib süüdimõistvas kohtuotsuses sätestatud kõrvalejäämise kohustus endiselt? See kõrvalejätmise alus hõlmab ka korruptsiooni avaliku sektori hankija (võrgustiku sektori hankija) või ettevõtja riigi õiguses sätestatud määratluses.</cbc:Description> <cac:Legislation> <cbc:ID schemeID=\"CriteriaTaxonomy\" schemeAgencyID=\"EU-COM-GROW\" schemeVersionID=\"2.0.2\">c753a2c5-59e6-4970-b6eb-27224e96bf76</cbc:ID> <cbc:Title languageID=\"ET\">RHS § 95 lg 1 p 1 ja lg 2 \"keda või kelle haldus-, juhtimis- või järelevalveorgani liiget, prokuristi või muud isikut, kellel on volitus seda ettevõtjat esindada, tema nimel otsuseid teha või teda kontrollida, on karistatud aususe kohustuse rikkumise või korruptiivse teo eest\". Kui hankemenetlusest kõrvaldamise alus esineb, võib ettevõtja soovi korral esitada tõendeid selle kohta, et ta on võtnud meetmeid oma usaldusväärsuse taastamiseks. Heastamise võim",
+            "source": "files/files_unpacked/317860_ESPD_v2.0_laiendatud.xml",
+            "source_url": null,
+            "source_sha256": "e53ca3013728281d5d31cc8a3893a6641a48eb7fac101cfe9eee2191208229f8",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 15140,
+            "corpus_end": 16443,
+            "match": "sla"
+          },
+          {
+            "text": "a nimel otsuseid teha või teda kontrollida, on karistatud aususe kohustuse rikkumise või korruptiivse teo eest\". Kui hankemenetlusest kõrvaldamise alus esineb, võib ettevõtja soovi korral esitada tõendeid selle kohta, et ta on võtnud meetmeid oma usaldusväärsuse taastamiseks. Heastamise võimalus on ettevõtjal juhul, kui tegemist on rahvusvahelist piirmäära ületava hankega või hankija on selle hanke alusdokumentides ette näinud.</cbc:Description> <cac:Language> <cbc:LocaleCode listID=\"LanguageCodeEU\" listAgencyName=\"EU-COM-GROW\" listVersionID=\"2.0.2\">ET</cbc:LocaleCode> </cac:Language> </cac:Legislation> <cac:TenderingCriterionPropertyGroup> <cbc:ID schemeID=\"CriteriaTaxonomy\" schemeAgencyID=\"EU-COM-GROW\" schemeVersionID=\"2.0.2\">7c637c0c-7703-4389-ba52-02997a055bd7</cbc:ID> <cbc:PropertyGroupTypeCode listID=\"PropertyGroupType\" listAgencyID=\"EU-COM-GROW\" listVersionID=\"2.0.2\">ON*</cbc:PropertyGroupTypeCode> <cac:TenderingCriterionProperty> <cbc:ID schemeID=\"CriteriaTaxonomy\" schemeAgencyID=\"EU-COM-GROW\" schemeVersionID=\"2.0.2\">94bafa958a57a2f5fa7af1f5c03b1e54-1.1</cbc:ID> <cbc:Description languageID=\"ET\">Mis on Teie vastus?</cbc:Description> <cbc:",
+            "source": "files/files_unpacked/317860_ESPD_v2.0_laiendatud.xml",
+            "source_url": null,
+            "source_sha256": "e53ca3013728281d5d31cc8a3893a6641a48eb7fac101cfe9eee2191208229f8",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 16806,
+            "corpus_end": 18109,
+            "match": "sla"
+          }
+        ],
+        "term_value": [
+          {
+            "text": "===== FILE: files/files_unpacked/317860_ESPD_v2.0_laiendatud.xml ===== <?xml version=\"1.0\" encoding=\"UTF-8\"?> <QualificationApplicationRequest xmlns:ext=\"urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2\" xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:QualificationApplicationRequest-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:efac=\"http://data.europa.eu/p27/eforms-ubl-extension-aggregate-components/1\" xmlns:efbc=\"http://data.europa.eu/p27/eforms-ubl-extension-basic-components/1\" xmlns:efext=\"http://data.europa.eu/p27/eforms-ubl-extensions/1\"> <cbc:UBLVersionID schemeAgencyID=\"OASIS-UBL-TC\">2.2</cbc:UBLVersionID> <cbc:CustomizationID schemeAgencyID=\"CEN-BII\" schemeVersionID=\"3.0\">urn:www.c",
+            "source": "files/files_unpacked/317860_ESPD_v2.0_laiendatud.xml",
+            "source_url": null,
+            "source_sha256": "e53ca3013728281d5d31cc8a3893a6641a48eb7fac101cfe9eee2191208229f8",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 0,
+            "corpus_end": 865,
+            "match": "Extension"
+          },
+          {
+            "text": "D_v2.0_laiendatud.xml ===== <?xml version=\"1.0\" encoding=\"UTF-8\"?> <QualificationApplicationRequest xmlns:ext=\"urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2\" xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:QualificationApplicationRequest-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:efac=\"http://data.europa.eu/p27/eforms-ubl-extension-aggregate-components/1\" xmlns:efbc=\"http://data.europa.eu/p27/eforms-ubl-extension-basic-components/1\" xmlns:efext=\"http://data.europa.eu/p27/eforms-ubl-extensions/1\"> <cbc:UBLVersionID schemeAgencyID=\"OASIS-UBL-TC\">2.2</cbc:UBLVersionID> <cbc:CustomizationID schemeAgencyID=\"CEN-BII\" schemeVersionID=\"3.0\">urn:www.cenbii.eu:transaction:biitrdm070:ver3.0</cbc:CustomizationID> <cbc:ProfileID schemeAgencyID=\"CEN-BII\" schemeVersionID=\"2.0\">4.1</cbc:ProfileID> <cbc:ID schemeAgencyID=\"RHR\">12dabef1-b060-49ca-b163-d7e93e09791d</cbc:ID> <cbc:CopyIndicator>false</cbc:CopyIndicator> <cbc:UUID schemeID=\"ISO/IEC 9834-8:2008\" schemeAgencyID=\"EU-COM-GROW\" schemeVersionID=\"4\">0fddbf2d-1e33-4267-b04f-52b59b72ccb6</cbc:UUID> <cbc:ContractFolderID schemeAgencyID=\"RHR\">317860</cbc:ContractFold",
+            "source": "files/files_unpacked/317860_ESPD_v2.0_laiendatud.xml",
+            "source_url": null,
+            "source_sha256": "e53ca3013728281d5d31cc8a3893a6641a48eb7fac101cfe9eee2191208229f8",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 44,
+            "corpus_end": 1353,
+            "match": "extension"
+          }
+        ],
+        "award_criteria": [],
+        "forms_signatures": [
+          {
+            "text": "===== FILE: files/files_unpacked/317860_ESPD_v2.0_laiendatud.xml ===== <?xml version=\"1.0\" encoding=\"UTF-8\"?> <QualificationApplicationRequest xmlns:ext=\"urn:oasis:names:specification:ubl:schema:xsd:CommonExtensionComponents-2\" xmlns=\"urn:oasis:names:specification:ubl:schema:xsd:QualificationApplicationRequest-2\" xmlns:cac=\"urn:oasis:names:specification:ubl:schema:xsd:CommonAggregateComponents-2\" xmlns:cbc=\"urn:oasis:names:specification:ubl:schema:xsd:CommonBasicComponents-2\" xmlns:efac=\"http://data.europa.eu/p27/eforms-ubl-extension-aggregate-components/1\" xmlns:efbc=\"http://data.europa.eu/p27/eforms-ubl-extension-basic-components/1\" xmlns:efext=\"http://data.europa.eu/p27/eforms-ubl-e",
+            "source": "files/files_unpacked/317860_ESPD_v2.0_laiendatud.xml",
+            "source_url": null,
+            "source_sha256": "e53ca3013728281d5d31cc8a3893a6641a48eb7fac101cfe9eee2191208229f8",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 0,
+            "corpus_end": 695,
+            "match": "ESPD"
+          },
+          {
+            "text": "N</cbc:TypeCode> <cbc:ValueDataTypeCode listID=\"ResponseDataType\" listAgencyID=\"EU-COM-GROW\" listVersionID=\"2.0.2\">EVIDENCE_IDENTIFIER</cbc:ValueDataTypeCode> </cac:TenderingCriterionProperty> </cac:SubsidiaryTenderingCriterionPropertyGroup> </cac:TenderingCriterionPropertyGroup> </cac:TenderingCriterion> </QualificationApplicationRequest> ===== FILE: files/files_unpacked/317860_hankepass_taiendavate_selgitustega.pdf ===== 1 / 22 Koostatud 13.11.2026 13:57:29 https://riigihanked.riik.ee/rhr-web/#/procurement/11067884/general-info HANKEPASS Hankepass ehk Euroopa ühtne hankedokument (ESPD) on ettevõtja enda kinnitus, mis on esialgne tõend ametiasutuste või kolmandate isikute poolt väljastatavate tõendite asemel. Käesolev PDF vormingus registri poolt koostatud dokument on selgitava iseloomuga ja sisaldab hankija sätestatud tingimusi, ettevõtjalt oodatavate vastuste vormingu vaadet ja registri poolt lisatud viiteid RHS-ile. Käesolev dokument ei ole ette nähtud täitmiseks vaid tingimustega tutvumiseks. Ettevõtja täidab hankepassi elektrooniliselt infosüsteemis või ESPD teenuses. I OSA: HANKE JA HANKIJAGA SEOTUD TEAVE Teave avaldamise kohta Teate number ELTs: - ELT URL: Riigi ametlik teataja: 317860 Kui Euroopa Liidu Teataj",
+            "source": "files/files_unpacked/317860_hankepass_taiendavate_selgitustega.pdf",
+            "source_url": null,
+            "source_sha256": "418d78cfbac66aab307d36f2ec2503be68b67dffa06134019ce0f80c5b705840",
+            "source_kind": "pdf",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 286364,
+            "corpus_end": 287668,
+            "match": "ESPD"
+          },
+          {
+            "text": "taType\" listAgencyID=\"EU-COM-GROW\" listVersionID=\"2.0.2\">EVIDENCE_IDENTIFIER</cbc:ValueDataTypeCode> </cac:TenderingCriterionProperty> </cac:SubsidiaryTenderingCriterionPropertyGroup> </cac:TenderingCriterionPropertyGroup> </cac:TenderingCriterion> </QualificationApplicationRequest> ===== FILE: files/files_unpacked/317860_hankepass_taiendavate_selgitustega.pdf ===== 1 / 22 Koostatud 13.11.2026 13:57:29 https://riigihanked.riik.ee/rhr-web/#/procurement/11067884/general-info HANKEPASS Hankepass ehk Euroopa ühtne hankedokument (ESPD) on ettevõtja enda kinnitus, mis on esialgne tõend ametiasutuste või kolmandate isikute poolt väljastatavate tõendite asemel. Käesolev PDF vormingus registri poolt koostatud dokument on selgitava iseloomuga ja sisaldab hankija sätestatud tingimusi, ettevõtjalt oodatavate vastuste vormingu vaadet ja registri poolt lisatud viiteid RHS-ile. Käesolev dokument ei ole ette nähtud täitmiseks vaid tingimustega tutvumiseks. Ettevõtja täidab hankepassi elektrooniliselt infosüsteemis või ESPD teenuses. I OSA: HANKE JA HANKIJAGA SEOTUD TEAVE Teave avaldamise kohta Teate number ELTs: - ELT URL: Riigi ametlik teataja: 317860 Kui Euroopa Liidu Teatajas hankekuulutust avaldatud ei ole või kui selle avaldamist ei nõuta, peab avali",
+            "source": "files/files_unpacked/317860_hankepass_taiendavate_selgitustega.pdf",
+            "source_url": null,
+            "source_sha256": "418d78cfbac66aab307d36f2ec2503be68b67dffa06134019ce0f80c5b705840",
+            "source_kind": "pdf",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 286442,
+            "corpus_end": 287748,
+            "match": "mandat"
+          },
+          {
+            "text": "2 Koostatud 13.11.2026 13:57:29 https://riigihanked.riik.ee/rhr-web/#/procurement/11067884/general-info HANKEPASS Hankepass ehk Euroopa ühtne hankedokument (ESPD) on ettevõtja enda kinnitus, mis on esialgne tõend ametiasutuste või kolmandate isikute poolt väljastatavate tõendite asemel. Käesolev PDF vormingus registri poolt koostatud dokument on selgitava iseloomuga ja sisaldab hankija sätestatud tingimusi, ettevõtjalt oodatavate vastuste vormingu vaadet ja registri poolt lisatud viiteid RHS-ile. Käesolev dokument ei ole ette nähtud täitmiseks vaid tingimustega tutvumiseks. Ettevõtja täidab hankepassi elektrooniliselt infosüsteemis või ESPD teenuses. I OSA: HANKE JA HANKIJAGA SEOTUD TEAVE Teave avaldamise kohta Teate number ELTs: - ELT URL: Riigi ametlik teataja: 317860 Kui Euroopa Liidu Teatajas hankekuulutust avaldatud ei ole või kui selle avaldamist ei nõuta, peab avaliku sektori hankija või võrgustiku sektori hankija ise teabe esitama, et hankemenetlust saaks üheselt identifitseerida (nt viide siseriikliku avaldamise kohta). Hankija andmed Ametlik nimi: Riigi Tugiteenuste Keskus (70007340) Riik: Eesti Hankija aadress: Lõkke tn 4 Hankija veebiaadress: http://www.rtk.ee E-posti aadress: hanked@rtk.ee 2 / 22 Koostatud 13.11.2026 13:57:29 https://riigihanked.riik.ee/rhr-web/#",
+            "source": "files/files_unpacked/317860_hankepass_taiendavate_selgitustega.pdf",
+            "source_url": null,
+            "source_sha256": "418d78cfbac66aab307d36f2ec2503be68b67dffa06134019ce0f80c5b705840",
+            "source_kind": "pdf",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 286857,
+            "corpus_end": 288161,
+            "match": "ESPD"
+          }
+        ],
+        "submission": [],
+        "ip_data_security": []
+      },
+      "source_dce_run_id": 47782704289,
+      "source_shard": 24,
+      "hot_ready_at": "2026-12-07T08:52:33.427244+00:00",
+      "review_contract": "Gate-ready authoritative DCE evidence pack from the current DCE generation. Unknown is never PASS. FINAL_SUPER_GREEN requires every mandatory gate resolved and authoritative deadline reconciliation.",
       "spm_post_dce_score": 62,
       "spm_fit_band": "GOOD",
       "spm_fit_reasons": [
@@ -1928,18 +2195,7 @@
         "printing-service"
       ],
       "spm_friction_signals": [],
-      "source_dce_run_id": 47684696744,
-      "source_shard": 24,
-      "procedure_aliases": [],
-      "artifact_locator": {
-        "dce_run_id": 47684696744,
-        "shard": 24,
-        "candidate_id": "TED:845091-2026",
-        "release_tag": "dce-harvest-47684696744"
-      },
-      "hot_ready_at": "2026-12-07T08:49:54.620223+00:00",
-      "review_lane": "SPM_PRIORITY",
-      "finalization_allowed": false
+      "review_lane": "SPM_PRIORITY"
     },
     {
       "candidate_id": "MT-EPPS:14291107",
@@ -2092,31 +2348,1161 @@
       "deadline": "2027-01-07T09:30:00+01:00",
       "estimated_value": 4042500.0,
       "currency": "EUR",
-      "review_stage": "BUSINESS_GATES",
-      "gate_readiness": true,
-      "content_quality": "SUBSTANTIVE_DCE_PRESENT",
-      "deadline_resolved": false,
-      "deadline_authority_status": "DCE_MULTIPLE_SUBMISSION_DEADLINES_REVIEW_REQUIRED",
-      "evidence_gate_coverage": 14,
+      "preliminary_score": 88,
       "priority_score": 88,
+      "content_quality": "SUBSTANTIVE_DCE_PRESENT",
+      "gate_readiness": true,
+      "deadline_authority": {
+        "status": "DCE_MULTIPLE_SUBMISSION_DEADLINES_REVIEW_REQUIRED",
+        "conflict": true,
+        "notice_deadline_raw": "2027-01-07T09:30:00+01:00",
+        "notice_deadline_date": "2027-01-07",
+        "authoritative_submission_date": null,
+        "submission_deadline_candidates": [
+          "2026-12-23",
+          "2027-01-07"
+        ],
+        "query_deadline_candidates": [
+          "2026-12-15",
+          "2026-12-23"
+        ],
+        "dce_deadline_candidates": [
+          "2026-11-27",
+          "2026-12-07",
+          "2026-12-15",
+          "2026-12-18",
+          "2026-12-23",
+          "2027-01-07"
+        ],
+        "labelled_evidence": [
+          {
+            "date": "2027-01-07",
+            "match": "07/01/2027",
+            "label": "SUBMISSION",
+            "keyword": "Deadline for receipt of tenders",
+            "distance": 2,
+            "context": "rceId=14293329\nLanguages in which tenders or requests to participate may be submitted: English\nElectronic catalogue: Not allowed\nTenderers may submit more than one tender: Allowed\nDeadline for receipt of tenders: 07/01/2027 09:30 +01:00\nDuration during which the tender must remain valid: 90 Day\nInformation about public opening:\nOpening date: 07/01/2027 10:00 +01:00\nPlace: https://www.etenders.gov.mt/epps/cft/prepareViewCfTWS.do?resourceId=14293329\nTerms of contract:\nThe execution of the contract must be performed with"
+          },
+          {
+            "date": "2026-12-23",
+            "match": "23/12/2026",
+            "label": "SUBMISSION",
+            "keyword": "Deadline for Submission",
+            "distance": -43,
+            "context": "sers to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in terms of Clause 10.1 of the General \nRules Governing Tendering) \n07/01/2027 10.00am"
+          },
+          {
+            "date": "2026-12-23",
+            "match": "23/12/2026",
+            "label": "SUBMISSION",
+            "keyword": "Deadline for Submission",
+            "distance": -43,
+            "context": "sers to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in terms of Clause 10.1 of the General \nRules Governing Tendering) \n07/01/2027 10.00am"
+          },
+          {
+            "date": "2026-12-23",
+            "match": "23/12/2026",
+            "label": "SUBMISSION",
+            "keyword": "Deadline for Submission",
+            "distance": -43,
+            "context": "sers to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in terms of Clause 10.1 of the General \nRules Governing Tendering) \n07/01/2027 10.00am"
+          },
+          {
+            "date": "2026-12-23",
+            "match": "23/12/2026",
+            "label": "SUBMISSION",
+            "keyword": "Deadline for Submission",
+            "distance": -43,
+            "context": "sers to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in terms of Clause 10.1 of the General \nRules Governing Tendering) \n07/01/2027 10.00am"
+          },
+          {
+            "date": "2026-12-23",
+            "match": "23/12/2026",
+            "label": "SUBMISSION",
+            "keyword": "Deadline for Submission",
+            "distance": -43,
+            "context": "sers to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in terms of Clause 10.1 of the General \nRules Governing Tendering) \n07/01/2027 10.00am"
+          },
+          {
+            "date": "2026-12-23",
+            "match": "23/12/2026",
+            "label": "SUBMISSION",
+            "keyword": "Deadline for Submission",
+            "distance": -43,
+            "context": "sers to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in terms of Clause 10.1 of the General \nRules Governing Tendering) \n07/01/2027 10.00am"
+          },
+          {
+            "date": "2027-01-07",
+            "match": "07/01/2027",
+            "label": "SUBMISSION",
+            "keyword": "Deadline for receipt of tenders",
+            "distance": 2,
+            "context": "rceId=14293329\nLanguages in which tenders or requests to participate may be submitted: English\nElectronic catalogue: Not allowed\nTenderers may submit more than one tender: Allowed\nDeadline for receipt of tenders: 07/01/2027 09:30 +01:00\nDuration during which the tender must remain valid: 90 Day\nInformation about public opening:\nOpening date: 07/01/2027 10:00 +01:00\nPlace: https://www.etenders.gov.mt/epps/cft/prepareViewCfTWS.do?resourceId=14293329\nTerms of contract:\nThe execution of the contract must be performed with"
+          },
+          {
+            "date": "2026-12-23",
+            "match": "23/12/2026",
+            "label": "SUBMISSION",
+            "keyword": "Deadline for Submission",
+            "distance": -43,
+            "context": "sers to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in terms of Clause 10.1 of the General \nRules Governing Tendering) \n07/01/2027 10.00am"
+          },
+          {
+            "date": "2026-12-23",
+            "match": "23/12/2026",
+            "label": "SUBMISSION",
+            "keyword": "Deadline for Submission",
+            "distance": -43,
+            "context": "sers to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in terms of Clause 10.1 of the General \nRules Governing Tendering) \n07/01/2027 10.00am"
+          },
+          {
+            "date": "2026-12-23",
+            "match": "23/12/2026",
+            "label": "SUBMISSION",
+            "keyword": "Deadline for Submission",
+            "distance": -43,
+            "context": "sers to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in terms of Clause 10.1 of the General \nRules Governing Tendering) \n07/01/2027 10.00am"
+          },
+          {
+            "date": "2026-12-23",
+            "match": "23/12/2026",
+            "label": "SUBMISSION",
+            "keyword": "Deadline for Submission",
+            "distance": -43,
+            "context": "sers to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in terms of Clause 10.1 of the General \nRules Governing Tendering) \n07/01/2027 10.00am"
+          },
+          {
+            "date": "2026-12-15",
+            "match": "15/12/2026",
+            "label": "QUERY",
+            "keyword": "Deadline for request for any additional information",
+            "distance": -71,
+            "context": "al Heritage. \n \n 2. Timetable \n \nThe timetable is as per the dates set through the CfT workspace on the ePPS. \n \n DATE TIME* \nClarification Meeting/Site Visit  15/12/2026 09.00am \nDeadline for request for any additional information from \nthe Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 0"
+          },
+          {
+            "date": "2026-12-15",
+            "match": "15/12/2026",
+            "label": "QUERY",
+            "keyword": "Deadline for request for any additional information",
+            "distance": -71,
+            "context": "al Heritage. \n \n 2. Timetable \n \nThe timetable is as per the dates set through the CfT workspace on the ePPS. \n \n DATE TIME* \nClarification Meeting/Site Visit  15/12/2026 09.00am \nDeadline for request for any additional information from \nthe Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 0"
+          },
+          {
+            "date": "2026-12-15",
+            "match": "15/12/2026",
+            "label": "QUERY",
+            "keyword": "Deadline for request for any additional information",
+            "distance": -71,
+            "context": "al Heritage. \n \n 2. Timetable \n \nThe timetable is as per the dates set through the CfT workspace on the ePPS. \n \n DATE TIME* \nClarification Meeting/Site Visit  15/12/2026 09.00am \nDeadline for request for any additional information from \nthe Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 0"
+          },
+          {
+            "date": "2026-12-15",
+            "match": "15/12/2026",
+            "label": "QUERY",
+            "keyword": "Deadline for request for any additional information",
+            "distance": -71,
+            "context": "al Heritage. \n \n 2. Timetable \n \nThe timetable is as per the dates set through the CfT workspace on the ePPS. \n \n DATE TIME* \nClarification Meeting/Site Visit  15/12/2026 09.00am \nDeadline for request for any additional information from \nthe Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 0"
+          },
+          {
+            "date": "2026-12-15",
+            "match": "15/12/2026",
+            "label": "QUERY",
+            "keyword": "Deadline for request for any additional information",
+            "distance": -71,
+            "context": "al Heritage. \n \n 2. Timetable \n \nThe timetable is as per the dates set through the CfT workspace on the ePPS. \n \n DATE TIME* \nClarification Meeting/Site Visit  15/12/2026 09.00am \nDeadline for request for any additional information from \nthe Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 0"
+          },
+          {
+            "date": "2026-12-15",
+            "match": "15/12/2026",
+            "label": "QUERY",
+            "keyword": "Deadline for request for any additional information",
+            "distance": -71,
+            "context": "al Heritage. \n \n 2. Timetable \n \nThe timetable is as per the dates set through the CfT workspace on the ePPS. \n \n DATE TIME* \nClarification Meeting/Site Visit  15/12/2026 09.00am \nDeadline for request for any additional information from \nthe Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 0"
+          },
+          {
+            "date": "2026-12-23",
+            "match": "23/12/2026",
+            "label": "QUERY",
+            "keyword": "DEADLINE FOR CLARIFICATION",
+            "distance": 19,
+            "context": "THRESHOLD:\nAbove\nTIME-LIMIT FOR RECEIPT OF TENDERS OR REQUESTS TO PARTICIPATE:\n07/01/2027 09:30\nDEADLINE FOR DISPATCHING INVITATIONS:\nEND OF CLARIFICATION PERIOD:\n18/12/2026 09:30\nDEADLINE FOR CLARIFICATION REQUEST RESPONSE:\n23/12/2026 09:30\nUPLOAD OF DOCUMENTS WITHIN THE CLARIFICATIONS:\nYes\nTENDERS OPENING DATE:\n07/01/2027 10:00\nALLOW SUPPLIERS TO REGISTER FOR NOTIFICATIONS:\nYes\nCONTRACT AWARDED IN LOTS:\nNo\nEU FUNDING:\nYes\nMULTIPLE TENDERS WILL BE ACCEPTED:\nYes\nDATE OF PUBLICATION/INVITATION:\n27/11/2026 06:20\nTED LINKS FOR PUBLI"
+          },
+          {
+            "date": "2026-12-23",
+            "match": "23/12/2026",
+            "label": "QUERY",
+            "keyword": "DEADLINE FOR CLARIFICATION",
+            "distance": 19,
+            "context": "THRESHOLD:\nAbove\nTIME-LIMIT FOR RECEIPT OF TENDERS OR REQUESTS TO PARTICIPATE:\n07/01/2027 09:30\nDEADLINE FOR DISPATCHING INVITATIONS:\nEND OF CLARIFICATION PERIOD:\n18/12/2026 09:30\nDEADLINE FOR CLARIFICATION REQUEST RESPONSE:\n23/12/2026 09:30\nUPLOAD OF DOCUMENTS WITHIN THE CLARIFICATIONS:\nYes\nTENDERS OPENING DATE:\n07/01/2027 10:00\nALLOW SUPPLIERS TO REGISTER FOR NOTIFICATIONS:\nYes\nCONTRACT AWARDED IN LOTS:\nNo\nEU FUNDING:\nYes\nMULTIPLE TENDERS WILL BE ACCEPTED:\nYes\nDATE OF PUBLICATION/INVITATION:\n27/11/2026 06:20\nTED LINKS FOR PUBLI"
+          },
+          {
+            "date": "2026-12-23",
+            "match": "23/12/2026",
+            "label": "QUERY",
+            "keyword": "DEADLINE FOR CLARIFICATION",
+            "distance": 19,
+            "context": "THRESHOLD:\nAbove\nTIME-LIMIT FOR RECEIPT OF TENDERS OR REQUESTS TO PARTICIPATE:\n07/01/2027 09:30\nDEADLINE FOR DISPATCHING INVITATIONS:\nEND OF CLARIFICATION PERIOD:\n18/12/2026 09:30\nDEADLINE FOR CLARIFICATION REQUEST RESPONSE:\n23/12/2026 09:30\nUPLOAD OF DOCUMENTS WITHIN THE CLARIFICATIONS:\nYes\nTENDERS OPENING DATE:\n07/01/2027 10:00\nALLOW SUPPLIERS TO REGISTER FOR NOTIFICATIONS:\nYes\nCONTRACT AWARDED IN LOTS:\nNo\nEU FUNDING:\nYes\nMULTIPLE TENDERS WILL BE ACCEPTED:\nYes\nDATE OF PUBLICATION/INVITATION:\n27/11/2026 06:20\nTED LINKS FOR PUBLI"
+          },
+          {
+            "date": "2026-12-15",
+            "match": "15/12/2026",
+            "label": "QUERY",
+            "keyword": "Deadline for request for any additional information",
+            "distance": -71,
+            "context": "al Heritage. \n \n 2. Timetable \n \nThe timetable is as per the dates set through the CfT workspace on the ePPS. \n \n DATE TIME* \nClarification Meeting/Site Visit  15/12/2026 09.00am \nDeadline for request for any additional information from \nthe Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 0"
+          },
+          {
+            "date": "2026-12-15",
+            "match": "15/12/2026",
+            "label": "QUERY",
+            "keyword": "Deadline for request for any additional information",
+            "distance": -71,
+            "context": "al Heritage. \n \n 2. Timetable \n \nThe timetable is as per the dates set through the CfT workspace on the ePPS. \n \n DATE TIME* \nClarification Meeting/Site Visit  15/12/2026 09.00am \nDeadline for request for any additional information from \nthe Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 0"
+          },
+          {
+            "date": "2026-12-15",
+            "match": "15/12/2026",
+            "label": "QUERY",
+            "keyword": "Deadline for request for any additional information",
+            "distance": -71,
+            "context": "al Heritage. \n \n 2. Timetable \n \nThe timetable is as per the dates set through the CfT workspace on the ePPS. \n \n DATE TIME* \nClarification Meeting/Site Visit  15/12/2026 09.00am \nDeadline for request for any additional information from \nthe Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 0"
+          },
+          {
+            "date": "2026-12-15",
+            "match": "15/12/2026",
+            "label": "QUERY",
+            "keyword": "Deadline for request for any additional information",
+            "distance": -71,
+            "context": "al Heritage. \n \n 2. Timetable \n \nThe timetable is as per the dates set through the CfT workspace on the ePPS. \n \n DATE TIME* \nClarification Meeting/Site Visit  15/12/2026 09.00am \nDeadline for request for any additional information from \nthe Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 0"
+          },
+          {
+            "date": "2026-12-23",
+            "match": "23/12/2026",
+            "label": "QUERY",
+            "keyword": "DEADLINE FOR CLARIFICATION",
+            "distance": 19,
+            "context": "THRESHOLD:\nAbove\nTIME-LIMIT FOR RECEIPT OF TENDERS OR REQUESTS TO PARTICIPATE:\n07/01/2027 09:30\nDEADLINE FOR DISPATCHING INVITATIONS:\nEND OF CLARIFICATION PERIOD:\n18/12/2026 09:30\nDEADLINE FOR CLARIFICATION REQUEST RESPONSE:\n23/12/2026 09:30\nUPLOAD OF DOCUMENTS WITHIN THE CLARIFICATIONS:\nYes\nTENDERS OPENING DATE:\n07/01/2027 10:00\nALLOW SUPPLIERS TO REGISTER FOR NOTIFICATIONS:\nYes\nCONTRACT AWARDED IN LOTS:\nNo\nEU FUNDING:\nYes\nMULTIPLE TENDERS WILL BE ACCEPTED:\nYes\nDATE OF PUBLICATION/INVITATION:\n27/11/2026 06:20\nTED LINKS FOR PUBLI"
+          },
+          {
+            "date": "2026-12-23",
+            "match": "23/12/2026",
+            "label": "QUERY",
+            "keyword": "DEADLINE FOR CLARIFICATION",
+            "distance": 19,
+            "context": "THRESHOLD:\nAbove\nTIME-LIMIT FOR RECEIPT OF TENDERS OR REQUESTS TO PARTICIPATE:\n07/01/2027 09:30\nDEADLINE FOR DISPATCHING INVITATIONS:\nEND OF CLARIFICATION PERIOD:\n18/12/2026 09:30\nDEADLINE FOR CLARIFICATION REQUEST RESPONSE:\n23/12/2026 09:30\nUPLOAD OF DOCUMENTS WITHIN THE CLARIFICATIONS:\nYes\nTENDERS OPENING DATE:\n07/01/2027 10:00\nALLOW SUPPLIERS TO REGISTER FOR NOTIFICATIONS:\nYes\nCONTRACT AWARDED IN LOTS:\nNo\nEU FUNDING:\nYes\nMULTIPLE TENDERS WILL BE ACCEPTED:\nYes\nDATE OF PUBLICATION/INVITATION:\n27/11/2026 06:20\nTED LINKS FOR PUBLI"
+          },
+          {
+            "date": "2026-12-23",
+            "match": "23/12/2026",
+            "label": "QUERY",
+            "keyword": "DEADLINE FOR CLARIFICATION",
+            "distance": 19,
+            "context": "THRESHOLD:\nAbove\nTIME-LIMIT FOR RECEIPT OF TENDERS OR REQUESTS TO PARTICIPATE:\n07/01/2027 09:30\nDEADLINE FOR DISPATCHING INVITATIONS:\nEND OF CLARIFICATION PERIOD:\n18/12/2026 09:30\nDEADLINE FOR CLARIFICATION REQUEST RESPONSE:\n23/12/2026 09:30\nUPLOAD OF DOCUMENTS WITHIN THE CLARIFICATIONS:\nYes\nTENDERS OPENING DATE:\n07/01/2027 10:00\nALLOW SUPPLIERS TO REGISTER FOR NOTIFICATIONS:\nYes\nCONTRACT AWARDED IN LOTS:\nNo\nEU FUNDING:\nYes\nMULTIPLE TENDERS WILL BE ACCEPTED:\nYes\nDATE OF PUBLICATION/INVITATION:\n27/11/2026 06:20\nTED LINKS FOR PUBLI"
+          }
+        ],
+        "evidence": [
+          {
+            "date": "2027-01-07",
+            "match": "07/01/2027",
+            "context": "o?resourceId=14293329\nLanguages in which tenders or requests to participate may be submitted: English\nElectronic catalogue: Not allowed\nTenderers may submit more than one tender: Allowed\nDeadline for receipt of tenders: 07/01/2027 09:30 +01:00\nDuration during which the tender must remain valid: 90 Day\nInformation about public opening:\nOpening date: 07/01/2027 10:00 +01:00\nPlace: https://www.etenders.gov.mt/epps/cft/prepareViewCfTWS.do?resourceId="
+          },
+          {
+            "date": "2027-01-07",
+            "match": "07/01/2027",
+            "context": "owed\nTenderers may submit more than one tender: Allowed\nDeadline for receipt of tenders: 07/01/2027 09:30 +01:00\nDuration during which the tender must remain valid: 90 Day\nInformation about public opening:\nOpening date: 07/01/2027 10:00 +01:00\nPlace: https://www.etenders.gov.mt/epps/cft/prepareViewCfTWS.do?resourceId=14293329\nTerms of contract:\nThe execution of the contract must be performed within the framework of sheltered employment programmes"
+          },
+          {
+            "date": "2026-12-15",
+            "match": "15/12/2026",
+            "context": "age Malta within the Ministry for Arts, Culture, \nand National Heritage. \n \n 2. Timetable \n \nThe timetable is as per the dates set through the CfT workspace on the ePPS. \n \n DATE TIME* \nClarification Meeting/Site Visit  15/12/2026 09.00am \nDeadline for request for any additional information from \nthe Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which"
+          },
+          {
+            "date": "2026-12-18",
+            "match": "18/12/2026",
+            "context": "ication Meeting/Site Visit  15/12/2026 09.00am \nDeadline for request for any additional information from \nthe Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral"
+          },
+          {
+            "date": "2026-12-23",
+            "match": "23/12/2026",
+            "context": "the Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in ter"
+          },
+          {
+            "date": "2027-01-07",
+            "match": "07/01/2027",
+            "context": "additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in terms of Clause 10.1 of the General \nRules Governing Tendering) \n07/01/2027 10.00am \n* All times Central European Time (CET)/Central European Summer Time\nov"
+          },
+          {
+            "date": "2027-01-07",
+            "match": "07/01/2027",
+            "context": "se modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in terms of Clause 10.1 of the General \nRules Governing Tendering) \n07/01/2027 10.00am \n* All times Central European Time (CET)/Central European Summer Time\nove or \nbelow the Estimated Procurement Value. However, the Contracting Authority reserves the \nright to accept or reject Financial Offers ex"
+          },
+          {
+            "date": "2026-12-15",
+            "match": "15/12/2026",
+            "context": "age Malta within the Ministry for Arts, Culture, \nand National Heritage. \n \n 2. Timetable \n \nThe timetable is as per the dates set through the CfT workspace on the ePPS. \n \n DATE TIME* \nClarification Meeting/Site Visit  15/12/2026 09.00am \nDeadline for request for any additional information from \nthe Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which"
+          },
+          {
+            "date": "2026-12-18",
+            "match": "18/12/2026",
+            "context": "ication Meeting/Site Visit  15/12/2026 09.00am \nDeadline for request for any additional information from \nthe Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral"
+          },
+          {
+            "date": "2026-12-23",
+            "match": "23/12/2026",
+            "context": "the Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in ter"
+          },
+          {
+            "date": "2027-01-07",
+            "match": "07/01/2027",
+            "context": "additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in terms of Clause 10.1 of the General \nRules Governing Tendering) \n07/01/2027 10.00am \n* All times Central European Time (CET)/Central European Summer Time\n C"
+          },
+          {
+            "date": "2027-01-07",
+            "match": "07/01/2027",
+            "context": "se modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in terms of Clause 10.1 of the General \nRules Governing Tendering) \n07/01/2027 10.00am \n* All times Central European Time (CET)/Central European Summer Time\n Contracting Authority reserves the \nright to accept or reject Financial Offers exceeding the Estimated Procurement Value.  \n \nThe final bene"
+          },
+          {
+            "date": "2026-12-15",
+            "match": "15/12/2026",
+            "context": "age Malta within the Ministry for Arts, Culture, \nand National Heritage. \n \n 2. Timetable \n \nThe timetable is as per the dates set through the CfT workspace on the ePPS. \n \n DATE TIME* \nClarification Meeting/Site Visit  15/12/2026 09.00am \nDeadline for request for any additional information from \nthe Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which"
+          },
+          {
+            "date": "2026-12-18",
+            "match": "18/12/2026",
+            "context": "ication Meeting/Site Visit  15/12/2026 09.00am \nDeadline for request for any additional information from \nthe Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral"
+          },
+          {
+            "date": "2026-12-23",
+            "match": "23/12/2026",
+            "context": "the Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in ter"
+          },
+          {
+            "date": "2027-01-07",
+            "match": "07/01/2027",
+            "context": "additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in terms of Clause 10.1 of the General \nRules Governing Tendering) \n07/01/2027 10.00am \n* All times Central European Time (CET)/Central European Summer Time\n \n"
+          },
+          {
+            "date": "2027-01-07",
+            "match": "07/01/2027",
+            "context": "se modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in terms of Clause 10.1 of the General \nRules Governing Tendering) \n07/01/2027 10.00am \n* All times Central European Time (CET)/Central European Summer Time\n \n \nThe final beneficiary of this tender is Heritage Malta within the Ministry for Arts, Culture, \nand National Heritage. \n \n 2. Timetable \n "
+          },
+          {
+            "date": "2026-12-15",
+            "match": "15/12/2026",
+            "context": "age Malta within the Ministry for Arts, Culture, \nand National Heritage. \n \n 2. Timetable \n \nThe timetable is as per the dates set through the CfT workspace on the ePPS. \n \n DATE TIME* \nClarification Meeting/Site Visit  15/12/2026 09.00am \nDeadline for request for any additional information from \nthe Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which"
+          },
+          {
+            "date": "2026-12-18",
+            "match": "18/12/2026",
+            "context": "ication Meeting/Site Visit  15/12/2026 09.00am \nDeadline for request for any additional information from \nthe Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral"
+          },
+          {
+            "date": "2026-12-23",
+            "match": "23/12/2026",
+            "context": "the Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in ter"
+          },
+          {
+            "date": "2027-01-07",
+            "match": "07/01/2027",
+            "context": "additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in terms of Clause 10.1 of the General \nRules Governing Tendering) \n07/01/2027 10.00am \n* All times Central European Time (CET)/Central European Summer Time\n, "
+          },
+          {
+            "date": "2027-01-07",
+            "match": "07/01/2027",
+            "context": "se modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in terms of Clause 10.1 of the General \nRules Governing Tendering) \n07/01/2027 10.00am \n* All times Central European Time (CET)/Central European Summer Time\n, Culture, \nand National Heritage. \n \n 2. Timetable \n \nThe timetable is as per the dates set through the CfT workspace on the ePPS. \n \n DATE "
+          },
+          {
+            "date": "2026-12-15",
+            "match": "15/12/2026",
+            "context": "me (CET)/Central European Summer Time\n, Culture, \nand National Heritage. \n \n 2. Timetable \n \nThe timetable is as per the dates set through the CfT workspace on the ePPS. \n \n DATE TIME* \nClarification Meeting/Site Visit  15/12/2026 09.00am \nDeadline for request for any additional information from \nthe Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which"
+          },
+          {
+            "date": "2026-12-18",
+            "match": "18/12/2026",
+            "context": "ication Meeting/Site Visit  15/12/2026 09.00am \nDeadline for request for any additional information from \nthe Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral"
+          },
+          {
+            "date": "2026-12-23",
+            "match": "23/12/2026",
+            "context": "the Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in ter"
+          },
+          {
+            "date": "2027-01-07",
+            "match": "07/01/2027",
+            "context": "additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in terms of Clause 10.1 of the General \nRules Governing Tendering) \n07/01/2027 10.00am \n* All times Central European Time (CET)/Central European Summer Time\nct"
+          },
+          {
+            "date": "2027-01-07",
+            "match": "07/01/2027",
+            "context": "se modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in terms of Clause 10.1 of the General \nRules Governing Tendering) \n07/01/2027 10.00am \n* All times Central European Time (CET)/Central European Summer Time\nct Financial Offers exceeding the Estimated Procurement Value.  \n \nThe final beneficiary of this tender is Heritage Malta within the Ministry"
+          },
+          {
+            "date": "2026-12-15",
+            "match": "15/12/2026",
+            "context": "age Malta within the Ministry for Arts, Culture, \nand National Heritage. \n \n 2. Timetable \n \nThe timetable is as per the dates set through the CfT workspace on the ePPS. \n \n DATE TIME* \nClarification Meeting/Site Visit  15/12/2026 09.00am \nDeadline for request for any additional information from \nthe Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which"
+          },
+          {
+            "date": "2026-12-18",
+            "match": "18/12/2026",
+            "context": "ication Meeting/Site Visit  15/12/2026 09.00am \nDeadline for request for any additional information from \nthe Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral"
+          },
+          {
+            "date": "2026-12-23",
+            "match": "23/12/2026",
+            "context": "the Contracting Authority. \n \nClarifications by registered users to be sent online \nthrough www.etenders.gov.mt  \n18/12/2026 09.30am \nLast date on which additional information can be issued by \nthe Contracting Authority 23/12/2026 09.30am \nDeadline for Submission of Tenders  \n(unless otherwise modified in terms of Clause 10.1 of the  \nGeneral Rules Governing Tendering) \n07/01/2027 09.30am \nTender Opening Session \n(unless otherwise modified in ter"
+          }
+        ],
+        "context_stats": {
+          "gate_contexts": 32,
+          "corpus_contexts": 26,
+          "unique_contexts": 44
+        },
+        "rule": "Only dates locally attached to tender/bid/quotation submission or requests-to-participate language can automatically resolve bid timing. Query/clarification dates are never accepted as submission deadlines. Missing/ambiguous submission evidence remains review-required before FINAL_SUPER_GREEN."
+      },
+      "deadline_authority_status": "DCE_MULTIPLE_SUBMISSION_DEADLINES_REVIEW_REQUIRED",
+      "deadline_resolved": false,
+      "evidence_gate_coverage": 14,
+      "evidence_by_gate": {
+        "entity_geography": [
+          {
+            "text": "datory=\"1\" mandatory-attachment=\"1\" level=\"1\" pos=\"1\" size=\"\"> <label><![CDATA[Grand Total incl. duties and other taxes/charges (Delivery Duty Paid-DDP) BUT excluding VAT. This amount is to be carried forward from the Bill of Quantities - which must be uploaded here. Failure to upload will result in the disqualification of the offer.]]></label> <prices> <price year=\"0\"/> </prices> </criterion> </envelope> <envelope type=\"proofDocs\" name=\"envelope.type.proofDocs\" id=\"1795022660000\" pos=\"1\" sequence=\"1\" isWeighted=\"false\" extraInfo=\"\"> <section id=\"17950226599961\" level=\"1\" pos=\"1\"> <label>Eligibility and Administrative Information</label> <section id=\"17950226599962\" level=\"2\" pos=\"1\"> <label>Tenderer’s Declaration - In response to your invitation to tender for this contract, I hereby declare that:</label> <criterion level=\"3\" pos=\"1\" id=\"17950226599963\" mandatory=\"1\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> <label><![CDATA[The tenderer I am representing (“We”) has examined, and accept in full and in its entirety, the content of this tender document (including subsequent Clarification Notes issued by the Central Government Authority/SPD/Contracting Authority) a",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 15338,
+            "corpus_end": 16649,
+            "match": "Eligibility"
+          },
+          {
+            "text": "ions of the Central Government Authority/SPD/Contracting Authority in terms of the Act.]]></label> <value/> <relevant-doc/> <options> <option value=\"1\"><![CDATA[Agreed]]></option> </options> </criterion> <section id=\"179502265999611\" level=\"3\" pos=\"4\"> <label>Power of Attorney (If Applicable)</label> <criterion level=\"4\" pos=\"1\" id=\"179502265999612\" mandatory=\"0\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> <label><![CDATA[(It is accepted that should we form a Joint Venture/Consortium/Group of Economic Operators for the purposes of submitting a tender in this procedure, we would confirm through respective documentation requested, that as a partner in the Joint Venture/Consortium/Group of Economic Operators, we will all be jointly and severally liable by law for the performance of the contract, the lead partner shall be authorised to bind, and receive instructions for and on behalf of, each member, and that all partners in the Joint Venture/Consortium/Group of Economic Operators are bound to remain in the Joint Venture/Consortium/Group of Economic Operators for the entire period of the contract's performance. We are fully aware that, in the case of",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 23466,
+            "corpus_end": 24783,
+            "match": "Economic Operator"
+          },
+          {
+            "text": "1\"><![CDATA[Agreed]]></option> </options> </criterion> <section id=\"179502265999611\" level=\"3\" pos=\"4\"> <label>Power of Attorney (If Applicable)</label> <criterion level=\"4\" pos=\"1\" id=\"179502265999612\" mandatory=\"0\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> <label><![CDATA[(It is accepted that should we form a Joint Venture/Consortium/Group of Economic Operators for the purposes of submitting a tender in this procedure, we would confirm through respective documentation requested, that as a partner in the Joint Venture/Consortium/Group of Economic Operators, we will all be jointly and severally liable by law for the performance of the contract, the lead partner shall be authorised to bind, and receive instructions for and on behalf of, each member, and that all partners in the Joint Venture/Consortium/Group of Economic Operators are bound to remain in the Joint Venture/Consortium/Group of Economic Operators for the entire period of the contract's performance. We are fully aware that, in the case of a Joint Venture/Consortium/Group of Economic Operators, the composition of the Joint Venture/Consortium/Group of Economic Operators cannot be modified during the course of the tender procedure.)]]><",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 23664,
+            "corpus_end": 24981,
+            "match": "Economic Operator"
+          },
+          {
+            "text": "d-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> <label><![CDATA[(It is accepted that should we form a Joint Venture/Consortium/Group of Economic Operators for the purposes of submitting a tender in this procedure, we would confirm through respective documentation requested, that as a partner in the Joint Venture/Consortium/Group of Economic Operators, we will all be jointly and severally liable by law for the performance of the contract, the lead partner shall be authorised to bind, and receive instructions for and on behalf of, each member, and that all partners in the Joint Venture/Consortium/Group of Economic Operators are bound to remain in the Joint Venture/Consortium/Group of Economic Operators for the entire period of the contract's performance. We are fully aware that, in the case of a Joint Venture/Consortium/Group of Economic Operators, the composition of the Joint Venture/Consortium/Group of Economic Operators cannot be modified during the course of the tender procedure.)]]></label> <value/> <relevant-doc/> <options> <option value=\"1\"><![CDATA[Agreed]]></option> </options> </criterion> <criterion level=\"4\" pos=\"3\" id=\"179502265999613\" mandatory=\"0\" include",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 23941,
+            "corpus_end": 25258,
+            "match": "Economic Operator"
+          }
+        ],
+        "turnover_financial": [
+          {
+            "text": "</criterion> <criterion espd=\"1\" id=\"1795003613101\" show-on=\"1\" type=\"date\" included-in-evaluation=\"0\" mandatory=\"0\" uuid=\"espd.national.crit7.name_222_dateHappened\" parent-uuid=\"espd.national.crit7.name_222_answer\" pos=\"3\" level=\"4\"> <label><![CDATA[Date when it happened:]]></label> <value/> <relevant-doc/> </criterion> </section> </section> </section> <section dummy=\"1\" espd=\"1\" id=\"10001\" level=\"1\" pos=\"3\"> <label><![CDATA[Selection Criteria]]></label> <section espd=\"1\" id=\"1795003613145\" level=\"2\" pos=\"1\"> <label><![CDATA[B: Economic and financial standing]]></label> <section included-in-evaluation=\"1\" espd=\"1\" uuid=\"ab0e7f2e-6418-40e2-8870-6713123e41ad\" id=\"1795003613147\" pos=\"1\" level=\"3\"> <threshold>100</threshold> <label><![CDATA[Other economic or financial requirements]]></label> <description><![CDATA[Concerning the other economic or financial requirements, if any, that may have been specified in the relevant notice or in the ESPD, the economic operator declares that:]]></description> <section contains-unbounded=\"1\" unbounded=\"1\" contains-espd-requirement=\"1\" espd=\"1\" parent-uuid=\"ab0e7f2e-6418-40e2-8870-6713123e41ad\" uuid=",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 212224,
+            "corpus_end": 213546,
+            "match": "Economic and financial"
+          },
+          {
+            "text": "ontributions C. Grounds relating to insolvency, conflicts of interests or professional misconduct D. Purely national exclusion grounds Kindly note that the ESPD tender response format is pre-populated by the system. It is the Economic Operator’s responsibility to ensure that the correct information is reflected in the ESPD tender response format for the above criteria. 6 Selection Criteria requirements are to be completed by the Economic Operator in the ESPD (Tender response format) under Part IV titled ‘Selection Criteria’ which includes the following: (Note 2) (a) Suitability (Note 2) Not applicable. (b) Economic and Financial Standing (Note 2) (i) Other Economic or Financial Requirements The minimum credit facility required for the duration of this project is €500,000. The tenderer must submit statement/s by recognised banks or financial institutions certifying such credit facilities. In the case of a consortium/joint venture the aforementioned statements must be provided to cover the members/companies forming the consortium/joint venture. This information is to be submitted/uploaded online through the tender response format (tender structure). (Note 2) (c) Technical and Professional Ability (Note 2) i) Performance of Works of a Specified Type:",
+            "source": "files/1000_14293329_unpacked/3_CT3060_2026 - Tender Document .pdf",
+            "source_url": null,
+            "source_sha256": "c3a2c904a2f677405e484399ccf056e00ce071fb0af08584607a7c6751b01b15",
+            "source_kind": "pdf",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 604668,
+            "corpus_end": 605990,
+            "match": "Economic and Financial"
+          }
+        ],
+        "references_experience": [
+          {
+            "text": "espd=\"1\" id=\"1795003612908\" show-on=\"1\" size=\"2048\" type=\"text\" included-in-evaluation=\"0\" mandatory=\"0\" uuid=\"005eb9ed-1347-4ca3-bb29-9bc0db64e1ab_7c637c0c-7703-4389-ba52-02997a055bd7_url\" parent-uuid=\"005eb9ed-1347-4ca3-bb29-9bc0db64e1ab_7c637c0c-7703-4389-ba52-02997a055bd7_infoElectronicallyAnswer\" pos=\"3\" level=\"4\"> <label><![CDATA[URL]]></label> <value/> <relevant-doc/> </criterion> <criterion espd=\"1\" id=\"1795003612909\" show-on=\"1\" size=\"50\" type=\"text\" included-in-evaluation=\"0\" mandatory=\"0\" uuid=\"005eb9ed-1347-4ca3-bb29-9bc0db64e1ab_7c637c0c-7703-4389-ba52-02997a055bd7_reference\" parent-uuid=\"005eb9ed-1347-4ca3-bb29-9bc0db64e1ab_7c637c0c-7703-4389-ba52-02997a055bd7_infoElectronicallyAnswer\" pos=\"4\" level=\"4\"> <label><![CDATA[Reference/Code]]></label> <value/> <relevant-doc/> </criterion> <criterion espd=\"1\" id=\"1795003612910\" show-on=\"1\" size=\"50\" type=\"text\" included-in-evaluation=\"0\" mandatory=\"0\" uuid=\"005eb9ed-1347-4ca3-bb29-9bc0db64e1ab_7c637c0c-7703-4389-ba52-02997a055bd7_issuer\" parent-uuid=\"005eb9ed-1347-4ca3-bb29-9bc0db64e1ab_7c637c0c-7703-4389-ba52-02997a055bd7_infoElectronicallyAnswer\" pos=\"5\" level=\"4\"> <label><![CDATA[Issuer]]>",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 47462,
+            "corpus_end": 48771,
+            "match": "reference"
+          },
+          {
+            "text": "-02997a055bd7_url\" parent-uuid=\"005eb9ed-1347-4ca3-bb29-9bc0db64e1ab_7c637c0c-7703-4389-ba52-02997a055bd7_infoElectronicallyAnswer\" pos=\"3\" level=\"4\"> <label><![CDATA[URL]]></label> <value/> <relevant-doc/> </criterion> <criterion espd=\"1\" id=\"1795003612909\" show-on=\"1\" size=\"50\" type=\"text\" included-in-evaluation=\"0\" mandatory=\"0\" uuid=\"005eb9ed-1347-4ca3-bb29-9bc0db64e1ab_7c637c0c-7703-4389-ba52-02997a055bd7_reference\" parent-uuid=\"005eb9ed-1347-4ca3-bb29-9bc0db64e1ab_7c637c0c-7703-4389-ba52-02997a055bd7_infoElectronicallyAnswer\" pos=\"4\" level=\"4\"> <label><![CDATA[Reference/Code]]></label> <value/> <relevant-doc/> </criterion> <criterion espd=\"1\" id=\"1795003612910\" show-on=\"1\" size=\"50\" type=\"text\" included-in-evaluation=\"0\" mandatory=\"0\" uuid=\"005eb9ed-1347-4ca3-bb29-9bc0db64e1ab_7c637c0c-7703-4389-ba52-02997a055bd7_issuer\" parent-uuid=\"005eb9ed-1347-4ca3-bb29-9bc0db64e1ab_7c637c0c-7703-4389-ba52-02997a055bd7_infoElectronicallyAnswer\" pos=\"5\" level=\"4\"> <label><![CDATA[Issuer]]></label> <value/> <relevant-doc/> </criterion> </section> <section included-in-evaluation=\"1\" espd=\"1\" uuid=\"c27b7",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 47634,
+            "corpus_end": 48943,
+            "match": "Reference"
+          },
+          {
+            "text": "espd=\"1\" id=\"1795003612912\" show-on=\"1\" size=\"2048\" type=\"text\" included-in-evaluation=\"0\" mandatory=\"0\" uuid=\"c27b7c4e-c837-4529-b867-ed55ce639db5_7c637c0c-7703-4389-ba52-02997a055bd7_url\" parent-uuid=\"c27b7c4e-c837-4529-b867-ed55ce639db5_7c637c0c-7703-4389-ba52-02997a055bd7_infoElectronicallyAnswer\" pos=\"3\" level=\"4\"> <label><![CDATA[URL]]></label> <value/> <relevant-doc/> </criterion> <criterion espd=\"1\" id=\"1795003612913\" show-on=\"1\" size=\"50\" type=\"text\" included-in-evaluation=\"0\" mandatory=\"0\" uuid=\"c27b7c4e-c837-4529-b867-ed55ce639db5_7c637c0c-7703-4389-ba52-02997a055bd7_reference\" parent-uuid=\"c27b7c4e-c837-4529-b867-ed55ce639db5_7c637c0c-7703-4389-ba52-02997a055bd7_infoElectronicallyAnswer\" pos=\"4\" level=\"4\"> <label><![CDATA[Reference/Code]]></label> <value/> <relevant-doc/> </criterion> <criterion espd=\"1\" id=\"1795003612914\" show-on=\"1\" size=\"50\" type=\"text\" included-in-evaluation=\"0\" mandatory=\"0\" uuid=\"c27b7c4e-c837-4529-b867-ed55ce639db5_7c637c0c-7703-4389-ba52-02997a055bd7_issuer\" parent-uuid=\"c27b7c4e-c837-4529-b867-ed55ce639db5_7c637c0c-7703-4389-ba52-02997a055bd7_infoElectronicallyAnswer\" pos=\"5\" level=\"4\"> <label><![CDATA[Issuer]]>",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 55953,
+            "corpus_end": 57262,
+            "match": "reference"
+          },
+          {
+            "text": "-02997a055bd7_url\" parent-uuid=\"c27b7c4e-c837-4529-b867-ed55ce639db5_7c637c0c-7703-4389-ba52-02997a055bd7_infoElectronicallyAnswer\" pos=\"3\" level=\"4\"> <label><![CDATA[URL]]></label> <value/> <relevant-doc/> </criterion> <criterion espd=\"1\" id=\"1795003612913\" show-on=\"1\" size=\"50\" type=\"text\" included-in-evaluation=\"0\" mandatory=\"0\" uuid=\"c27b7c4e-c837-4529-b867-ed55ce639db5_7c637c0c-7703-4389-ba52-02997a055bd7_reference\" parent-uuid=\"c27b7c4e-c837-4529-b867-ed55ce639db5_7c637c0c-7703-4389-ba52-02997a055bd7_infoElectronicallyAnswer\" pos=\"4\" level=\"4\"> <label><![CDATA[Reference/Code]]></label> <value/> <relevant-doc/> </criterion> <criterion espd=\"1\" id=\"1795003612914\" show-on=\"1\" size=\"50\" type=\"text\" included-in-evaluation=\"0\" mandatory=\"0\" uuid=\"c27b7c4e-c837-4529-b867-ed55ce639db5_7c637c0c-7703-4389-ba52-02997a055bd7_issuer\" parent-uuid=\"c27b7c4e-c837-4529-b867-ed55ce639db5_7c637c0c-7703-4389-ba52-02997a055bd7_infoElectronicallyAnswer\" pos=\"5\" level=\"4\"> <label><![CDATA[Issuer]]></label> <value/> <relevant-doc/> </criterion> </section> <section included-in-evaluation=\"1\" espd=\"1\" uuid=\"297d2",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 56125,
+            "corpus_end": 57434,
+            "match": "Reference"
+          }
+        ],
+        "certifications_partner": [
+          {
+            "text": "036600533\" mandatory=\"1\" included-in-evaluation=\"1\" type=\"file\"> <label><![CDATA[Kindly fill in the 'Technical Questionnaire' and upload accordingly]]></label> <threshold>100</threshold> <value/> </criterion> <criterion level=\"2\" pos=\"3\" id=\"17950036600534\" mandatory=\"1\" included-in-evaluation=\"1\" type=\"file\"> <label><![CDATA[Kindly upload the completed Key Experts Form together with, for each proposed Key Expert, the Statement of Availability Form, Public Employees Declaration Form (if applicable), Professionals Declaration Form (if applicable), detailed and up-to-date CV, qualifications, certificates, warrants and licences, as applicable, and documentation demonstrating compliance with any requested experience requirements, where applicable.]]></label> <value/> <threshold>100</threshold> </criterion> <criterion level=\"2\" pos=\"2\" id=\"1795527537388\" mandatory=\"1\" included-in-evaluation=\"1\" type=\"file\"> <label><![CDATA[Kindly upload Works Method Statement and Gantt Chart (Programme of Works).]]></label> <value/> <threshold>100</threshold> </criterion> <criterion level=\"2\" pos=\"5\" id=\"1795527773755\" mandatory=\"1\" included-in-evaluation=\"0\" type=\"list\" appearance=",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 12855,
+            "corpus_end": 14166,
+            "match": "certificate"
+          },
+          {
+            "text": "/option> </options> </criterion> </section> <section id=\"179502265999630\" level=\"2\" pos=\"5\"> <label><![CDATA[ESPD Document for subcontractors and supporting evidance required.]]></label> <criterion level=\"3\" pos=\"1\" id=\"179502265999631\" mandatory=\"0\" included-in-evaluation=\"0\" type=\"file\"> <label>If Subcontracting, kindly upload ESPD document of subcontractor/s.</label> <value/> </criterion> <criterion level=\"3\" pos=\"2\" id=\"1795526820146\" mandatory=\"0\" included-in-evaluation=\"0\" type=\"file\"> <label><![CDATA[Kindly upload any information/certificates requested in the ESPD section.]]></label> <value/> </criterion> </section> <section id=\"179502265999632\" level=\"2\" pos=\"4\"> <label><![CDATA[Construction Licenses]]></label> <criterion pos=\"1\" mandatory=\"1\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\" level=\"3\" id=\"179502265999633\"> <label><![CDATA[In line with the Construction Industry Licensing Regulations S.L. 623.09, Contracts Circular 17/2023 and Contracts Circular 19/2023, Economic Operators shall submit the documentation regarding the Service Activity License for Construction as detail",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 36326,
+            "corpus_end": 37637,
+            "match": "certificate"
+          },
+          {
+            "text": "in Instructions to Tenderers, Article 5(A).]]></label> <value/> <relevant-doc/> <options> <option value=\"1\"><![CDATA[Agreed]]></option> </options> </criterion> <criterion level=\"3\" pos=\"2\" id=\"1795527299784\" mandatory=\"1\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> <label><![CDATA[I, the undersigned, hereby declare that, in line with the Construction Industry Licensing Regulations SL 623.09, I/we and/or any Sub-Contractor/s (if applicable) working on the Construction Site, shall be in possession of the Valid Licence Certificate relating to the Service Activity Licence/s for Construction should I/we be the Recommended Awardee, and in tandem with Contract Signing, I/we (and/or any Sub-Contractor/s, if applicable) shall submit a copy of the Fully Approved Licence/s issued in accordance with SL 623.09vis-à-vis the relevant Service Activity/ies. If our Name/s is/are not published on the ‘Fully Approved Contractors’ list of the BCA’s Register of Contractors (https://bca.gov.mt/register-of-contractors/), I/we understand that the Award of the Contract may be revoked.]]></label> <value/> <relevant-doc/> <options> <option valu",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 37639,
+            "corpus_end": 38950,
+            "match": "Certificate"
+          },
+          {
+            "text": "//bca.gov.mt/register-of-contractors/), I/we understand that the Award of the Contract may be revoked.]]></label> <value/> <relevant-doc/> <options> <option value=\"1\"><![CDATA[I Agree]]></option> </options> </criterion> <criterion level=\"3\" pos=\"3\" id=\"1795527335235\" mandatory=\"1\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> <label><![CDATA[As Recommended Awardee, I am aware that I and/or any Sub-Contractor/s (if applicable) may also be requested to submit any other documentation vis-à-vis the Service Activity Licence Certificate, as may be applicable and necessary. I also understand that the award may be revoked if I and/or any Sub-Contractor/s (if applicable) do not submit the said Service Activity Licence, and/or any other requested documentation.]]></label> <value/> <relevant-doc/> <options> <option value=\"1\"><![CDATA[I Agree]]></option> </options> </criterion> <criterion level=\"3\" pos=\"4\" id=\"1795527365330\" mandatory=\"1\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> <label><![CDATA[During Contract Execution Stage of the Public Contract, in",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 38740,
+            "corpus_end": 40051,
+            "match": "Certificate"
+          }
+        ],
+        "staffing_team": [
+          {
+            "text": "2\" pos=\"1\" id=\"17950036600533\" mandatory=\"1\" included-in-evaluation=\"1\" type=\"file\"> <label><![CDATA[Kindly fill in the 'Technical Questionnaire' and upload accordingly]]></label> <threshold>100</threshold> <value/> </criterion> <criterion level=\"2\" pos=\"3\" id=\"17950036600534\" mandatory=\"1\" included-in-evaluation=\"1\" type=\"file\"> <label><![CDATA[Kindly upload the completed Key Experts Form together with, for each proposed Key Expert, the Statement of Availability Form, Public Employees Declaration Form (if applicable), Professionals Declaration Form (if applicable), detailed and up-to-date CV, qualifications, certificates, warrants and licences, as applicable, and documentation demonstrating compliance with any requested experience requirements, where applicable.]]></label> <value/> <threshold>100</threshold> </criterion> <criterion level=\"2\" pos=\"2\" id=\"1795527537388\" mandatory=\"1\" included-in-evaluation=\"1\" type=\"file\"> <label><![CDATA[Kindly upload Works Method Statement and Gantt Chart (Programme of Works).]]></label> <value/> <threshold>100</threshold> </criterion> <criterion level=\"2\" pos=\"5\" id=\"1795527773755\" mandatory=\"1\" included-in-evaluatio",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 12835,
+            "corpus_end": 14137,
+            "match": "CV"
+          },
+          {
+            "text": "g Taxes, other Duties & Discounts but Exclusive of VAT | Amount including Taxes, other Duties & Discounts but Exclusive of VAT | | | | | | | | | | | | | | | | | | | | | | | | € | € | | | | | | | | | | | | | | | | | | | | | The Contractor shall allow for the cost of complying with the Conditions of Contract and he is to set out his price for so complying under each of the headings as set out below. Should any heading be left unpriced, then it shall be deemed that the Contractor is not placing any value of the Clauses under the heading concerned. ALL FINAL DECISIONS WILL BE TAKEN WITH THE ARCHITECT/PROJECT MANAGER ON SITE BEING THE FINAL POINT OF CONFIRMATION.It shall be deemed that the contractor has visited the site and that he has obtained all necessary information and site measurements and to have identified all of the items to be priced. | | | | | | | | | | | | | | | | | | | | | | | | | If any item in the Bill of Quantities is left unpriced, then it shall be deemed that the Contractor is taking provision for the price of this item in the rest of the rates. The cost of all the preliminaries is to be factored in the other items of the bill of quantities. | | | | | | | | | | | | | | | | | | | | | | | |",
+            "source": "files/1000_14293329_unpacked/2_CT3060_2026 - Tender Forms_unpacked/CT3060_2026 - BOQ.xlsx",
+            "source_url": null,
+            "source_sha256": "78842ead87884f5f8982eca46ec0dc75766f20d476b46d09eb0e55af05025df4",
+            "source_kind": "xlsx",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 250549,
+            "corpus_end": 251864,
+            "match": "PROJECT MANAGER"
+          },
+          {
+            "text": "ow for working outside normal working hours (Example working during the night, Weekends and Public holidays etc.) to limit inconvenience to the public, to enable use of equipment not normally permitted during working hours, etc.). This provision shall include for adhering to the PA permit conditions, particularly that plant, machinery and other equipment audible at the application site and boundaries shall only be operated within the site as required by local legislation. | 1 | Sum | included | included | | | | | | | | | | | | | | | | | | | | 1.02 | Allow for appointing a warranted Structural Engineer/Single-point contact/Project Manager/Team leader. . One (1) Structural Engineer. The appointed Structural Engineer shall be a Perit ‘Inġinier Civili’ / Perit ‘Arkitett u Inġinier Ċivili’: Specialising in Structural Engineering – The Perit ‘Inġinier Civili’ / Perit ‘Arkitett u Inġinier Ċivili’ shall be in possession of a valid Warrant, issued by the Periti Warranting Board (https://peritiwarrant.gov.mt/), enabling one to practice in Malta as Perit (as per Chapter 622: Periti Act of the Laws of Malta - https://legislation.mt/Legislation). The Structural Engineer shall have a minimum of five (5) years' proven post-warrant experience in the fi",
+            "source": "files/1000_14293329_unpacked/2_CT3060_2026 - Tender Forms_unpacked/CT3060_2026 - BOQ.xlsx",
+            "source_url": null,
+            "source_sha256": "78842ead87884f5f8982eca46ec0dc75766f20d476b46d09eb0e55af05025df4",
+            "source_kind": "xlsx",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 252405,
+            "corpus_end": 253720,
+            "match": "Project Manager"
+          },
+          {
+            "text": "s Perit (as per Chapter 622: Periti Act of the Laws of Malta - https://legislation.mt/Legislation). The Structural Engineer shall have a minimum of five (5) years' proven post-warrant experience in the field of Structural Engineering. The Structural Engineer shall have acted as Structural Engineer on at least one (1) project involving structural works and/or structural interventions in a building of historical and/or cultural value, having a value of not less than €500,000. The appointed Key Expert 1 shall concurrently and throughout the full contract duration take full responsibility for the role of the Contractor’s single-point contact/Project Manager/Team leader. Key Expert 1 will be required to have executive powers, attend ALL meetings, endorse/handle all paperwork and documentation required for the correct execution of the Contract. | 1 | Sum | included | included | | | | | | | | | | | | | | | | | | | | 1.03 | Allow for appointing an Electrical Inġinier (Engineer). One (1) Electrical Inġinier] (Engineer). The Electrical Inġinier shall be in possession of a valid Warrant, issued by the Inġiniera Warranting Board (https://inginierawarrant.gov.mt), enabling one to practise in Malta as Inġinier (as per Chapter 321: Inġiniera Act of the Laws of Malta – h",
+            "source": "files/1000_14293329_unpacked/2_CT3060_2026 - Tender Forms_unpacked/CT3060_2026 - BOQ.xlsx",
+            "source_url": null,
+            "source_sha256": "78842ead87884f5f8982eca46ec0dc75766f20d476b46d09eb0e55af05025df4",
+            "source_kind": "xlsx",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 253514,
+            "corpus_end": 254829,
+            "match": "Project Manager"
+          }
+        ],
+        "insurance_bonds": [
+          {
+            "text": "jacent to the site, for an amount equal to the contract value per accident with the number of occurrences unlimited.On being awarded the contract, the contractor is required to insure for the whole duration of the contract for the amount of €2,500,000 per occurrence with the number of occurrences unlimited against each party’s liability for any loss, damage, death or bodily harm, that may be caused to third parties, or to any person that is authorized to be on site at any given time, or any damages to property belonging to third parties, including loss of profits that may be sustained by third parties. The contractor shall also establish an Employer's Liability throughout contract duration up until Final Acceptance an Insurance covering all employees assigned to this Contract for the value of €2,000,000 per occurrence, with the number of occurrences unlimited, and shall include a cross liability clause such that the insurance shall apply to the Contractor and the Contracting Authority as separate insured entities. | 1 | Sum | included | included | | | | | | | | | | | | | | | | | | | | 1.3000000000000003 | Allow sum for the supply of samples, including literature, for inspection/final decision, as contained and/or implied for in the Specifications. | 1 | Sum | included | included",
+            "source": "files/1000_14293329_unpacked/2_CT3060_2026 - Tender Forms_unpacked/CT3060_2026 - BOQ.xlsx",
+            "source_url": null,
+            "source_sha256": "78842ead87884f5f8982eca46ec0dc75766f20d476b46d09eb0e55af05025df4",
+            "source_kind": "xlsx",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 266810,
+            "corpus_end": 268130,
+            "match": "Employer's Liability"
+          },
+          {
+            "text": "the number of occurrences unlimited.On being awarded the contract, the contractor is required to insure for the whole duration of the contract for the amount of €2,500,000 per occurrence with the number of occurrences unlimited against each party’s liability for any loss, damage, death or bodily harm, that may be caused to third parties, or to any person that is authorized to be on site at any given time, or any damages to property belonging to third parties, including loss of profits that may be sustained by third parties. The contractor shall also establish an Employer's Liability throughout contract duration up until Final Acceptance an Insurance covering all employees assigned to this Contract for the value of €2,000,000 per occurrence, with the number of occurrences unlimited, and shall include a cross liability clause such that the insurance shall apply to the Contractor and the Contracting Authority as separate insured entities. | 1 | Sum | included | included | | | | | | | | | | | | | | | | | | | | 1.3000000000000003 | Allow sum for the supply of samples, including literature, for inspection/final decision, as contained and/or implied for in the Specifications. | 1 | Sum | included | included | | | | | | | | | | | | | | | | | | | | 1.31000",
+            "source": "files/1000_14293329_unpacked/2_CT3060_2026 - Tender Forms_unpacked/CT3060_2026 - BOQ.xlsx",
+            "source_url": null,
+            "source_sha256": "78842ead87884f5f8982eca46ec0dc75766f20d476b46d09eb0e55af05025df4",
+            "source_kind": "xlsx",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 266889,
+            "corpus_end": 268198,
+            "match": "Insurance"
+          },
+          {
+            "text": "r of occurrences unlimited against each party’s liability for any loss, damage, death or bodily harm, that may be caused to third parties, or to any person that is authorized to be on site at any given time, or any damages to property belonging to third parties, including loss of profits that may be sustained by third parties. The contractor shall also establish an Employer's Liability throughout contract duration up until Final Acceptance an Insurance covering all employees assigned to this Contract for the value of €2,000,000 per occurrence, with the number of occurrences unlimited, and shall include a cross liability clause such that the insurance shall apply to the Contractor and the Contracting Authority as separate insured entities. | 1 | Sum | included | included | | | | | | | | | | | | | | | | | | | | 1.3000000000000003 | Allow sum for the supply of samples, including literature, for inspection/final decision, as contained and/or implied for in the Specifications. | 1 | Sum | included | included | | | | | | | | | | | | | | | | | | | | 1.3100000000000003 | Allow sum for carrying out all necessary testing on supplied samples contained and/or implied from in the Specifications both on and off the site. | 1 | Sum | included | included | | |",
+            "source": "files/1000_14293329_unpacked/2_CT3060_2026 - Tender Forms_unpacked/CT3060_2026 - BOQ.xlsx",
+            "source_url": null,
+            "source_sha256": "78842ead87884f5f8982eca46ec0dc75766f20d476b46d09eb0e55af05025df4",
+            "source_kind": "xlsx",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 267091,
+            "corpus_end": 268400,
+            "match": "insurance"
+          },
+          {
+            "text": "ed | | | | | | | | | | | | | | | | | | | | 1.5000000000000004 | The Contractor shall be responsible for the co-ordination of all the works with other third party contractors involved in the project. This means that the Contractor will have to work in stages and in full cooperation with the other third party contractors. | Lump | Sum | included | included | | | | | | | | | | | | | | | | | | | | 1.5100000000000005 | The Contractor should note that restoration works by other contractors on site will be completed before and during the execution of this contract. Therefore the Contractor should take all precautions to protect the completed works and will be responsible for the making good of any damages to such works. | Lump | Sum | included | included | | | | | | | | | | | | | | | | | | | | 1.5200000000000005 | Unless otherwise indicated, remove, cart away and dispose of all existing non-historic electrical systems, including the electrical installation, wires, cables, distribution boards, consumer units, switchgear, socket outlets, switches, existing cable management, plumbing, drain pipes, light fixtures, as per instructions from the Contracting Authority. | Lump | Sum | included | included | | | | | | | | | | | | |",
+            "source": "files/1000_14293329_unpacked/2_CT3060_2026 - Tender Forms_unpacked/CT3060_2026 - BOQ.xlsx",
+            "source_url": null,
+            "source_sha256": "78842ead87884f5f8982eca46ec0dc75766f20d476b46d09eb0e55af05025df4",
+            "source_kind": "xlsx",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 276452,
+            "corpus_end": 277759,
+            "match": "caution"
+          }
+        ],
+        "subcontracting_consortium": [
+          {
+            "text": "rejudice the obligations of the Central Government Authority/SPD/Contracting Authority in terms of the Act.]]></label> <value/> <relevant-doc/> <options> <option value=\"1\"><![CDATA[Agreed]]></option> </options> </criterion> <section id=\"179502265999611\" level=\"3\" pos=\"4\"> <label>Power of Attorney (If Applicable)</label> <criterion level=\"4\" pos=\"1\" id=\"179502265999612\" mandatory=\"0\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> <label><![CDATA[(It is accepted that should we form a Joint Venture/Consortium/Group of Economic Operators for the purposes of submitting a tender in this procedure, we would confirm through respective documentation requested, that as a partner in the Joint Venture/Consortium/Group of Economic Operators, we will all be jointly and severally liable by law for the performance of the contract, the lead partner shall be authorised to bind, and receive instructions for and on behalf of, each member, and that all partners in the Joint Venture/Consortium/Group of Economic Operators are bound to remain in the Joint Venture/Consortium/Group of Economic Operators for the entire period of the contract's performance. We are fully",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 23446,
+            "corpus_end": 24756,
+            "match": "Consortium"
+          },
+          {
+            "text": "e obligations of the Central Government Authority/SPD/Contracting Authority in terms of the Act.]]></label> <value/> <relevant-doc/> <options> <option value=\"1\"><![CDATA[Agreed]]></option> </options> </criterion> <section id=\"179502265999611\" level=\"3\" pos=\"4\"> <label>Power of Attorney (If Applicable)</label> <criterion level=\"4\" pos=\"1\" id=\"179502265999612\" mandatory=\"0\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> <label><![CDATA[(It is accepted that should we form a Joint Venture/Consortium/Group of Economic Operators for the purposes of submitting a tender in this procedure, we would confirm through respective documentation requested, that as a partner in the Joint Venture/Consortium/Group of Economic Operators, we will all be jointly and severally liable by law for the performance of the contract, the lead partner shall be authorised to bind, and receive instructions for and on behalf of, each member, and that all partners in the Joint Venture/Consortium/Group of Economic Operators are bound to remain in the Joint Venture/Consortium/Group of Economic Operators for the entire period of the contract's performance. We are fully aware that, in the case of a",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 23457,
+            "corpus_end": 24784,
+            "match": "Group of Economic Operators"
+          },
+          {
+            "text": "<option value=\"1\"><![CDATA[Agreed]]></option> </options> </criterion> <section id=\"179502265999611\" level=\"3\" pos=\"4\"> <label>Power of Attorney (If Applicable)</label> <criterion level=\"4\" pos=\"1\" id=\"179502265999612\" mandatory=\"0\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> <label><![CDATA[(It is accepted that should we form a Joint Venture/Consortium/Group of Economic Operators for the purposes of submitting a tender in this procedure, we would confirm through respective documentation requested, that as a partner in the Joint Venture/Consortium/Group of Economic Operators, we will all be jointly and severally liable by law for the performance of the contract, the lead partner shall be authorised to bind, and receive instructions for and on behalf of, each member, and that all partners in the Joint Venture/Consortium/Group of Economic Operators are bound to remain in the Joint Venture/Consortium/Group of Economic Operators for the entire period of the contract's performance. We are fully aware that, in the case of a Joint Venture/Consortium/Group of Economic Operators, the composition of the Joint Venture/Consortium/Group of Economic Operators cannot be modified during the course of",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 23644,
+            "corpus_end": 24954,
+            "match": "Consortium"
+          },
+          {
+            "text": "n value=\"1\"><![CDATA[Agreed]]></option> </options> </criterion> <section id=\"179502265999611\" level=\"3\" pos=\"4\"> <label>Power of Attorney (If Applicable)</label> <criterion level=\"4\" pos=\"1\" id=\"179502265999612\" mandatory=\"0\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> <label><![CDATA[(It is accepted that should we form a Joint Venture/Consortium/Group of Economic Operators for the purposes of submitting a tender in this procedure, we would confirm through respective documentation requested, that as a partner in the Joint Venture/Consortium/Group of Economic Operators, we will all be jointly and severally liable by law for the performance of the contract, the lead partner shall be authorised to bind, and receive instructions for and on behalf of, each member, and that all partners in the Joint Venture/Consortium/Group of Economic Operators are bound to remain in the Joint Venture/Consortium/Group of Economic Operators for the entire period of the contract's performance. We are fully aware that, in the case of a Joint Venture/Consortium/Group of Economic Operators, the composition of the Joint Venture/Consortium/Group of Economic Operators cannot be modified during the course of the tender procedure.)]]></",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 23655,
+            "corpus_end": 24982,
+            "match": "Group of Economic Operators"
+          }
+        ],
+        "deliverables_scope": [
+          {
+            "text": "ionnaire' and upload accordingly]]></label> <threshold>100</threshold> <value/> </criterion> <criterion level=\"2\" pos=\"3\" id=\"17950036600534\" mandatory=\"1\" included-in-evaluation=\"1\" type=\"file\"> <label><![CDATA[Kindly upload the completed Key Experts Form together with, for each proposed Key Expert, the Statement of Availability Form, Public Employees Declaration Form (if applicable), Professionals Declaration Form (if applicable), detailed and up-to-date CV, qualifications, certificates, warrants and licences, as applicable, and documentation demonstrating compliance with any requested experience requirements, where applicable.]]></label> <value/> <threshold>100</threshold> </criterion> <criterion level=\"2\" pos=\"2\" id=\"1795527537388\" mandatory=\"1\" included-in-evaluation=\"1\" type=\"file\"> <label><![CDATA[Kindly upload Works Method Statement and Gantt Chart (Programme of Works).]]></label> <value/> <threshold>100</threshold> </criterion> <criterion level=\"2\" pos=\"5\" id=\"1795527773755\" mandatory=\"1\" included-in-evaluation=\"0\" type=\"list\" appearance=\"radio\" multiple=\"0\" size=\"2\"> <label><![CDATA[Apart from the confirmations in the TTO, I/We declare that as part of",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 12980,
+            "corpus_end": 14292,
+            "match": "requirements"
+          },
+          {
+            "text": "<criterion level=\"2\" pos=\"2\" id=\"1795527537388\" mandatory=\"1\" included-in-evaluation=\"1\" type=\"file\"> <label><![CDATA[Kindly upload Works Method Statement and Gantt Chart (Programme of Works).]]></label> <value/> <threshold>100</threshold> </criterion> <criterion level=\"2\" pos=\"5\" id=\"1795527773755\" mandatory=\"1\" included-in-evaluation=\"0\" type=\"list\" appearance=\"radio\" multiple=\"0\" size=\"2\"> <label><![CDATA[Apart from the confirmations in the TTO, I/We declare that as part of our technical offer, we confirm that the works will be delivered and carried out in accordance with the Technical Specifications (Section 3) and as detailed in the Financial Bid Form. We also confirm that we assume full and sole responsibility for the application of and abidance by all relevant standards, laws and regulations applicable to and in any way regulating the works to be executed under this contract.]]></label> <value/> <relevant-doc/> <options> <option value=\"1\"><![CDATA[I Agree]]></option> </options> </criterion> </section> </envelope> <envelope type=\"financial\" name=\"envelope.type.financial\" id=\"1795003688537\" pos=\"3\" sequence=\"1\" isWeighted=\"false\" extraInfo=\"\"> <label><![CDATA[]]",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 13756,
+            "corpus_end": 15069,
+            "match": "Specification"
+          },
+          {
+            "text": "“We”) has examined, and accept in full and in its entirety, the content of this tender document (including subsequent Clarification Notes issued by the Central Government Authority/SPD/Contracting Authority) and the General Rules Governing Tenders. We hereby accept the contents thereto in their entirety, without reservation or restriction. We also understand that any disagreement, contradiction, alteration, deviation or omission shall lead to our offer not being considered any further. We offer to provide, in accordance with the terms of the tender document and the conditions and time limits laid down, without reservation or restriction, the requirements of this Call for Tenders (CfT).]]></label> <value/> <relevant-doc/> <auto-score/> <options> <option value=\"1\"><![CDATA[Yes]]></option> </options> </criterion> <criterion level=\"3\" pos=\"3\" id=\"17950226599964\" mandatory=\"1\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> <label><![CDATA[This tender is valid for a period of 90 days from the final date for submission of tenders. If our tender is accepted, we undertake to provide a performance guarantee of 4 percent (where the amount of the contract is between 10,",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 16440,
+            "corpus_end": 17752,
+            "match": "requirements"
+          },
+          {
+            "text": "e\"> <label>If Applicable, kindly attach preliminary agreement or letter of intent stating that all partners assume joint and several liability for the execution of the contract. That the lead partner is authorized to bind, and receive instructions for and on behalf of, all partners, individually and collectively.</label> <value/> </criterion> </section> <criterion level=\"3\" pos=\"10\" id=\"179502265999615\" mandatory=\"1\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> <label><![CDATA[I, the undersigned, hereby declare that, I shall abide with the requirements of point (e) of the Third Schedule of the Energy Efficiency and Cogeneration Regulations (S.L. 623.07) in that new products purchased partially or wholly for the purpose of providing the service/supply in question, shall comply with the requirements referred to in paragraphs (a) to (d) of the same schedule of these regulations. I declare that if I am the successful bidder, following signature of contract, if and when requested, I shall make available evidence of meeting this requirement. As a minimum, I commit to provide a detailed list of products as a proof that products purchased partially or wholly for the purpose of providing the servic",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 25645,
+            "corpus_end": 26957,
+            "match": "requirements"
+          }
+        ],
+        "sla_onsite": [
+          {
+            "text": "List' and label accordingly]]></label> <threshold>100</threshold> <value/> </criterion> <criterion level=\"2\" pos=\"1\" id=\"17950036600533\" mandatory=\"1\" included-in-evaluation=\"1\" type=\"file\"> <label><![CDATA[Kindly fill in the 'Technical Questionnaire' and upload accordingly]]></label> <threshold>100</threshold> <value/> </criterion> <criterion level=\"2\" pos=\"3\" id=\"17950036600534\" mandatory=\"1\" included-in-evaluation=\"1\" type=\"file\"> <label><![CDATA[Kindly upload the completed Key Experts Form together with, for each proposed Key Expert, the Statement of Availability Form, Public Employees Declaration Form (if applicable), Professionals Declaration Form (if applicable), detailed and up-to-date CV, qualifications, certificates, warrants and licences, as applicable, and documentation demonstrating compliance with any requested experience requirements, where applicable.]]></label> <value/> <threshold>100</threshold> </criterion> <criterion level=\"2\" pos=\"2\" id=\"1795527537388\" mandatory=\"1\" included-in-evaluation=\"1\" type=\"file\"> <label><![CDATA[Kindly upload Works Method Statement and Gantt Chart (Programme of Works).]]></label> <value/> <thres",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 12693,
+            "corpus_end": 14005,
+            "match": "Availability"
+          },
+          {
+            "text": "oc/> <auto-score/> <options> <option value=\"1\"><![CDATA[Agreed]]></option> </options> </criterion> <criterion level=\"3\" pos=\"2\" id=\"17950226599969\" mandatory=\"1\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> <label>We note that we take full responsibility to submit the electronic documentation required well before the tender submission deadline in order to avoid last minute upload restrictions. We agree that the GoM will not be responsible for late submissions due to reasons outside its control, such as internet latency, service unavailability, online payment failure and internet access.</label> <value/> <relevant-doc/> <options> <option value=\"1\">Agreed</option> </options> </criterion> <criterion level=\"3\" pos=\"9\" id=\"179502265999610\" mandatory=\"1\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> <label><![CDATA[The provisions of this tender are without prejudice to the obligations of the Central Government Authority/SPD/Contracting Authority in terms of the Freedom of Information Act (Cap. 496 of the Laws of Malta). The Central Government Authority/SPD/Contra",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 21784,
+            "corpus_end": 23096,
+            "match": "availability"
+          },
+          {
+            "text": "id=\"179502265999610\" mandatory=\"1\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> <label><![CDATA[The provisions of this tender are without prejudice to the obligations of the Central Government Authority/SPD/Contracting Authority in terms of the Freedom of Information Act (Cap. 496 of the Laws of Malta). The Central Government Authority/SPD/Contracting Authority, prior to disclosure of any information to a third party in relation any provision of this tender, which has not yet been made public, shall consult the tenderer in accordance with the provisions of the said Act, pertinent subsidiary legislation and the Code of Practice issued pursuant to the Act. Such consultation shall in no way prejudice the obligations of the Central Government Authority/SPD/Contracting Authority in terms of the Act.]]></label> <value/> <relevant-doc/> <options> <option value=\"1\"><![CDATA[Agreed]]></option> </options> </criterion> <section id=\"179502265999611\" level=\"3\" pos=\"4\"> <label>Power of Attorney (If Applicable)</label> <criterion level=\"4\" pos=\"1\" id=\"179502265999612\" mandatory=\"0\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 22700,
+            "corpus_end": 24003,
+            "match": "sla"
+          },
+          {
+            "text": "> <option value=\"1\"><![CDATA[I agree]]></option> </options> </criterion> </section> <section id=\"179502265999617\" level=\"2\" pos=\"2\"> <label>Statement on Conditions of Employment</label> <criterion level=\"3\" pos=\"1\" id=\"179502265999618\" mandatory=\"1\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> <label><![CDATA[It is hereby declared that all employees engaged on this contract shall enjoy working conditions including wages, salaries, vacation and sick leave, maternity and parental leave as provided for in the relative Employment Legislation. Furthermore, we shall comply with Chapter 646 of the Laws of Malta (Occupational Health and Safety Authority Act) as well as any other national legislation, regulations, standards and/or codes of practice or any amendment thereto in effect during the execution of the contract.]]></label> <value/> <relevant-doc/> <auto-score/> <options> <option value=\"1\"><![CDATA[I agree]]></option> </options> </criterion> <criterion level=\"3\" pos=\"2\" id=\"179502265999619\" mandatory=\"1\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\">",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 28196,
+            "corpus_end": 29499,
+            "match": "sla"
+          }
+        ],
+        "term_value": [
+          {
+            "text": "cation (cpv): 39154000 Exhibition equipment Additional classification (cpv): 44423400 Signs and related items Additional classification (cpv): 79822500 Graphic design services Additional classification (cpv): 79823000 Printing and delivery services Additional classification (cpv): 77310000 Planting and maintenance services of green areas Additional classification (cpv): 45112710 Landscaping work for green areas Additional classification (cpv): 45112712 Landscaping work for gardens 5.1.2 Place of performance Country subdivision (NUTS): Malta (MT001) Country: Malta Additional information: 5.1.3 Estimated duration Other duration: Unknown 5.1.4 Renewal Maximum renewals: 0 5.1.5 Value Estimated value excluding VAT: 4 042 500 Euro 5.1.6 General information Reserved participation: Participation is not reserved. Procurement Project fully or partially financed with EU Funds. The procurement is covered by the Government Procurement Agreement (GPA): yes 5.1.9 Selection criteria Sources of selection criteria: European Single Procurement Document (ESPD) https://ted.europa.eu/TED Page 3/5 5.1.11 Procurement documents Languages in which the procurement documents are officially available: English Languages in which the procurement documents (or their parts) are unofficially available: English Address",
+            "source": "files/1000_14293329_unpacked/14293329_Contract notice - general directive, standard regime_0.pdf",
+            "source_url": null,
+            "source_sha256": "4079e36108e37eff5838548436e57226dfaeca9ff2f138861e34fd4bbaab008c",
+            "source_kind": "pdf",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 7574,
+            "corpus_end": 8881,
+            "match": "Renewal"
+          },
+          {
+            "text": "154000 Exhibition equipment Additional classification (cpv): 44423400 Signs and related items Additional classification (cpv): 79822500 Graphic design services Additional classification (cpv): 79823000 Printing and delivery services Additional classification (cpv): 77310000 Planting and maintenance services of green areas Additional classification (cpv): 45112710 Landscaping work for green areas Additional classification (cpv): 45112712 Landscaping work for gardens 5.1.2 Place of performance Country subdivision (NUTS): Malta (MT001) Country: Malta Additional information: 5.1.3 Estimated duration Other duration: Unknown 5.1.4 Renewal Maximum renewals: 0 5.1.5 Value Estimated value excluding VAT: 4 042 500 Euro 5.1.6 General information Reserved participation: Participation is not reserved. Procurement Project fully or partially financed with EU Funds. The procurement is covered by the Government Procurement Agreement (GPA): yes 5.1.9 Selection criteria Sources of selection criteria: European Single Procurement Document (ESPD) https://ted.europa.eu/TED Page 3/5 5.1.11 Procurement documents Languages in which the procurement documents are officially available: English Languages in which the procurement documents (or their parts) are unofficially available: English Address of the procureme",
+            "source": "files/1000_14293329_unpacked/14293329_Contract notice - general directive, standard regime_0.pdf",
+            "source_url": null,
+            "source_sha256": "4079e36108e37eff5838548436e57226dfaeca9ff2f138861e34fd4bbaab008c",
+            "source_kind": "pdf",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 7590,
+            "corpus_end": 8897,
+            "match": "renewal"
+          },
+          {
+            "text": "the Periti Warranting Board (https://peritiwarrant.gov.mt/), enabling one to practice in Malta as Perit (as per Chapter 622: Periti Act of the Laws of Malta - https://legislation.mt/Legislation). The Structural Engineer shall have a minimum of five (5) years' proven post-warrant experience in the field of Structural Engineering. The Structural Engineer shall have acted as Structural Engineer on at least one (1) project involving structural works and/or structural interventions in a building of historical and/or cultural value, having a value of not less than €500,000. The appointed Key Expert 1 shall concurrently and throughout the full contract duration take full responsibility for the role of the Contractor’s single-point contact/Project Manager/Team leader. Key Expert 1 will be required to have executive powers, attend ALL meetings, endorse/handle all paperwork and documentation required for the correct execution of the Contract. | 1 | Sum | included | included | | | | | | | | | | | | | | | | | | | | 1.03 | Allow for appointing an Electrical Inġinier (Engineer). One (1) Electrical Inġinier] (Engineer). The Electrical Inġinier shall be in possession of a valid Warrant, issued by the Inġiniera Warranting Board (https://inginierawarrant.gov.mt), enabling o",
+            "source": "files/1000_14293329_unpacked/2_CT3060_2026 - Tender Forms_unpacked/CT3060_2026 - BOQ.xlsx",
+            "source_url": null,
+            "source_sha256": "78842ead87884f5f8982eca46ec0dc75766f20d476b46d09eb0e55af05025df4",
+            "source_kind": "xlsx",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 253417,
+            "corpus_end": 254734,
+            "match": "contract duration"
+          },
+          {
+            "text": "ded | | | | | | | | | | | | | | | | | | | | 1.03 | Allow for appointing an Electrical Inġinier (Engineer). One (1) Electrical Inġinier] (Engineer). The Electrical Inġinier shall be in possession of a valid Warrant, issued by the Inġiniera Warranting Board (https://inginierawarrant.gov.mt), enabling one to practise in Malta as Inġinier (as per Chapter 321: Inġiniera Act of the Laws of Malta – https://legislation.mt/Legislation). The Electrical Inġinier shall furthermore be in possession of a valid Authorisation B, issued by the Regulator for Energy and Water Services (REWS), for the installation, alteration, extension and certification of Single-Phase and Three-Phase Electrical Installations, in accordance with the Electrical Installations Regulations (S.L. 545.24). The Electrical Inġinier shall have a minimum of five (5) years' proven post-warrant experience in the field of Electrical Engineering. Key Expert 2 shall have acted as Electrical Engineer on at least one (1) project involving the installation, supervision, testing and/or commissioning of electrical infrastructural services and associated installations in a building of historical and/or cultural value, having a value of not less than €250,000. The Electrical Inġinier shall be responsible for th",
+            "source": "files/1000_14293329_unpacked/2_CT3060_2026 - Tender Forms_unpacked/CT3060_2026 - BOQ.xlsx",
+            "source_url": null,
+            "source_sha256": "78842ead87884f5f8982eca46ec0dc75766f20d476b46d09eb0e55af05025df4",
+            "source_kind": "xlsx",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 254399,
+            "corpus_end": 255708,
+            "match": "extension"
+          }
+        ],
+        "award_criteria": [
+          {
+            "text": "Dynamics S.A. Town: Athens Postcode: 15125 Country subdivision (NUTS): Βόρειος Τομέας Αθηνών (EL301) Country: Greece Email: eproc­esender@eurodyn.com Telephone: +30 2108094500 Roles of this organisation: TED eSender Notice information Notice identifier/version: 9132dc1c­796c­46b7­8995­81fee3fb7511 ­ 01 Form type: Competition Notice type: Contract or concession notice – standard regime Notice dispatch date: 26/11/2026 12:35 +01:00 Languages in which this notice is officially available: English https://ted.europa.eu/TED Page 5/5 ===== FILE: files/1000_14293329_unpacked/1_c4t_14293329_1.xml ===== <c4t procedure=\"open\" eval-type=\"prompt.lowest.price\" num-of-lots=\"0\" cftid=\"14293329\" round=\"1\" offset-24=\"false\" many-for-one=\"true\" pack-in=\"1\" tender-package-max-size=\"100\" bidBondPerLot=\"false\" internal-id=\"2026/null/418\"> <envelope type=\"technical\" name=\"envelope.type.technical\" id=\"1795003660058\" pos=\"2\" sequence=\"1\" isWeighted=\"false\" extraInfo=\"\"> <section id=\"17950036600531\" level=\"1\" pos=\"1\"> <label><![CDATA[Technical Criteria]]></label> <criterion level=\"2\" pos=\"4\" id=\"17950036600532\" mandatory=\"1\" included-in-evaluation=\"1\" type=\"file\"> <label><![CDATA[Kindly upload literature as required in the 'Literature List' and label accordingly]]></label> <threshold>100</threshold> <value/> </criterion> <criterion level=\"2\" pos=\"1\" id=\"17950036600533\" mandatory=\"1\" included-in-evaluation=\"1\" type=\"file\"> <label><![CDATA[Kindly fill in the 'Technical Questionnaire' and upload accordingly]]></label> <threshold>100</threshold> <value/> </criterion> <criterion level=\"2\" pos=\"3\" id=\"17950036600534\" mandatory=\"1\" included-in-evaluation=\"1\" type=\"file\"> <label><![CDATA[Kindly upload the completed Key Experts Form together with, for each proposed Key Expert, the Statement of Availabili",
+            "source": "files/1000_14293329_unpacked/3_CT3060_2026 - Tender Document .pdf",
+            "source_url": null,
+            "source_sha256": "c3a2c904a2f677405e484399ccf056e00ce071fb0af08584607a7c6751b01b15",
+            "source_kind": "pdf",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 11431,
+            "corpus_end": 1728563,
+            "match": "price\" num-of-lots=\"0\" cftid=\"14293329\" round=\"1\" offset-24=\"false\" many-for-one=\"true\" pack-in=\"1\" tender-package-max-s"
+          },
+          {
+            "text": "imber in the garden is carried on free-standing timber trellis, standing 100mm clear of the wall face on independent galvanised feet and demountable without disturbing the masonry. Nothing is ﬁxed to the restored historic walls. On the central passage each climber sits in its own stone trough so the existing paving is left intact. Where the Year Is Marked Variety is carried by season rather than by multiplying species. Almond blossom in January, crown anemone and crown daisy through the spring, citrus blossom in March, pomegranate in June, ﬁg in July, and sea squill in September — the last of these being the plant that traditionally marks the end of the Maltese summer. +356 9925 1927 studio@karlcamilleri.com www.karlcamilleri.com 230 Triq l-Imħallef William Harding Pembroke PBK1505 Malta / 38 Perit Karl Camilleri Warrant No. 1426 VAT No. 1816 3004 2.ZONE SCHEDULE Areas are measured to the inside face of the existing stone kerbs and exclude paths and paving. ZONE ZONE NAME AREA (m²)CONCEPT DESCRIPTION A ORCHARD & BULB COURT WITH WATER FEATURE 90 The ﬁrst court seen from the villa, and the one that sets the tone for the whole garden. Every existing tree is kept and brought back into condition, with new citrus ﬁlling the gaps so that the court reads as a working",
+            "source": "files/1000_14293329_unpacked/4_Drawing List and Drawings Pt. 1_unpacked/002-SKC-Landscape Concept & Planting-030726-R00.pdf",
+            "source_url": null,
+            "source_sha256": "f32b3a96f2741697707c3c27b236e8e9316f073ae49aa1fcd785a494d6c3c55e",
+            "source_kind": "pdf",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 1758895,
+            "corpus_end": 1760200,
+            "match": "marks"
+          },
+          {
+            "text": "lleri Warrant No. 1426 VAT No. 1816 3004 2.ZONE SCHEDULE Areas are measured to the inside face of the existing stone kerbs and exclude paths and paving. ZONE ZONE NAME AREA (m²)CONCEPT DESCRIPTION A ORCHARD & BULB COURT WITH WATER FEATURE 90 The ﬁrst court seen from the villa, and the one that sets the tone for the whole garden. Every existing tree is kept and brought back into condition, with new citrus ﬁlling the gaps so that the court reads as a working orchard rather than an ornamental set-piece. The small round basin at its centre is restored as a water feature and becomes the focus of the four quarters. Free-growing myrtle marks the bed corners in place of clipped edging, and the ground beneath is given over to native bulbs. B1 HERB COURT 27 The radiating beds are given over to culinary and medicinal herbs — a working court, planted in single-species blocks so that each pocket can be cut and used without disturbing its neighbours. Existing citrus is retained and reinforced with two further trees. The path edge is held by a loose ﬂowering border of Ċelestina rather than a clipped hedge, which keeps the geometry legible without turning it into a parterre. B2 KITCHEN GARDEN — CROPPING BEDS 30 Long rotational cropping beds against the west wall, worked on a fou",
+            "source": "files/1000_14293329_unpacked/4_Drawing List and Drawings Pt. 1_unpacked/002-SKC-Landscape Concept & Planting-030726-R00.pdf",
+            "source_url": null,
+            "source_sha256": "f32b3a96f2741697707c3c27b236e8e9316f073ae49aa1fcd785a494d6c3c55e",
+            "source_kind": "pdf",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 1759730,
+            "corpus_end": 1761035,
+            "match": "marks"
+          },
+          {
+            "text": "garden meant to change visibly through the year, and it should read as genuinely productive rather than decorative. C ORANGE COURT 36 The diamond is read as a formal orchard quarter: sweet orange set out on a regular grid over a mown grass ﬂoor, with bulbs naturalised through it. The formality is carried by the tree grid and the existing stone kerbs, not by clipped hedging. A small group of ornamental succulents at the corner beds gives the court a sculptural, dry-garden counterpoint to the citrus. D1 BULB COURT 9 The small circular bed at the heart of the south court. The existing citrus is retained and restored, free-growing myrtle marks the corners, and the ground is given over almost entirely to native bulbs — the same language as Zone A at a smaller scale, so that the two courts read as a pair across the passage. D2 ORCHARD & ORNAMENTAL COURT 24 The quadrants around the roundel. All existing trees are retained and reinforced with new citrus, while informal shrub planting — myrtle, oleander and bay — gives the court structure through the year. This is the one court where the traditional ornamental ﬂowers of the Maltese house garden are used freely, and it therefore carries the garden’s summer colour. E MALTESE FLOWERING COURT 44 The existing citrus and bay are re",
+            "source": "files/1000_14293329_unpacked/4_Drawing List and Drawings Pt. 1_unpacked/002-SKC-Landscape Concept & Planting-030726-R00.pdf",
+            "source_url": null,
+            "source_sha256": "f32b3a96f2741697707c3c27b236e8e9316f073ae49aa1fcd785a494d6c3c55e",
+            "source_kind": "pdf",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 1761242,
+            "corpus_end": 1762547,
+            "match": "marks"
+          }
+        ],
+        "forms_signatures": [
+          {
+            "text": "pv): 79822500 Graphic design services Additional classification (cpv): 79823000 Printing and delivery services Additional classification (cpv): 77310000 Planting and maintenance services of green areas Additional classification (cpv): 45112710 Landscaping work for green areas Additional classification (cpv): 45112712 Landscaping work for gardens 2.1.2 Place of performance Country subdivision (NUTS): Malta (MT001) Country: Malta 2.1.3 Value Estimated value excluding VAT: 4 042 500 Euro 2.1.4 General information Legal basis: Directive 2014/24/EU 2.1.6 Grounds for exclusion Sources of grounds for exclusion: European Single Procurement Document (ESPD) 5 Lot 5.1 Lot: LOT­0001 Title: CT3060/2026 ­ WORKS TENDER FOR THE SUPPLY AND INSTALLATION OF INFRASTRUCTURAL SERVICES, VISITOR FACILITIES AND AMENITIES, INTERPRETATION SET­UP, DESIGN AND PRINTING OF INTERPRETATION PANELS AND SIGNAGE, USING ENVIRONMENTALLY FRIENDLY MATERIALS, AT VILLA GUARDAMANGIA, PIETA’ Description: CT3060/2026 ­ WORKS TENDER FOR THE SUPPLY AND INSTALLATION OF INFRASTRUCTURAL SERVICES, VISITOR FACILITIES AND AMENITIES, INTERPRETATION SET­UP, DESIGN AND PRINTING OF INTERPRETATION PANELS AND SIGNAGE, USING ENVIRONMENTALLY FRIENDLY MATERIALS, AT VILLA GUARDAMANGIA, PIETA’ 5.1.1 Purpose Main nature of the contract: Works",
+            "source": "files/1000_14293329_unpacked/14293329_Contract notice - general directive, standard regime_0.pdf",
+            "source_url": null,
+            "source_sha256": "4079e36108e37eff5838548436e57226dfaeca9ff2f138861e34fd4bbaab008c",
+            "source_kind": "pdf",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 4346,
+            "corpus_end": 5650,
+            "match": "ESPD"
+          },
+          {
+            "text": "green areas Additional classification (cpv): 45112712 Landscaping work for gardens 5.1.2 Place of performance Country subdivision (NUTS): Malta (MT001) Country: Malta Additional information: 5.1.3 Estimated duration Other duration: Unknown 5.1.4 Renewal Maximum renewals: 0 5.1.5 Value Estimated value excluding VAT: 4 042 500 Euro 5.1.6 General information Reserved participation: Participation is not reserved. Procurement Project fully or partially financed with EU Funds. The procurement is covered by the Government Procurement Agreement (GPA): yes 5.1.9 Selection criteria Sources of selection criteria: European Single Procurement Document (ESPD) https://ted.europa.eu/TED Page 3/5 5.1.11 Procurement documents Languages in which the procurement documents are officially available: English Languages in which the procurement documents (or their parts) are unofficially available: English Address of the procurement documents: https://www.etenders.gov.mt/epps/cft/listContractDocuments.do? resourceId=14293329 5.1.12 Terms of procurement Terms of submission: Electronic submission: Required Address for submission: https://www.etenders.gov.mt/epps/cft/viewTenders.do?resourceId=14293329 Languages in which tenders or requests to participate may be submitted: English Electronic catalogue: Not all",
+            "source": "files/1000_14293329_unpacked/14293329_Contract notice - general directive, standard regime_0.pdf",
+            "source_url": null,
+            "source_sha256": "4079e36108e37eff5838548436e57226dfaeca9ff2f138861e34fd4bbaab008c",
+            "source_kind": "pdf",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 7976,
+            "corpus_end": 9280,
+            "match": "ESPD"
+          },
+          {
+            "text": "available: English https://ted.europa.eu/TED Page 5/5 ===== FILE: files/1000_14293329_unpacked/1_c4t_14293329_1.xml ===== <c4t procedure=\"open\" eval-type=\"prompt.lowest.price\" num-of-lots=\"0\" cftid=\"14293329\" round=\"1\" offset-24=\"false\" many-for-one=\"true\" pack-in=\"1\" tender-package-max-size=\"100\" bidBondPerLot=\"false\" internal-id=\"2026/null/418\"> <envelope type=\"technical\" name=\"envelope.type.technical\" id=\"1795003660058\" pos=\"2\" sequence=\"1\" isWeighted=\"false\" extraInfo=\"\"> <section id=\"17950036600531\" level=\"1\" pos=\"1\"> <label><![CDATA[Technical Criteria]]></label> <criterion level=\"2\" pos=\"4\" id=\"17950036600532\" mandatory=\"1\" included-in-evaluation=\"1\" type=\"file\"> <label><![CDATA[Kindly upload literature as required in the 'Literature List' and label accordingly]]></label> <threshold>100</threshold> <value/> </criterion> <criterion level=\"2\" pos=\"1\" id=\"17950036600533\" mandatory=\"1\" included-in-evaluation=\"1\" type=\"file\"> <label><![CDATA[Kindly fill in the 'Technical Questionnaire' and upload accordingly]]></label> <threshold>100</threshold> <value/> </criterion> <criterion level=\"2\" pos=\"3\" id=\"17950036600534\" mandatory=\"1\" included-in-evaluation=\"1\" type=\"file\">",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 11909,
+            "corpus_end": 13215,
+            "match": "mandat"
+          },
+          {
+            "text": "ndPerLot=\"false\" internal-id=\"2026/null/418\"> <envelope type=\"technical\" name=\"envelope.type.technical\" id=\"1795003660058\" pos=\"2\" sequence=\"1\" isWeighted=\"false\" extraInfo=\"\"> <section id=\"17950036600531\" level=\"1\" pos=\"1\"> <label><![CDATA[Technical Criteria]]></label> <criterion level=\"2\" pos=\"4\" id=\"17950036600532\" mandatory=\"1\" included-in-evaluation=\"1\" type=\"file\"> <label><![CDATA[Kindly upload literature as required in the 'Literature List' and label accordingly]]></label> <threshold>100</threshold> <value/> </criterion> <criterion level=\"2\" pos=\"1\" id=\"17950036600533\" mandatory=\"1\" included-in-evaluation=\"1\" type=\"file\"> <label><![CDATA[Kindly fill in the 'Technical Questionnaire' and upload accordingly]]></label> <threshold>100</threshold> <value/> </criterion> <criterion level=\"2\" pos=\"3\" id=\"17950036600534\" mandatory=\"1\" included-in-evaluation=\"1\" type=\"file\"> <label><![CDATA[Kindly upload the completed Key Experts Form together with, for each proposed Key Expert, the Statement of Availability Form, Public Employees Declaration Form (if applicable), Professionals Declaration Form (if applicable), detailed and up-to-date CV, qualifications, certificates, war",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 12216,
+            "corpus_end": 13522,
+            "match": "mandat"
+          }
+        ],
+        "submission": [
+          {
+            "text": "documents Languages in which the procurement documents are officially available: English Languages in which the procurement documents (or their parts) are unofficially available: English Address of the procurement documents: https://www.etenders.gov.mt/epps/cft/listContractDocuments.do? resourceId=14293329 5.1.12 Terms of procurement Terms of submission: Electronic submission: Required Address for submission: https://www.etenders.gov.mt/epps/cft/viewTenders.do?resourceId=14293329 Languages in which tenders or requests to participate may be submitted: English Electronic catalogue: Not allowed Tenderers may submit more than one tender: Allowed Deadline for receipt of tenders: 07/01/2027 09:30 +01:00 Duration during which the tender must remain valid: 90 Day Information about public opening: Opening date: 07/01/2027 10:00 +01:00 Place: https://www.etenders.gov.mt/epps/cft/prepareViewCfTWS.do?resourceId=14293329 Terms of contract: The execution of the contract must be performed within the framework of sheltered employment programmes: Not yet known Electronic invoicing: Required Electronic ordering will be used: no Electronic payment will be used: no 5.1.15 Techniques Framework agreement: No framework agreement Information about the dynamic purchasing system: No dynamic purchase system 5.1.1",
+            "source": "files/1000_14293329_unpacked/14293329_Contract notice - general directive, standard regime_0.pdf",
+            "source_url": null,
+            "source_sha256": "4079e36108e37eff5838548436e57226dfaeca9ff2f138861e34fd4bbaab008c",
+            "source_kind": "pdf",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 8686,
+            "corpus_end": 9994,
+            "match": "Deadline"
+          },
+          {
+            "text": "about public opening: Opening date: 07/01/2027 10:00 +01:00 Place: https://www.etenders.gov.mt/epps/cft/prepareViewCfTWS.do?resourceId=14293329 Terms of contract: The execution of the contract must be performed within the framework of sheltered employment programmes: Not yet known Electronic invoicing: Required Electronic ordering will be used: no Electronic payment will be used: no 5.1.15 Techniques Framework agreement: No framework agreement Information about the dynamic purchasing system: No dynamic purchase system 5.1.16 Further information, mediation and review Review organisation: Public Contracts Review Board Information about review deadlines: N/A Organisation providing offline access to the procurement documents: Department of Contracts Organisation receiving requests to participate: Department of Contracts Organisation processing tenders: Department of Contracts 8 Organisations 8.1 ORG­0001 Official name: Department of Contracts Registration number: MT25645419 Department: Department of Contracts Postal address: Notre Dame Ravelin Town: Floriana Postcode: FRN 1600 Country subdivision (NUTS): Malta (MT001) Country: Malta https://ted.europa.eu/TED Page 4/5 Email: info.contracts@gov.mt Telephone: +356 23781001 Internet address: http://www.contracts.gov.mt Buyer profile: http://w",
+            "source": "files/1000_14293329_unpacked/14293329_Contract notice - general directive, standard regime_0.pdf",
+            "source_url": null,
+            "source_sha256": "4079e36108e37eff5838548436e57226dfaeca9ff2f138861e34fd4bbaab008c",
+            "source_kind": "pdf",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 9464,
+            "corpus_end": 10772,
+            "match": "deadline"
+          },
+          {
+            "text": "t of the tender. The right is also reserved to initiate a new invitation to tender. It will incur no liability towards the Contracting Authority should it do so.]]></label> <value/> <relevant-doc/> <auto-score/> <options> <option value=\"1\"><![CDATA[Agreed]]></option> </options> </criterion> <criterion level=\"3\" pos=\"2\" id=\"17950226599969\" mandatory=\"1\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> <label>We note that we take full responsibility to submit the electronic documentation required well before the tender submission deadline in order to avoid last minute upload restrictions. We agree that the GoM will not be responsible for late submissions due to reasons outside its control, such as internet latency, service unavailability, online payment failure and internet access.</label> <value/> <relevant-doc/> <options> <option value=\"1\">Agreed</option> </options> </criterion> <criterion level=\"3\" pos=\"9\" id=\"179502265999610\" mandatory=\"1\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> <label><![CDATA[The provisions of this tender are withou",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 21567,
+            "corpus_end": 22884,
+            "match": "tender submission"
+          },
+          {
+            "text": "he right is also reserved to initiate a new invitation to tender. It will incur no liability towards the Contracting Authority should it do so.]]></label> <value/> <relevant-doc/> <auto-score/> <options> <option value=\"1\"><![CDATA[Agreed]]></option> </options> </criterion> <criterion level=\"3\" pos=\"2\" id=\"17950226599969\" mandatory=\"1\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> <label>We note that we take full responsibility to submit the electronic documentation required well before the tender submission deadline in order to avoid last minute upload restrictions. We agree that the GoM will not be responsible for late submissions due to reasons outside its control, such as internet latency, service unavailability, online payment failure and internet access.</label> <value/> <relevant-doc/> <options> <option value=\"1\">Agreed</option> </options> </criterion> <criterion level=\"3\" pos=\"9\" id=\"179502265999610\" mandatory=\"1\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> <label><![CDATA[The provisions of this tender are without prejudi",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 21585,
+            "corpus_end": 22893,
+            "match": "deadline"
+          }
+        ],
+        "ip_data_security": [
+          {
+            "text": "alue/> </criterion> <criterion level=\"3\" pos=\"2\" id=\"1795526820146\" mandatory=\"0\" included-in-evaluation=\"0\" type=\"file\"> <label><![CDATA[Kindly upload any information/certificates requested in the ESPD section.]]></label> <value/> </criterion> </section> <section id=\"179502265999632\" level=\"2\" pos=\"4\"> <label><![CDATA[Construction Licenses]]></label> <criterion pos=\"1\" mandatory=\"1\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\" level=\"3\" id=\"179502265999633\"> <label><![CDATA[In line with the Construction Industry Licensing Regulations S.L. 623.09, Contracts Circular 17/2023 and Contracts Circular 19/2023, Economic Operators shall submit the documentation regarding the Service Activity License for Construction as detailed in Instructions to Tenderers, Article 5(A).]]></label> <value/> <relevant-doc/> <options> <option value=\"1\"><![CDATA[Agreed]]></option> </options> </criterion> <criterion level=\"3\" pos=\"2\" id=\"1795527299784\" mandatory=\"1\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> <label><![CDATA[I, the undersigned, hereby declare tha",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 36778,
+            "corpus_end": 38087,
+            "match": "Licensing"
+          },
+          {
+            "text": "ar 17/2023 and Contracts Circular 19/2023, Economic Operators shall submit the documentation regarding the Service Activity License for Construction as detailed in Instructions to Tenderers, Article 5(A).]]></label> <value/> <relevant-doc/> <options> <option value=\"1\"><![CDATA[Agreed]]></option> </options> </criterion> <criterion level=\"3\" pos=\"2\" id=\"1795527299784\" mandatory=\"1\" included-in-evaluation=\"0\" type=\"list\" appearance=\"check\" multiple=\"1\" size=\"2\"> <label><![CDATA[I, the undersigned, hereby declare that, in line with the Construction Industry Licensing Regulations SL 623.09, I/we and/or any Sub-Contractor/s (if applicable) working on the Construction Site, shall be in possession of the Valid Licence Certificate relating to the Service Activity Licence/s for Construction should I/we be the Recommended Awardee, and in tandem with Contract Signing, I/we (and/or any Sub-Contractor/s, if applicable) shall submit a copy of the Fully Approved Licence/s issued in accordance with SL 623.09vis-à-vis the relevant Service Activity/ies. If our Name/s is/are not published on the ‘Fully Approved Contractors’ list of the BCA’s Register of Contractors (https://bca.gov.mt/register-of-contractors/), I/we und",
+            "source": "files/1000_14293329_unpacked/1_c4t_14293329_1.xml",
+            "source_url": null,
+            "source_sha256": "91b105e007801566dbcb1bc081fb2374143cb5d20dc750600768c0900e6add19",
+            "source_kind": "text",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": true,
+            "corpus_start": 37479,
+            "corpus_end": 38788,
+            "match": "Licensing"
+          },
+          {
+            "text": "or proprietary references appear in this document, they denote intent only and do not bind the final selection. | | | | | 6.1 | Suspended Ceilings & Soffits | | | | | | Reference drawings; 430 series | | | | | | Supply and install suspended ceiling systems as specified per item. Includes ceiling panels/lining, concealed suspended metal support structure, fixers, accessories, and joint treatment/finishing as required (joint filling and sealing for plasterboard ceilings; panel assembly for alternative systems). | | | | | 6.1.1 | CL.01 - Gypsum Board Suspended Ceiling. Seamless gypsum board to house AC units and services. Avg. height -300mm from USCL | 25 | sq.m | | 0 | 6.1.2 | CL.02 - Timber Linear Plank Soffit. Refer to BOQ Sheet 2, Item 2.1.4 | 10 | sq.m | | INCLUDED IN DESIGN & BUILD ITEM 2.1.4 | 6.1.3 | CL.03a - Aluminium Frame Support Structure for metal mesh ceiling - CL.03b. 100mm offset from WC boundary. Avg. height -200mm from USCL | 7 | sq.m | | 0 | 6.1.4 | CL.03b - Metal Spiral Mesh Suspended Ceiling Panels.100mm offset from wall boundary. WBTArch Michelangelo 12 or approved equivalent. Material: Inox 316. Thickness: 6mm. Open surface: Avg. 50%. Avg. height -200mm from USCL. Colour: Amber Scuro. | 7 | sq.m | | 0 | 6.2 | Access Panels | | |",
+            "source": "files/1000_14293329_unpacked/2_CT3060_2026 - Tender Forms_unpacked/CT3060_2026 - BOQ.xlsx",
+            "source_url": null,
+            "source_sha256": "78842ead87884f5f8982eca46ec0dc75766f20d476b46d09eb0e55af05025df4",
+            "source_kind": "xlsx",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 310662,
+            "corpus_end": 311965,
+            "match": "Avg"
+          },
+          {
+            "text": "udes ceiling panels/lining, concealed suspended metal support structure, fixers, accessories, and joint treatment/finishing as required (joint filling and sealing for plasterboard ceilings; panel assembly for alternative systems). | | | | | 6.1.1 | CL.01 - Gypsum Board Suspended Ceiling. Seamless gypsum board to house AC units and services. Avg. height -300mm from USCL | 25 | sq.m | | 0 | 6.1.2 | CL.02 - Timber Linear Plank Soffit. Refer to BOQ Sheet 2, Item 2.1.4 | 10 | sq.m | | INCLUDED IN DESIGN & BUILD ITEM 2.1.4 | 6.1.3 | CL.03a - Aluminium Frame Support Structure for metal mesh ceiling - CL.03b. 100mm offset from WC boundary. Avg. height -200mm from USCL | 7 | sq.m | | 0 | 6.1.4 | CL.03b - Metal Spiral Mesh Suspended Ceiling Panels.100mm offset from wall boundary. WBTArch Michelangelo 12 or approved equivalent. Material: Inox 316. Thickness: 6mm. Open surface: Avg. 50%. Avg. height -200mm from USCL. Colour: Amber Scuro. | 7 | sq.m | | 0 | 6.2 | Access Panels | | | | | 6.2.1 | Supply and install plasterboard lined proprietary access panel fixed to plasterboard ceiling system, including frame, edge trims and fixings, dimensions 400mm x 400mm. | 8 | nr | | 0 | 6.3 | Bulkheads | | | | | | Reference drawings; 430 series | | | | | i | Supply and insta",
+            "source": "files/1000_14293329_unpacked/2_CT3060_2026 - Tender Forms_unpacked/CT3060_2026 - BOQ.xlsx",
+            "source_url": null,
+            "source_sha256": "78842ead87884f5f8982eca46ec0dc75766f20d476b46d09eb0e55af05025df4",
+            "source_kind": "xlsx",
+            "source_provenance_match": null,
+            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
+            "raw_machine_format": false,
+            "corpus_start": 310963,
+            "corpus_end": 312266,
+            "match": "Avg"
+          }
+        ]
+      },
+      "source_dce_run_id": 47782704289,
+      "source_shard": 24,
+      "hot_ready_at": "2026-12-07T08:52:33.427244+00:00",
+      "review_contract": "Gate-ready authoritative DCE evidence pack from the current DCE generation. Unknown is never PASS. FINAL_SUPER_GREEN requires every mandatory gate resolved and authoritative deadline reconciliation.",
       "spm_post_dce_score": 23,
       "spm_fit_band": "MAYBE",
       "spm_fit_reasons": [],
       "spm_friction_signals": [],
-      "source_dce_run_id": 46147163873,
-      "source_shard": 2,
-      "procedure_aliases": [
-        "ie_resource:14293329"
-      ],
-      "artifact_locator": {
-        "dce_run_id": 46147163873,
-        "shard": 2,
-        "candidate_id": "MT-EPPS:14293329",
-        "release_tag": "dce-harvest-46147163873"
-      },
-      "hot_ready_at": "2026-12-02T06:16:37.932009+00:00",
-      "review_lane": "EXPLORATION",
-      "finalization_allowed": false
+      "review_lane": "EXPLORATION"
     },
     {
       "candidate_id": "MT-EPPS:14023555",
