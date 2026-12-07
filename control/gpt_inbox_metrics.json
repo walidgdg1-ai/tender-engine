@@ -1,14 +1,14 @@
 {
   "schema": "GPT_INBOX_HEALTH_V4_FAIR_SHARE_PROVENANCE",
-  "updated_at": "2026-12-06T18:33:25.097179+00:00",
+  "updated_at": "2026-12-07T00:31:12.263516+00:00",
   "inbox_schema": "GPT_WEB_REVIEW_INBOX_V3_FAIR_SHARE",
-  "latest_source_dce_run_id": 47684696744,
+  "latest_source_dce_run_id": 47722233745,
   "counts": {
     "pending_gpt_web_review": 160,
     "reviewed_ticks_total": 540,
     "excluded_already_reviewed": 0,
     "excluded_already_in_final_bank": 0,
-    "pending_before_visible_cap": 169,
+    "pending_before_visible_cap": 171,
     "pending_by_stage": {
       "BUSINESS_GATES": 140,
       "DCE_AUTHENTICITY": 20
@@ -19,21 +19,21 @@
       "LOW_PORTAL_SURVEILLANCE": 20
     },
     "pending_by_fit_band": {
-      "HOT": 14,
+      "HOT": 15,
       "GOOD": 54,
-      "MAYBE": 56,
+      "MAYBE": 55,
       "LOW": 36
     },
     "pending_by_portal": {
       "IRELAND_ETENDERS": 6,
-      "TED": 58,
+      "TED": 59,
       "MALTA_EPPS": 12,
       "US_SAM": 37,
       "CA_CANADABUYS": 3,
       "WORLD_BANK": 8,
       "EE_RHR": 9,
       "PL_EZAMOWIENIA": 6,
-      "CYPRUS_EPPS": 3,
+      "CYPRUS_EPPS": 2,
       "DE_DOE": 2,
       "ES_PLACSP": 4,
       "GENERIC_PUBLIC_PAGE": 4,
@@ -59,21 +59,21 @@
       "DCE_AUTHENTICITY": 20
     },
     "selected_by_band": {
-      "HOT": 14,
+      "HOT": 15,
       "GOOD": 54,
-      "MAYBE": 56,
+      "MAYBE": 55,
       "LOW": 36
     },
     "selected_by_portal": {
       "IRELAND_ETENDERS": 6,
-      "TED": 58,
+      "TED": 59,
       "MALTA_EPPS": 12,
       "US_SAM": 37,
       "CA_CANADABUYS": 3,
       "WORLD_BANK": 8,
       "EE_RHR": 9,
       "PL_EZAMOWIENIA": 6,
-      "CYPRUS_EPPS": 3,
+      "CYPRUS_EPPS": 2,
       "DE_DOE": 2,
       "ES_PLACSP": 4,
       "GENERIC_PUBLIC_PAGE": 4,
@@ -92,19 +92,19 @@
     "authenticity_target": 20,
     "low_surveillance_target": 20,
     "selected_by_lane": {
-      "SPM_PRIORITY": 116,
+      "SPM_PRIORITY": 117,
       "DCE_AUTHENTICITY_REPAIR": 20,
       "LOW_PORTAL_SURVEILLANCE": 20,
-      "ELASTIC_FILL": 4
+      "ELASTIC_FILL": 3
     },
     "selected_by_stage": {
-      "BUSINESS_GATES": 136,
-      "DCE_AUTHENTICITY": 24
+      "BUSINESS_GATES": 137,
+      "DCE_AUTHENTICITY": 23
     },
     "selected_by_band": {
-      "HOT": 14,
-      "GOOD": 48,
-      "MAYBE": 62,
+      "HOT": 15,
+      "GOOD": 46,
+      "MAYBE": 63,
       "LOW": 36
     },
     "selected_by_portal": {
@@ -114,50 +114,51 @@
       "US_SAM": 35,
       "CA_CANADABUYS": 3,
       "WORLD_BANK": 8,
-      "EE_RHR": 9,
-      "PL_EZAMOWIENIA": 6,
+      "EE_RHR": 10,
+      "PL_EZAMOWIENIA": 5,
       "ES_PLACSP": 4,
       "GENERIC_PUBLIC_PAGE": 3,
       "SK_UVO": 3,
-      "ZA_ETENDERS": 1,
+      "ZA_ETENDERS": 2,
       "DE_DOE": 1,
-      "CYPRUS_EPPS": 2,
       "LV_IUB": 1,
       "NO_DOFFIN": 1,
       "SCOTLAND_PCS": 1,
-      "GR_KHMDHS": 1
+      "GR_KHMDHS": 1,
+      "CYPRUS_EPPS": 1
     }
   },
-  "review_index_count": 1120,
+  "review_index_count": 1121,
   "review_index_counts": {
-    "pending_total_uncapped": 1120,
+    "pending_total_uncapped": 1121,
     "by_stage": {
-      "BUSINESS_GATES": 814,
-      "DCE_AUTHENTICITY": 306
+      "BUSINESS_GATES": 817,
+      "DCE_AUTHENTICITY": 304
     },
     "by_spm_fit_band": {
-      "HOT": 14,
-      "GOOD": 60,
-      "MAYBE": 67,
-      "LOW": 979
+      "HOT": 15,
+      "GOOD": 58,
+      "MAYBE": 68,
+      "LOW": 980
     },
     "rich_hot_window_target": 160,
-    "overflow_beyond_hot_160": 960,
+    "overflow_beyond_hot_160": 961,
     "cross_portal_duplicates_collapsed": 8
   },
-  "true_pending_before_hot_cap": 1120,
-  "overflow_beyond_hot_160": 960,
+  "true_pending_before_hot_cap": 1121,
+  "overflow_beyond_hot_160": 961,
   "assistant_read_batch_count": 16,
   "assistant_read_batch_size": 10,
   "assistant_read_batch_schema": "GPT_WEB_READ_BATCH_MANIFEST_V3_PROVENANCE_REFRESH",
   "provenance_overrides_applied_in_window": 0,
   "recovery_metrics": {},
   "index_recovery": {
-    "shard_files_scanned_this_refresh": 188,
-    "adjudication_rows_scanned_this_refresh": 1463,
-    "gate_rows_seen_this_refresh": 382,
-    "authenticity_rows_seen_this_refresh": 97,
+    "shard_files_scanned_this_refresh": 180,
+    "adjudication_rows_scanned_this_refresh": 1396,
+    "gate_rows_seen_this_refresh": 379,
+    "authenticity_rows_seen_this_refresh": 87,
     "source_runs_seen_this_refresh": [
+      47722233745,
       47684696744,
       47635561840,
       47595802690,
@@ -166,8 +167,7 @@
       47475359643,
       47440057609,
       47364462608,
-      47283990224,
-      47054525754
+      47283990224
     ]
   },
   "healthy": true,
