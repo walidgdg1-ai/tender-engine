@@ -181,7 +181,6 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **TED:836733-2026** · FIN · p=58 · deadline=2026-12-14T11:00:00+00:00 · blockers=none · Finland – Surveying, hydrographic, oceanographic and hydrological instruments and appliances – Purchase of a high-quality autonomous underwater vehicle (glider)
 - **FI-HILMA:63536** · FI · p=56 · deadline=2026-12-29T11:00:00+00:00 · blockers=none · Purchase of a high-quality autonomous underwater vehicle (glider)
 - **US-SAM:4ee03cb045344d9898bd0b1f67b0177d** · US · p=55 · deadline=2026-12-09T18:00:00+00:00 · blockers=SOLE_SOURCE_OR_OEM · Springshare LibApps Cloud Software Subscriptions
-- **TED:836745-2026** · POL · p=50 · deadline=2026-12-07T13:00:59+00:00 · blockers=none · Poland – Computer equipment and supplies – Multiple framework contract for the supply of ICT hardware, spare parts, accessories and associated services (SUPEPAAS)
 - **TED:795601-2026** · IRL · p=50 · deadline=2026-12-18T12:00:00+00:00 · blockers=none · Ireland – License management software package – Supplier to provide VMware Cloud Foundation software licences and support and associated Environmental services pursuant to a contract.
 - **TED:846256-2026** · NOR · p=50 · deadline=2026-12-24T11:00:00+00:00 · blockers=none · Norway – Software supply services – Software licences and operative customer consultancy services
 - **TED:823241-2026** · BEL · p=50 · deadline=2027-01-25T01:00:00+00:00 · blockers=none · Belgium – Computer equipment and supplies – Timestamping
@@ -198,6 +197,10 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **FI-HILMA:61360** · FI · p=48 · deadline=2026-12-09T10:00:00+00:00 · blockers=none · Crypto Asset Tax Calculation Solution
 - **US-SAM:26e3dafb9935472499c3366442f52573** · US · p=48 · deadline=2026-12-11T18:00:00+00:00 · blockers=none · PIMC - Fire Alarm Replacement Services
 - **US-SAM:c0d1877fdc934ce89d51c4cfa379045e** · US · p=48 · deadline=2026-12-11T23:00:00+00:00 · blockers=none · IT Solution for UIN
+- **TED:837601-2026** · NLD · p=48 · deadline=2026-12-14T11:00:00+00:00 · blockers=none · Netherlands – Air traffic control software package – UTM Drone Flight Planning Tool
+
+## transcription
+- **CA:20261307-IRB** · CA · p=38 · deadline=2026-12-21T14:00:00+00:00 · blockers=none · French Transcription Services - IRB
 
 ## translation
 - **TED:826171-2026** · FRA · p=63 · deadline=2026-12-21T01:00:00+00:00 · blockers=none · France – Interpretation services – PRESTATIONS DE TRADUCTION ET D'INTERPRETARIAT EN MILIEU SOCIAL
