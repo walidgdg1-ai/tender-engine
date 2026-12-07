@@ -1,7 +1,7 @@
 {
   "schema": "GPT_WEB_READ_BATCH_V3_PROVENANCE_REFRESH",
-  "generated_at": "2026-12-07T08:50:25.477525+00:00",
-  "source_inbox_updated_at": "2026-12-07T08:50:23.866677+00:00",
+  "generated_at": "2026-12-07T08:57:33.175552+00:00",
+  "source_inbox_updated_at": "2026-12-07T08:57:31.738586+00:00",
   "latest_source_dce_run_id": 47782704289,
   "batch_index": 6,
   "start_rank": 61,
@@ -264,14 +264,14 @@
       "deadline_authority_status": "UNKNOWN_NO_DCE_DEADLINE_PARSED",
       "deadline_conflict": false,
       "authoritative_submission_date": null,
-      "source_dce_run_id": 47684696744,
-      "source_shard": 20,
-      "review_key": "daa210ec52e664ab8fd89bc371061aecaf9d4c6fbe7ebfef71d16c163bccba5c",
+      "source_dce_run_id": 47782704289,
+      "source_shard": 16,
+      "review_key": "58d0c64402aedb1d3bb4feef06588b74e50db9944b66691598338a38873999a2",
       "artifact_locator": {
-        "dce_run_id": 47684696744,
-        "shard": 20,
+        "dce_run_id": 47782704289,
+        "shard": 16,
         "candidate_id": "EE-RHR:787d08ec-5528-4de6-aedd-55155ebc4967",
-        "release_tag": "dce-harvest-47684696744"
+        "release_tag": "dce-harvest-47782704289"
       },
       "evidence_quality": {
         "raw_status": null,
@@ -464,6 +464,52 @@
       "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
     },
     {
+      "candidate_id": "CA:WS5469260533",
+      "title": "ITQ - Health Services Supply Chain Logistics Solution (MVP)",
+      "buyer": null,
+      "portal": "CA_CANADABUYS",
+      "notice_url": "https://portal.us.bn.cloud.ariba.com/dashboard/public/appext/comsapsbncdiscoveryui#/RfxEvent/preview/1110030743?anId=ANONYMOUS",
+      "deadline": "2026-12-18T14:00:00+00:00",
+      "estimated_value": null,
+      "currency": "CAD",
+      "review_stage": "BUSINESS_GATES",
+      "gate_readiness": true,
+      "content_quality": "SUBSTANTIVE_DCE_PRESENT",
+      "evidence_gate_coverage": 5,
+      "spm_post_dce_score": 39,
+      "spm_fit_band": "MAYBE",
+      "spm_fit_reasons": [
+        "data-migration",
+        "systems-integration",
+        "software-maintenance"
+      ],
+      "spm_friction_signals": [],
+      "deadline_authority_status": "NOTICE_DATE_FOUND_BUT_UNLABELLED_IN_DCE_REVIEW_REQUIRED",
+      "deadline_conflict": false,
+      "authoritative_submission_date": null,
+      "source_dce_run_id": 47782704289,
+      "source_shard": 16,
+      "review_key": "da9e681c4f351fc0758bd5420fc88b7724a379e31d64f9fcf6445e5910913e85",
+      "artifact_locator": {
+        "dce_run_id": 47782704289,
+        "shard": 16,
+        "candidate_id": "CA:WS5469260533",
+        "release_tag": "dce-harvest-47782704289"
+      },
+      "evidence_quality": {
+        "raw_status": null,
+        "documents_with_text": null,
+        "text_chars": null,
+        "attributed_compact_snippets": 0,
+        "artifact_lookup_required_snippets": 0,
+        "all_compact_snippets_document_attributed": false
+      },
+      "evidence": {},
+      "provenance_override": null,
+      "evidence_instruction": "A compact snippet without document path+SHA is navigation evidence only. Follow artifact_locator before resolving a mandatory gate from legacy/unattributed material. Raw machine-format text is display-cleaned but must still be checked against its source artifact.",
+      "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
+    },
+    {
       "candidate_id": "US-SAM:df2e1934f314480e834b0e2ede157f59",
       "title": "Update for the Pre-Solicitation Notice GPO Production Environment Track and Trace Platform",
       "buyer": "UNITED STATES GOVERNMENT PUBLISHING OFFICE",
@@ -582,50 +628,6 @@
         "shard": 11,
         "candidate_id": "WORLD-BANK:OP00479209",
         "release_tag": "dce-harvest-47684696744"
-      },
-      "evidence_quality": {
-        "raw_status": null,
-        "documents_with_text": null,
-        "text_chars": null,
-        "attributed_compact_snippets": 0,
-        "artifact_lookup_required_snippets": 0,
-        "all_compact_snippets_document_attributed": false
-      },
-      "evidence": {},
-      "provenance_override": null,
-      "evidence_instruction": "A compact snippet without document path+SHA is navigation evidence only. Follow artifact_locator before resolving a mandatory gate from legacy/unattributed material. Raw machine-format text is display-cleaned but must still be checked against its source artifact.",
-      "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
-    },
-    {
-      "candidate_id": "TED:184567-2026",
-      "title": "Ireland – Telecommunications services – 25/059 - Qualification System for Telecoms Infrastructure Design, Build and Maintenance",
-      "buyer": "Gas Networks Ireland",
-      "portal": "TED",
-      "notice_url": "https://ted.europa.eu/en/notice/-/detail/184567-2026",
-      "deadline": "2036-03-07T12:00:00+00:00",
-      "estimated_value": null,
-      "currency": null,
-      "review_stage": "BUSINESS_GATES",
-      "gate_readiness": true,
-      "content_quality": "SUBSTANTIVE_DCE_PRESENT",
-      "evidence_gate_coverage": 14,
-      "spm_post_dce_score": 37,
-      "spm_fit_band": "MAYBE",
-      "spm_fit_reasons": [
-        "communications"
-      ],
-      "spm_friction_signals": [],
-      "deadline_authority_status": "DCE_AUTHORITATIVE_SUBMISSION_DATE_OVERRIDES_NOTICE_METADATA",
-      "deadline_conflict": false,
-      "authoritative_submission_date": null,
-      "source_dce_run_id": 32823707896,
-      "source_shard": 4,
-      "review_key": "2def1f00a5c222827a21892e107f0ebb0d21eb0e0190db90ab9daaa2e501f620",
-      "artifact_locator": {
-        "dce_run_id": 32823707896,
-        "shard": 4,
-        "candidate_id": "TED:184567-2026",
-        "release_tag": "dce-harvest-32823707896"
       },
       "evidence_quality": {
         "raw_status": null,
