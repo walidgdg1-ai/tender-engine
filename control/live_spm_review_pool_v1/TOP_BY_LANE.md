@@ -187,7 +187,6 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **TED:699650-2026** · NOR · p=50 · deadline=2032-11-22T11:00:00+00:00 · blockers=none · Norway – Network equipment – Dynamic purchasing system for supplementary procurements, assistance and consultancy services for network systems and equipment.
 - **TED:545005-2024** · NOR · p=50 · deadline=2034-10-31T11:00:00+00:00 · blockers=none · Norway – Software package and information systems – Dynamic purchasing system for software licences
 - **US-SAM:2e1bfb153fbf3e898a9cbd1b0e255ae2** · US · p=50 · deadline=UNKNOWN · blockers=none · 70--Endgame software subscription renewals
-- **TED:804136-2026** · MKD · p=48 · deadline=2026-12-08T14:30:00+00:00 · blockers=none · North Macedonia – Servers – Server units and software licenses
 - **CA:BPM026947/35517** · CA · p=48 · deadline=2026-12-08T15:00:00+00:00 · blockers=none · Splunk Maintenance and Support Request for Quotation (RFQ)
 - **TED:778984-2026** · FIN · p=48 · deadline=2026-12-09T00:00:00+00:00 · blockers=none · Finland – Software package and information systems – Crypto Asset Tax Calculation Solution
 - **FI-HILMA:61360** · FI · p=48 · deadline=2026-12-09T10:00:00+00:00 · blockers=none · Crypto Asset Tax Calculation Solution
@@ -198,6 +197,7 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **US-SAM:edfb36550be04331b8fe8d0972b15585** · US · p=48 · deadline=2026-12-15T00:00:00+00:00 · blockers=none · Concurrent Real-Time iHawk Systems, RedHawk Software Licenses, and Annual Maintenance/Warranty
 - **TED:750821-2026** · NLD · p=48 · deadline=2026-12-15T01:00:00+00:00 · blockers=none · Netherlands – Air traffic control software package – UTM Drone Flight Planning Tool
 - **CA:BPM027033/35695** · CA · p=48 · deadline=2026-12-17T02:00:00+00:00 · blockers=none · Red Hat Enterprise Linux for DND
+- **TED:681208-2026** · FRA · p=48 · deadline=2026-12-18T01:00:00+00:00 · blockers=none · France – Miscellaneous software package and computer systems – Acquisition de licences logicielles permettant l’extension de la plateforme collaborative de modélisation 3D, de gestion de projets et de simulation « Dassault Systèmes 3DEXPERIENCE », déjà utilisée au sein de l’Université d’Aix – Marseille
 
 ## transcription
 - **CA:20261307-IRB** · CA · p=38 · deadline=2026-12-21T14:00:00+00:00 · blockers=none · French Transcription Services - IRB
