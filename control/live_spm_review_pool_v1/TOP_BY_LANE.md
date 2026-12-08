@@ -26,17 +26,15 @@ Review-order evidence only. No candidate is GREEN before DCE.
 
 ## accessibility
 - **TED:209183-2024** · FRA · p=72 · deadline=UNKNOWN · blockers=none · France – Miscellaneous software development services and computer systems – Mise à disposition d’une solution de gestion de remboursement des frais de déplacements professionnels en mode software as a service et de prestations associées
-- **TED:826799-2026** · ROU · p=48 · deadline=2026-12-08T02:00:00+00:00 · blockers=none · Romania – Software-related services – Servicii de de dezvoltare, testare și pilotare a soluțiilor digitale, inclusiv instruirea personalului și a utilizatorilor în cadrul proiectului „Dezvoltarea digitală în cadrul parteneriatului între Comuna Căpâlnița și Comuna Lueta”
 - **TED:829145-2026** · POL · p=40 · deadline=2026-12-14T01:00:00+00:00 · blockers=none · Poland – Exhibition, fair and congress organisation services – „Kompleksowa organizacja, koordynacja oraz obsługa jednodniowej konferencji promującej kompetencje STEM w ramach projektu "Śląskie. Inwestujemy w talenty PLUS – II edycja", realizowanego w ramach Programu Fundusze Europejskie dla Śląskiego 2021-2027.
 - **TED:820563-2026** · POL · p=38 · deadline=2026-12-14T01:00:00+00:00 · blockers=none · Poland – Command and control system – Budowa oraz wyposażenie układu do monitorowania i sterowania obiektów sieciowych eksploatowanych przez Przedsiębiorstwo Wodociągów i Kanalizacji Sp. z o.o. w Rudzie Śląskiej
 - **TED:826402-2026** · POL · p=38 · deadline=2026-12-14T01:00:00+00:00 · blockers=none · Poland – IT services: consulting, software development, Internet and support – Dostawa i wdrożenie nowoczesnego systemu informatycznego „e-Teczka wraz z dostosowaniem systemu do standardów WCAG 2.1 i zapewnienia dostępności dla osób ze szczególnymi potrzebami, dostawą niezbędnych licencji i utrzymaniem systemu
 - **TED:831003-2026** · POL · p=38 · deadline=2026-12-16T01:00:00+00:00 · blockers=none · Poland – World wide web (www) site design services – UTRZYMANIE, ROZWÓJ, OPIEKA UTRZYMANIOWO-SERWISOWA I HOSTING PORTALU INTERNETOWEGO DLA KLIENTÓW URZĘDU DOZORU TECHNICZNEGO
+- **TED:851897-2026** · POL · p=38 · deadline=2026-12-18T01:00:00+00:00 · blockers=none · Poland – IT services: consulting, software development, Internet and support – Dostawa i wdrożenie nowoczesnego systemu informatycznego „e-Teczka wraz z dostosowaniem systemu do standardów WCAG 2.1 i zapewnienia dostępności dla osób ze szczególnymi potrzebami, dostawą niezbędnych licencji i utrzymaniem systemu
 
 ## automation_data
 - **TED:836733-2026** · FIN · p=58 · deadline=2026-12-14T11:00:00+00:00 · blockers=none · Finland – Surveying, hydrographic, oceanographic and hydrological instruments and appliances – Purchase of a high-quality autonomous underwater vehicle (glider)
 - **FI-HILMA:63536** · FI · p=56 · deadline=2026-12-29T11:00:00+00:00 · blockers=none · Purchase of a high-quality autonomous underwater vehicle (glider)
-- **TED:826799-2026** · ROU · p=48 · deadline=2026-12-08T02:00:00+00:00 · blockers=none · Romania – Software-related services – Servicii de de dezvoltare, testare și pilotare a soluțiilor digitale, inclusiv instruirea personalului și a utilizatorilor în cadrul proiectului „Dezvoltarea digitală în cadrul parteneriatului între Comuna Căpâlnița și Comuna Lueta”
-- **CA:EN578-24ISC4/100** · CA · p=46 · deadline=2026-12-08T14:00:00+00:00 · blockers=none · Artificial Intelligence (AI) decision-making process visibility, traceability and compliance governance
 - **US-SAM:2b63b412a59a40919ba9085521fcce7c** · US · p=46 · deadline=2026-12-08T22:00:00+00:00 · blockers=none · ID FLAP CLEAR 4783(1), Dent Bridge Road Improvements
 - **US-SAM:36fa3f05e1a34970a4bbe43a1bd63260** · US · p=46 · deadline=2026-12-08T22:00:00+00:00 · blockers=none · ID FLAP CLEAR 4783(1), Dent Bridge Road Improvements
 - **US-SAM:ba87aeadaec64a19bd4e6e0dcc925e5c** · US · p=46 · deadline=2026-12-08T22:00:00+00:00 · blockers=none · ID FLAP CLEAR 4783(1), Dent Bridge Road Improvements
@@ -53,11 +51,14 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **US-SAM:8c947337bf19442da718d71c2f308860** · US · p=46 · deadline=2026-12-15T04:59:00+00:00 · blockers=none · NGA - Boosting Innovative GEOINT - Science & Technology Broad Agency Announcement (BIG-ST BAA)
 - **US-SAM:a94ee2e8a05b4b73aa7036814bf4f933** · US · p=46 · deadline=2026-12-15T04:59:00+00:00 · blockers=none · NGA - Boosting Innovative GEOINT - Science & Technology Broad Agency Announcement (BIG-ST BAA)
 - **US-SAM:a9b8fc97e954474a9d23118dced93ab2** · US · p=46 · deadline=2026-12-15T04:59:00+00:00 · blockers=none · NGA - Boosting Innovative GEOINT - Science & Technology Broad Agency Announcement (BIG-ST BAA)
+- **US-SAM:bbd8a7ecb4994c61a723091e0f0d5a3e** · US · p=46 · deadline=2026-12-15T04:59:00+00:00 · blockers=none · NGA - Boosting Innovative GEOINT - Science & Technology Broad Agency Announcement (BIG-ST BAA)
+- **US-SAM:d1a487f23f5c4959ab5e742fb994edba** · US · p=46 · deadline=2026-12-15T04:59:00+00:00 · blockers=none · NGA - Boosting Innovative GEOINT - Science & Technology Broad Agency Announcement (BIG-ST BAA)
 
 ## design_dtp
 - **TED:829495-2026** · FRA · p=74 · deadline=2026-12-11T01:00:00+00:00 · blockers=none · France – Digital printing services – TRAITEMENT DES INFORMATIONS, MISE EN PAGE, IMPRESSION, CONDITIONNEMENT ET ACHEMINEMENT DES DOCUMENTS DES PUBLICITES DE COLLECTES (AFFICHES ET FLYERS) DES ETABLISSEMENTS DE METROPOLE DE L’EFS
 - **TED:801820-2026** · FRA · p=70 · deadline=2026-12-16T01:00:00+00:00 · blockers=none · France – Graphic design services – Prestations de graphisme sur tous supports de communication pour les besoins d'OPCO Mobilités
 - **TED:841414-2026** · FRA · p=70 · deadline=2027-01-15T01:00:00+00:00 · blockers=none · France – Graphic design services – MISSION DE GRAPHISME, D’ILLUSTRATION ET VIDEO POUR LA CONCEPTION ET REALISATION D’UN ATELIER SCIENTIFIQUE A DISTANCE
+- **TED:850821-2026** · FRA · p=68 · deadline=2027-02-05T01:00:00+00:00 · blockers=none · France – Typing, word-processing and desktop publishing services – Lot n°1 : Transcription pour les instances de démocratie en santé, le Conseil d’administration, les réunions et Conseils organisés par l’ARS grand Est. Lot n°2 : Prestations de transcription, de sous-titrage bilingue en direct et de traduction français-allemand dans le cadre de la coopération transfrontalière en matière de santé, notamment dans le Rhin supérieur
 - **TED:804965-2026** · FRA · p=66 · deadline=2026-12-21T02:00:00+00:00 · blockers=none · France – Graphic design services – Studio & indépendant direction artistique, graphisme, illustration & design volume (objet & merchandising)
 - **TED:810346-2026** · FRA · p=66 · deadline=2027-01-13T01:00:00+00:00 · blockers=none · France – Printing and distribution services – Mise en page et impression du magazine d'information et distribution du magazine d'information et autres supports - Communauté de communes Granville Terre et Mer
 - **FR-BOAMP:26-115287** · FR · p=64 · deadline=2026-12-11T12:00:00+00:00 · blockers=none · TRAITEMENT DES INFORMATIONS, MISE EN PAGE, IMPRESSION, CONDITIONNEMENT ET ACHEMINEMENT DES DOCUMENTS DES PUBLICITES DE COLLECTES (AFFICHES ET FLYERS) DES ETABLISSEMENTS DE METROPOLE DE L’EFS
@@ -74,7 +75,6 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **FR-BOAMP:26-92654** · FR · p=58 · deadline=UNKNOWN · blockers=none · Refonte graphique de la maquette, réalisation de la mise en page et d'impression du magazine municipal
 - **TED:665833-2026** · CHE · p=54 · deadline=2027-01-12T01:00:00+00:00 · blockers=none · Switzerland – Data services – (26163) 998 Technikpartner WEB
 - **CH-SIMAP:390cdb30-9e68-4c25-bed9-8384e4a366cc** · CH · p=54 · deadline=2027-01-12T22:59:00+00:00 · blockers=none · (26163) 998 Partenaire technique WEB
-- **TED:801723-2026** · FRA · p=46 · deadline=2026-12-07T16:00:00+00:00 · blockers=none · France – Printing services – HABILLAGE ET SIGNALÉTIQUE
 
 ## digitization
 - **TED:209183-2024** · FRA · p=72 · deadline=UNKNOWN · blockers=none · France – Miscellaneous software development services and computer systems – Mise à disposition d’une solution de gestion de remboursement des frais de déplacements professionnels en mode software as a service et de prestations associées
@@ -84,15 +84,13 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **PL-BZP:08df4a47-2bc9-4108-9ef4-5c0001e7deea** · PL · p=38 · deadline=2026-12-09T09:00:00+00:00 · blockers=none · Budowa kompleksu sportowego "Orlik" 2025 wraz z budową sprawnościowego toru OCR i siłowni plenerowej przy ul. 1 Maja w Rybniku-Chwałowicach.
 - **PL-BZP:08df4fb7-e223-0d06-3e04-1e00012dc008** · PL · p=38 · deadline=2026-12-09T09:00:00+00:00 · blockers=none · Dostawa oprogramowania - pakietu biurowego.
 - **TED:783293-2026** · POL · p=38 · deadline=2026-12-15T01:00:00+00:00 · blockers=none · Poland – Services related to printing – 48 miesięczna usługa wydruku wraz z systemem drukowania centralnego, obejmującego flotę urządzeń wielofunkcyjnych i drukarek (sprzęt) oraz systemy rozliczania kosztów, wydruku podążającego, monitoringu stanu urządzeń, optycznego rozpoznawania znaków”.
+- **TED:816014-2026** · POL · p=38 · deadline=2026-12-22T01:00:00+00:00 · blockers=none · Poland – IT services: consulting, software development, Internet and support – Aktualizacja Platformy Cyfrowej PAN Biblioteki Kórnickiej.
 
 ## hosting_support
-- **TED:745397-2026** · FRA · p=78 · deadline=2026-12-08T02:00:00+00:00 · blockers=none · France – Electronic message and information services – 2026-032 - Prestation E-Mailing et hébergement des diffusions presse
-- **TED:776841-2026** · FRA · p=73 · deadline=2026-12-07T16:00:00+00:00 · blockers=none · France – Computer-related services – Hébergement du site internet et applications associées de Lyon Métropole Habitat
 - **TED:808178-2026** · FRA · p=73 · deadline=2026-12-18T11:00:00+00:00 · blockers=none · France – World wide web (www) site design services – MARCHE DE REFONTE ET MAINTENANCE DU SITE INTERNET ACCORARENA.COM
 - **TED:825043-2026** · DEU · p=71 · deadline=2026-12-30T22:59:59+00:00 · blockers=none · Germany – Advertising and marketing services – Agenturleistungen für Werbemaßnahmen und den Betrieb und die Pflege von Internetauftritten bei der MBW
 - **TED:834276-2026** · FRA · p=71 · deadline=2027-01-08T11:00:00+00:00 · blockers=none · France – World wide web (www) site design services – Marché de prestations de conception, de réalisation, d'intégration, de migration, d'hébergement, d'exploitation et de maintenance d'applications web portant sur le site internet operadeparis.fr, la plateforme POP, la web app de visite
 - **TED:753953-2026** · FRA · p=69 · deadline=2027-01-10T10:00:00+00:00 · blockers=none · France – World wide web (www) site design services – Reprise, développement, évolutions, hébergement et maintenance en conditions opérationnelles de l’offre WebSite Factory.
-- **TED:773434-2026** · FRA · p=67 · deadline=2026-12-08T11:00:00+00:00 · blockers=none · France – Maintenance of information technology software – Hébergement, maintenance curative et évolutive du site Internet PASS Autocar et du logiciel Autogare
 - **FR-BOAMP:26-102613** · FR · p=67 · deadline=2026-12-11T12:00:00+00:00 · blockers=none · Refonte, développement, maintenance et prestations associées pour le site internet du Chu de Bordeaux Le présent marché est un accord-cadre composite qui se décompose co
 - **TED:754635-2026** · FRA · p=67 · deadline=2026-12-11T13:00:00+00:00 · blockers=none · France – Maintenance of information technology software – PRESTATIONS DE MAINTENANCE ET D’HEBERGEMENT RELATIVES AUX APPLICATIONS SITE INTERNET AMF ET AMF PROTECT EPARGNE
 - **FR-BOAMP:26-115191** · FR · p=67 · deadline=2026-12-18T12:00:00+00:00 · blockers=none · maintenance site internet
@@ -106,17 +104,18 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **FR-BOAMP:26-106967** · FR · p=61 · deadline=UNKNOWN · blockers=none · Accord-cadre mono-attributaire portant sur des prestations de tierce maintenance applicative du site internet institutionnel d'Audencia
 - **FR-BOAMP:26-107505** · FR · p=61 · deadline=UNKNOWN · blockers=none · Hébergement, maintenance curative et évolutive du site Internet PASS Autocar et du logiciel Autogare
 - **FR-BOAMP:26-115471** · FR · p=61 · deadline=UNKNOWN · blockers=none · Marché de prestations de conception, de réalisation, d'intégration, de migration, d'hébergement, d'exploitation et de maintenance d'applications web portant sur le site internet operadeparis.fr, la pl
+- **FR-BOAMP:26-83037** · FR · p=61 · deadline=UNKNOWN · blockers=none · Conception, réalisation, mise en production, maintenance et évolution du futur site internet de la CNCCFP
+- **FR-BOAMP:26-87590** · FR · p=61 · deadline=UNKNOWN · blockers=none · Hébergement et maintenance du site internet de la Société du Canal Seine Nord Europe
+- **TED:665833-2026** · CHE · p=54 · deadline=2027-01-12T01:00:00+00:00 · blockers=none · Switzerland – Data services – (26163) 998 Technikpartner WEB
 
 ## media_monitoring
 - **TED:777635-2026** · DEU · p=44 · deadline=2026-12-11T01:00:00+00:00 · blockers=none · Germany – Data collection and collation services – Media Suite - Media Monitoring & Social Media Content Management
 - **TED:827543-2026** · DEU · p=44 · deadline=2026-12-11T01:00:00+00:00 · blockers=none · Germany – Data collection and collation services – Media Suite - Media Monitoring & Social Media Content Management
 - **TED:847840-2026** · NOR · p=40 · deadline=2027-01-06T00:00:00+00:00 · blockers=none · Norway – News-agency services – Procurement of a tool for media monitoring services.
-- **TED:771536-2026** · DEU · p=38 · deadline=2026-12-08T10:00:00+00:00 · blockers=none · Germany – News-agency services – Media-Intelligence Lösung
 - **CA:20261586B** · CA · p=38 · deadline=2026-12-14T17:00:00+00:00 · blockers=none · Media Monitoring and Analysis Services
 - **TED:841808-2026** · DEU · p=38 · deadline=2026-12-16T10:00:00+00:00 · blockers=none · Germany – News-agency services – Media-Intelligence Lösung
 
 ## print_broker
-- **TED:745397-2026** · FRA · p=78 · deadline=2026-12-08T02:00:00+00:00 · blockers=none · France – Electronic message and information services – 2026-032 - Prestation E-Mailing et hébergement des diffusions presse
 - **TED:829495-2026** · FRA · p=74 · deadline=2026-12-11T01:00:00+00:00 · blockers=none · France – Digital printing services – TRAITEMENT DES INFORMATIONS, MISE EN PAGE, IMPRESSION, CONDITIONNEMENT ET ACHEMINEMENT DES DOCUMENTS DES PUBLICITES DE COLLECTES (AFFICHES ET FLYERS) DES ETABLISSEMENTS DE METROPOLE DE L’EFS
 - **TED:801124-2026** · FRA · p=70 · deadline=2026-12-17T01:00:00+00:00 · blockers=none · France – Printing services – Travaux d'impression
 - **TED:802067-2026** · FRA · p=70 · deadline=2026-12-18T01:00:00+00:00 · blockers=none · France – Printing and delivery services – Routage de documents et de supports associés pour les services centraux des ministères de l’Éducation nationale, de l’Enseignement supérieur, de la Recherche et de l’Espace, et des Sports, de la Jeunesse et de la Vie associative
@@ -131,11 +130,12 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **TED:812154-2026** · FRA · p=66 · deadline=2026-12-23T01:00:00+00:00 · blockers=none · France – Printing services – Impression des supports de Communication de la Ville de Beaucaire - Relance du lot n°6
 - **TED:819219-2026** · FRA · p=66 · deadline=2026-12-23T21:59:00+00:00 · blockers=none · France – Reprographic services – 26SERV09 - Accord-cadre à bons de commande de prestations de travaux d'impression de produits de communication
 - **TED:823921-2026** · FRA · p=66 · deadline=2027-01-04T01:00:00+00:00 · blockers=none · France – Printing and related services – Prestations d'impression et de réalisation de supports de communication
+- **TED:850993-2026** · FRA · p=66 · deadline=2027-01-08T01:00:00+00:00 · blockers=none · France – Printing and related services – Prestations d'impression et de réalisation de supports de communication
 - **TED:804311-2026** · FRA · p=66 · deadline=2027-01-11T01:00:00+00:00 · blockers=none · France – Printing services – IMPRESSION DES SUPPORTS DE COMMUNICATION POUR LES BESOINS DE LA CAPL ET DE SA REGIE PALM BUS
-- **FR-BOAMP:26-104187** · FR · p=64 · deadline=2026-12-08T12:00:00+00:00 · blockers=none · 2026-032 - Prestation E-Mailing et hébergement des diffusions presse
 - **FR-BOAMP:26-108572** · FR · p=64 · deadline=2026-12-10T17:00:00+00:00 · blockers=none · Mise sous pli de documents de tous types pour les besoins du Département
 - **TED:783512-2026** · FRA · p=64 · deadline=2026-12-11T01:00:00+00:00 · blockers=none · France – Printing and delivery services – Prestations d'impression du magazine municipal et des supports de communication
 - **FR-BOAMP:26-108901** · FR · p=64 · deadline=2026-12-11T11:00:00+00:00 · blockers=none · Prestations d'impression du magazine municipal et des supports de communication
+- **FR-BOAMP:26-110475** · FR · p=64 · deadline=2026-12-11T12:00:00+00:00 · blockers=none · Travaux d'impression de supports de communication et documents administratifs (une année reconductible trois fois une année) Marché AG n° 7/2026
 
 ## promo_goods
 - **TED:805980-2026** · FRA · p=60 · deadline=2026-12-17T01:00:00+00:00 · blockers=none · France – Exhibition, fair and congress organisation services – Prestations de gestion et d'exploitation des stands modulaires d'OPCO Mobilités
@@ -155,11 +155,9 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **US-SAM:8f2c81e8b86f44d59ee4540988491b3a** · US · p=47 · deadline=2026-12-22T20:00:00+00:00 · blockers=SOURCES_SOUGHT_OR_RFI · REQUEST FOR INFORMATION (RFI) FOR GROUP 1 AND GROUP 2 UNMANNED AIRCRAFT SYSTEM (UAS) TRAINING, MISSION PLANNING, MISSION REHEARSAL, SIMULATION, AND QUALIFICATION MANAGEMENT SYSTEMS
 - **US-SAM:f2fb6bafa6ec4f72aeba3231e4961a44** · US · p=47 · deadline=2026-12-22T20:00:00+00:00 · blockers=SOURCES_SOUGHT_OR_RFI · REQUEST FOR INFORMATION (RFI) FOR GROUP 1 AND GROUP 2 UNMANNED AIRCRAFT SYSTEM (UAS) TRAINING, MISSION PLANNING, MISSION REHEARSAL, SIMULATION, AND QUALIFICATION MANAGEMENT SYSTEMS
 - **US-SAM:fa59c8d3be7b4ea98fb6372bc9f99ccc** · US · p=47 · deadline=2026-12-22T20:00:00+00:00 · blockers=SOURCES_SOUGHT_OR_RFI · REQUEST FOR INFORMATION (RFI) FOR GROUP 1 AND GROUP 2 UNMANNED AIRCRAFT SYSTEM (UAS) TRAINING, MISSION PLANNING, MISSION REHEARSAL, SIMULATION, AND QUALIFICATION MANAGEMENT SYSTEMS
-- **US-SAM:0e41a4a4c0c641d78a40295696d135d8** · US · p=46 · deadline=2026-12-07T18:00:00+00:00 · blockers=SOLE_SOURCE_OR_OEM,REGULATED_OR_CERTIFIED_STAFF · Compass software
-- **US-SAM:23047c2924c1427eba06d9aba1b6a742** · US · p=46 · deadline=2026-12-08T04:00:00+00:00 · blockers=none · 59--ELECTRONIC COMPONEN
-- **US-SAM:6de73220f26c4480a3c32fa6436c77cd** · US · p=46 · deadline=2026-12-08T04:00:00+00:00 · blockers=none · 59--RELAY ASSEMBLY, IN REPAIR/MODIFICATION OF
 - **US-SAM:a7c7efc9e3ee491a9b3bafbf52a185ac** · US · p=46 · deadline=2026-12-11T04:00:00+00:00 · blockers=none · 48--VLV, REGUL PRESSURE
 - **US-SAM:600861129010497c8121548cb027ecff** · US · p=46 · deadline=2026-12-11T17:00:00+00:00 · blockers=none · Self-Contained Breathing apparatus (SCBAs) for NOA
+- **US-SAM:9d4df4a665a34fb0ae470ea201ee79af** · US · p=46 · deadline=2026-12-11T20:00:00+00:00 · blockers=none · 59--DIP LOOP CAB 46FT
 - **US-SAM:8d1516eefdb6453f80db09a71f62652f** · US · p=46 · deadline=2026-12-11T20:30:00+00:00 · blockers=none · 10--BARREL,SUBCALIBER G, IN REPAIR/MODIFICATION OF
 - **US-SAM:fca4da51e0f54d9aaaf6e10c896d4b43** · US · p=46 · deadline=2026-12-11T21:00:00+00:00 · blockers=none · 66--INERTIAL MEASURING, IN REPAIR/MODIFICATION OF
 - **US-SAM:086fb89f62714d7abae8ad9e4c6fe54e** · US · p=46 · deadline=2026-12-13T00:00:00+00:00 · blockers=none · Y1JZ--Indefinite Delivery Indefinite Quantity (IDIQ) Design-Build & Construction Multiple Award Task Order Contract (MATOC) – National VA Healthcare Construction Program
@@ -167,6 +165,8 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **US-SAM:0044ee8156ce4eb28911764782010196** · US · p=46 · deadline=2026-12-14T04:00:00+00:00 · blockers=none · 59--ANTENNA, IN REPAIR/MODIFICATION OF
 - **US-SAM:28e74cb984804598bf86cf3ffaa2a6a5** · US · p=46 · deadline=2026-12-14T04:00:00+00:00 · blockers=none · 48--VALVE,LINEAR,DIRECT, IN REPAIR/MODIFICATION OF
 - **US-SAM:2a2c4615a22a421691a198a9b82a2a1c** · US · p=46 · deadline=2026-12-14T04:00:00+00:00 · blockers=none · 59--SENSOR SYSTEM, THER, IN REPAIR/MODIFICATION OF
+- **US-SAM:2b3a8a342084435daa9f29e850729212** · US · p=46 · deadline=2026-12-14T04:00:00+00:00 · blockers=none · 70--DISPLAY UNIT, IN REPAIR/MODIFICATION OF
+- **US-SAM:72e86a43da8a431e8e05856e5e1f168e** · US · p=46 · deadline=2026-12-14T04:00:00+00:00 · blockers=none · 58--INDICATOR,DEPTH, IN REPAIR/MODIFICATION OF
 
 ## social_marketing
 - **TED:350690-2026** · DEU · p=46 · deadline=2030-02-19T23:00:59+00:00 · blockers=none · Germany – Advertising and marketing services – Development of Technical Aviation Safety Promotion Content
@@ -187,10 +187,6 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **TED:699650-2026** · NOR · p=50 · deadline=2032-11-22T11:00:00+00:00 · blockers=none · Norway – Network equipment – Dynamic purchasing system for supplementary procurements, assistance and consultancy services for network systems and equipment.
 - **TED:545005-2024** · NOR · p=50 · deadline=2034-10-31T11:00:00+00:00 · blockers=none · Norway – Software package and information systems – Dynamic purchasing system for software licences
 - **US-SAM:2e1bfb153fbf3e898a9cbd1b0e255ae2** · US · p=50 · deadline=UNKNOWN · blockers=none · 70--Endgame software subscription renewals
-- **US-SAM:323fe6cee8094b908c47a40c6203ded1** · US · p=48 · deadline=2026-12-07T18:00:00+00:00 · blockers=none · JamF Software Licenses
-- **US-SAM:c1e67a020a6d48b396f06a1fb7b36300** · US · p=48 · deadline=2026-12-07T18:00:00+00:00 · blockers=none · JamF Software Licenses
-- **US-SAM:f5ae38bc3a004364b3e486c0f046d6dd** · US · p=48 · deadline=2026-12-07T18:00:00+00:00 · blockers=none · JamF Software Licenses
-- **US-SAM:b8fceec9c4cf4bc4aaa6f1f30e7dd631** · US · p=48 · deadline=2026-12-07T18:20:00+00:00 · blockers=none · Locklizard DRM
 - **TED:804136-2026** · MKD · p=48 · deadline=2026-12-08T14:30:00+00:00 · blockers=none · North Macedonia – Servers – Server units and software licenses
 - **CA:BPM026947/35517** · CA · p=48 · deadline=2026-12-08T15:00:00+00:00 · blockers=none · Splunk Maintenance and Support Request for Quotation (RFQ)
 - **TED:778984-2026** · FIN · p=48 · deadline=2026-12-09T00:00:00+00:00 · blockers=none · Finland – Software package and information systems – Crypto Asset Tax Calculation Solution
@@ -198,6 +194,10 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **US-SAM:26e3dafb9935472499c3366442f52573** · US · p=48 · deadline=2026-12-11T18:00:00+00:00 · blockers=none · PIMC - Fire Alarm Replacement Services
 - **US-SAM:c0d1877fdc934ce89d51c4cfa379045e** · US · p=48 · deadline=2026-12-11T23:00:00+00:00 · blockers=none · IT Solution for UIN
 - **TED:837601-2026** · NLD · p=48 · deadline=2026-12-14T11:00:00+00:00 · blockers=none · Netherlands – Air traffic control software package – UTM Drone Flight Planning Tool
+- **CA:BPM027005/35641** · CA · p=48 · deadline=2026-12-14T14:00:00+00:00 · blockers=none · HIP RedHat Renewal for IRCC
+- **US-SAM:edfb36550be04331b8fe8d0972b15585** · US · p=48 · deadline=2026-12-15T00:00:00+00:00 · blockers=none · Concurrent Real-Time iHawk Systems, RedHawk Software Licenses, and Annual Maintenance/Warranty
+- **TED:750821-2026** · NLD · p=48 · deadline=2026-12-15T01:00:00+00:00 · blockers=none · Netherlands – Air traffic control software package – UTM Drone Flight Planning Tool
+- **CA:BPM027033/35695** · CA · p=48 · deadline=2026-12-17T02:00:00+00:00 · blockers=none · Red Hat Enterprise Linux for DND
 
 ## transcription
 - **CA:20261307-IRB** · CA · p=38 · deadline=2026-12-21T14:00:00+00:00 · blockers=none · French Transcription Services - IRB
@@ -224,6 +224,7 @@ Review-order evidence only. No candidate is GREEN before DCE.
 
 ## video_media
 - **TED:761518-2026** · FRA · p=68 · deadline=2027-01-08T01:00:00+00:00 · blockers=none · France – Motion picture and video tape production and related services – Restauration, numérisation et sauvegarde de films cinématographiques et prestations associées
+- **TED:852270-2026** · NOR · p=48 · deadline=2027-01-06T11:00:00+00:00 · blockers=none · Norway – Business and management consultancy and related services – Framework agreement communication services 2027
 - **US-SAM:0fa307072bdf4dd29ae846fa6ddae2c6** · US · p=45 · deadline=2026-12-09T17:00:00+00:00 · blockers=SOLE_SOURCE_OR_OEM · 7E20--508-27-1-190-0020 | Wacom Cintiq Pro 27 REPOST OF 36C24727Q0101
 - **GR-KHMDHS:26PROC020356542** · GR · p=40 · deadline=2026-12-09T14:00:00+00:00 · blockers=none · Πρόσκληση υποβολής προσφοράς για υπηρεσίες υλοποίησης πολιτιστικών δράσεων στον σταθμό του Συντάγματος ΣΧΕΤΙΚΑ: 1) MR-953049
 - **TED:844926-2026** · BGR · p=40 · deadline=2027-01-06T02:00:00+00:00 · blockers=none · Bulgaria – Motion picture and video production services – „Информационни и комуникационни дейности по мярка за подкрепа "Подобрено качество на въздуха чрез модернизирана и призната национална система за измерване на качеството на въздуха и научни партньорства (ModAIRn)"
@@ -232,12 +233,10 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **TED:846859-2026** · IRL · p=40 · deadline=2027-01-15T14:00:00+00:00 · blockers=none · Ireland – Event services – AU3993F - Audio-Visual, Lighting, Staging and Event Management Services at Trinity College Dublin
 
 ## web_cms
-- **TED:776841-2026** · FRA · p=73 · deadline=2026-12-07T16:00:00+00:00 · blockers=none · France – Computer-related services – Hébergement du site internet et applications associées de Lyon Métropole Habitat
 - **TED:808178-2026** · FRA · p=73 · deadline=2026-12-18T11:00:00+00:00 · blockers=none · France – World wide web (www) site design services – MARCHE DE REFONTE ET MAINTENANCE DU SITE INTERNET ACCORARENA.COM
 - **TED:825043-2026** · DEU · p=71 · deadline=2026-12-30T22:59:59+00:00 · blockers=none · Germany – Advertising and marketing services – Agenturleistungen für Werbemaßnahmen und den Betrieb und die Pflege von Internetauftritten bei der MBW
 - **TED:834276-2026** · FRA · p=71 · deadline=2027-01-08T11:00:00+00:00 · blockers=none · France – World wide web (www) site design services – Marché de prestations de conception, de réalisation, d'intégration, de migration, d'hébergement, d'exploitation et de maintenance d'applications web portant sur le site internet operadeparis.fr, la plateforme POP, la web app de visite
 - **TED:753953-2026** · FRA · p=69 · deadline=2027-01-10T10:00:00+00:00 · blockers=none · France – World wide web (www) site design services – Reprise, développement, évolutions, hébergement et maintenance en conditions opérationnelles de l’offre WebSite Factory.
-- **TED:773434-2026** · FRA · p=67 · deadline=2026-12-08T11:00:00+00:00 · blockers=none · France – Maintenance of information technology software – Hébergement, maintenance curative et évolutive du site Internet PASS Autocar et du logiciel Autogare
 - **FR-BOAMP:26-102613** · FR · p=67 · deadline=2026-12-11T12:00:00+00:00 · blockers=none · Refonte, développement, maintenance et prestations associées pour le site internet du Chu de Bordeaux Le présent marché est un accord-cadre composite qui se décompose co
 - **TED:754635-2026** · FRA · p=67 · deadline=2026-12-11T13:00:00+00:00 · blockers=none · France – Maintenance of information technology software – PRESTATIONS DE MAINTENANCE ET D’HEBERGEMENT RELATIVES AUX APPLICATIONS SITE INTERNET AMF ET AMF PROTECT EPARGNE
 - **FR-BOAMP:26-115191** · FR · p=67 · deadline=2026-12-18T12:00:00+00:00 · blockers=none · maintenance site internet
@@ -252,4 +251,6 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **FR-BOAMP:26-106967** · FR · p=61 · deadline=UNKNOWN · blockers=none · Accord-cadre mono-attributaire portant sur des prestations de tierce maintenance applicative du site internet institutionnel d'Audencia
 - **FR-BOAMP:26-107505** · FR · p=61 · deadline=UNKNOWN · blockers=none · Hébergement, maintenance curative et évolutive du site Internet PASS Autocar et du logiciel Autogare
 - **FR-BOAMP:26-115471** · FR · p=61 · deadline=UNKNOWN · blockers=none · Marché de prestations de conception, de réalisation, d'intégration, de migration, d'hébergement, d'exploitation et de maintenance d'applications web portant sur le site internet operadeparis.fr, la pl
+- **FR-BOAMP:26-83037** · FR · p=61 · deadline=UNKNOWN · blockers=none · Conception, réalisation, mise en production, maintenance et évolution du futur site internet de la CNCCFP
+- **FR-BOAMP:26-87590** · FR · p=61 · deadline=UNKNOWN · blockers=none · Hébergement et maintenance du site internet de la Société du Canal Seine Nord Europe
 
