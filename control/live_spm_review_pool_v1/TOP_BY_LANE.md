@@ -225,7 +225,6 @@ Review-order evidence only. No candidate is GREEN before DCE.
 ## video_media
 - **TED:761518-2026** · FRA · p=68 · deadline=2027-01-08T01:00:00+00:00 · blockers=none · France – Motion picture and video tape production and related services – Restauration, numérisation et sauvegarde de films cinématographiques et prestations associées
 - **TED:852270-2026** · NOR · p=48 · deadline=2027-01-06T11:00:00+00:00 · blockers=none · Norway – Business and management consultancy and related services – Framework agreement communication services 2027
-- **US-SAM:0fa307072bdf4dd29ae846fa6ddae2c6** · US · p=45 · deadline=2026-12-09T17:00:00+00:00 · blockers=SOLE_SOURCE_OR_OEM · 7E20--508-27-1-190-0020 | Wacom Cintiq Pro 27 REPOST OF 36C24727Q0101
 - **TED:844926-2026** · BGR · p=40 · deadline=2027-01-06T02:00:00+00:00 · blockers=none · Bulgaria – Motion picture and video production services – „Информационни и комуникационни дейности по мярка за подкрепа "Подобрено качество на въздуха чрез модернизирана и призната национална система за измерване на качеството на въздуха и научни партньорства (ModAIRn)"
 - **TED:855092-2026** · NOR · p=40 · deadline=2027-01-06T11:00:00+00:00 · blockers=none · Norway – Business and management consultancy and related services – Framework agreement communication services 2027
 - **TED:812031-2026** · NLD · p=40 · deadline=2027-01-15T00:00:00+00:00 · blockers=none · Netherlands – Machinery for working plastics – Turnkey delivery and maintenance of a combined multilayer blown and cast film system
