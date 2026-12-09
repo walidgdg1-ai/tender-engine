@@ -1,38 +1,29 @@
 {
   "schema": "GPT_DCE_PROVENANCE_OVERRIDES_V3_EXACT_SHARD_PACK",
-  "updated_at": "2026-12-08T15:55:00.472536+00:00",
+  "updated_at": "2026-12-09T18:24:28.442239+00:00",
   "override_count": 161,
-  "refreshed_this_run": [
-    {
-      "candidate_id": "TED:790327-2026",
-      "source_dce_run_id": 47930873088,
-      "source_shard": 2,
-      "transport": "WORKFLOW_ARTIFACT",
-      "attributed": 88,
-      "unattributed": 0,
-      "raw_machine_snippets": 0,
-      "documents": 1,
-      "documents_with_source_url": 1
-    },
-    {
-      "candidate_id": "MT-EPPS:14291107",
-      "source_dce_run_id": 47930873088,
-      "source_shard": 14,
-      "transport": "WORKFLOW_ARTIFACT",
-      "attributed": 247,
-      "unattributed": 0,
-      "raw_machine_snippets": 158,
-      "documents": 11,
-      "documents_with_source_url": 1
-    }
-  ],
+  "refreshed_this_run": [],
   "failures_this_run": [
     {
       "candidate_id": "IE:9391313",
       "source_dce_run_id": 44580039881,
       "source_shard": 4,
-      "workflow_artifact_error": "RuntimeError('workflow artifact download failed rc=1: no valid artifacts found to download\\n')",
-      "release_fallback_error": "RuntimeError('release asset download failed dce-harvest-44580039881/dce-canonical-packs-manifest.json rc=1: no assets match the file pattern\\n')"
+      "workflow_artifact_error": "RuntimeError('workflow artifact download failed rc=1: error fetching artifacts: HTTP 403: API rate limit exceeded for installation. If you reach out to GitHub Support for help, please include the request ID FC90:884A9:3E7F69:B2B335:6B199CDB and timestamp 2026-12-09 18:24:27 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (https://api.github.com/repos/walidgdg1-ai/tender-engine/actions/runs/44580039881/artifacts?per_page=100)\\n')",
+      "release_fallback_error": "RuntimeError('release asset download failed dce-harvest-44580039881/dce-canonical-packs-manifest.json rc=1: release not found\\n')"
+    },
+    {
+      "candidate_id": "TED:790327-2026",
+      "source_dce_run_id": 47930873088,
+      "source_shard": 2,
+      "workflow_artifact_error": "RuntimeError('workflow artifact download failed rc=1: error fetching artifacts: HTTP 403: API rate limit exceeded for installation. If you reach out to GitHub Support for help, please include the request ID FC93:3220EC:421C50:BD021B:6B199CDB and timestamp 2026-12-09 18:24:27 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (https://api.github.com/repos/walidgdg1-ai/tender-engine/actions/runs/47930873088/artifacts?per_page=100)\\n')",
+      "release_fallback_error": "RuntimeError('release asset download failed dce-harvest-47930873088/dce-canonical-packs-manifest.json rc=1: release not found\\n')"
+    },
+    {
+      "candidate_id": "MT-EPPS:14291107",
+      "source_dce_run_id": 47930873088,
+      "source_shard": 14,
+      "workflow_artifact_error": "RuntimeError('workflow artifact download failed rc=1: error fetching artifacts: HTTP 403: API rate limit exceeded for installation. If you reach out to GitHub Support for help, please include the request ID FC96:329196:3F1D29:B3FCF3:6B199CDB and timestamp 2026-12-09 18:24:28 UTC. For more on scraping GitHub and how it may affect your rights, please review our Terms of Service (https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) (https://api.github.com/repos/walidgdg1-ai/tender-engine/actions/runs/47930873088/artifacts?per_page=100)\\n')",
+      "release_fallback_error": "RuntimeError('release asset download failed dce-harvest-47930873088/dce-canonical-packs-manifest.json rc=1: release not found\\n')"
     }
   ],
   "overrides": {
