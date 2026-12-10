@@ -6,6 +6,7 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **TED:801085-2026** · FRA · p=62 · deadline=2027-01-04T14:00:00+00:00 · blockers=none · France – Computer-related services – Fourniture et maintenance d'équipements de numérisation et prestations associées
 - **TED:829916-2026** · FRA · p=62 · deadline=2027-01-11T01:00:00+00:00 · blockers=none · France – Archiving services – Prestations d'archivage pour les besoins de Sia Habitat, Escaut Habitat, SIGH et la SA de l'Oise
 - **TED:850442-2026** · FRA · p=62 · deadline=2027-01-15T01:00:00+00:00 · blockers=none · France – Building surveying services – MISSIONS DE RELEVÉS POUR LA NUMÉRISATION ET DE RÉALISATION DE MAQUETTES NUMÉRIQUES BIM 3D ET DE PLANS 2D DU PATRIMOINE IMMOBILIER ET FONCIER DU DÉPARTEMENT DU VAR POUR INTÉGRATION DANS LE LOGICIEL D'EXPLOITATION AS-TECH
+- **TED:858834-2026** · FRA · p=62 · deadline=2027-01-20T01:00:00+00:00 · blockers=none · France – Provision of services to the community – Prestations de numérisation des demandes d'urbanisme, enseignes, préenseignes et publicité adressées aux communes membres de l'EPCI de Mauges Communauté
 - **TED:785673-2026** · FRA · p=60 · deadline=2026-12-14T01:00:00+00:00 · blockers=none · France – Scanning services – NUMERISATION DE DOSSIERS - ACCORD CADRE MONO-ATTRIBUTAIRE A BONS DE COMMANDE
 - **TED:810482-2026** · FRA · p=60 · deadline=2026-12-24T01:00:00+00:00 · blockers=none · France – Printing and distribution services – Réalisation, impression et distribution du magazine de Saint-Brieuc Armor Agglomération
 - **TED:823748-2026** · FRA · p=60 · deadline=2026-12-28T01:00:00+00:00 · blockers=none · France – Printing and delivery services – CONCEPTION, RÉALISATION, IMPRESSION ET LIVRAISON DU MAGAZINE MUNICIPAL ET ENCARTAGE DE L’AGENDA CULTUREL
@@ -13,6 +14,7 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **TED:849846-2026** · FRA · p=60 · deadline=2027-01-06T01:00:00+00:00 · blockers=none · France – Composition services – Réalisation, impression et distribution du magazine de la Communauté urbaine Grand Paris Seine et Oise (GPSEO)
 - **TED:764550-2026** · FRA · p=58 · deadline=2026-12-14T01:00:00+00:00 · blockers=none · France – Documentation services – Mise en place d'une solution de dématérialisation et de correction en ligne sécurisée des épreuves écrites et orales du Concours Commun Mines-Ponts et des épreuves écrites de la procédure d'admission sur titre GEI-UNIV
 - **TED:811958-2026** · FRA · p=58 · deadline=2026-12-21T02:00:00+00:00 · blockers=none · France – Data-processing services – Prestations de numérisation et d'océrisation de documents d'archives 2027-2031
+- **TED:859488-2026** · FRA · p=58 · deadline=2027-01-11T23:00:00+00:00 · blockers=none · France – Plotters – Acquisition d'une chaine d'impression et de finitions haute performance avec accessoires et consommables, de formations et maintien en condition opérationnelle associés au profit de l'Etablissement Géographique Interarmées de Creil
 - **TED:847192-2026** · FRA · p=58 · deadline=2027-01-15T01:00:00+00:00 · blockers=none · France – Miscellaneous printed matter – Accord-cadre avec émission de bon de commande, relatif à l'impression et la livraison d'étiquettes indéchirables, pour l'étiquetage de plants, sur toute la France, entre la notification et le 31 décembre 2028
 - **TED:826443-2026** · FRA · p=58 · deadline=2027-01-20T01:00:00+00:00 · blockers=none · France – Toner cartridges – Accord cadre relatif à la fourniture de consommables pours systèmes d'impression, de numémérisation et d'impression 3D
 - **FR-BOAMP:26-110176** · FR · p=56 · deadline=2026-12-14T12:00:00+00:00 · blockers=none · IMPRESSION ET LIVRAISON DES REVUES MUNICIPALES ET DES DOCUMENTS D’INFORMATIONS DE LA VILLE DE NEMOURS
@@ -21,8 +23,6 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **FR-BOAMP:26-112625** · FR · p=56 · deadline=2026-12-15T12:00:00+00:00 · blockers=none · Impression des documents promotionnels de Pévèle Carembault
 - **FR-BOAMP:26-111301** · FR · p=56 · deadline=2026-12-16T11:00:00+00:00 · blockers=none · Impression des éditions de Jura Tourisme et Attractivité
 - **FR-BOAMP:26-111981** · FR · p=56 · deadline=2026-12-16T11:00:00+00:00 · blockers=none · Accord-cadre à bons de commande pour l'impression des éditions de Jura Tourisme et Attractivité
-- **FR-BOAMP:26-111659** · FR · p=56 · deadline=2026-12-18T12:00:00+00:00 · blockers=none · Impression des supports de communication
-- **FR-BOAMP:26-114683** · FR · p=56 · deadline=2026-12-18T12:00:00+00:00 · blockers=none · Impression et livraison du journal municipal
 
 ## accessibility
 - **TED:209183-2024** · FRA · p=72 · deadline=UNKNOWN · blockers=none · France – Miscellaneous software development services and computer systems – Mise à disposition d’une solution de gestion de remboursement des frais de déplacements professionnels en mode software as a service et de prestations associées
@@ -68,19 +68,20 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **TED:841846-2026** · FRA · p=64 · deadline=2027-01-11T01:00:00+00:00 · blockers=none · France – Graphic design services – Conception graphique de certains supports de communication du GHT de Psychiatrie du Nord Pas-de-Calais
 - **FR-BOAMP:26-116602** · FR · p=64 · deadline=2027-01-11T11:00:00+00:00 · blockers=none · Conception graphique de certains supports de communication du GHT de Psychiatrie du Nord Pas-de-Calais
 - **FR-BOAMP:26-112162** · FR · p=64 · deadline=2027-01-13T11:00:00+00:00 · blockers=none · Mise en page et impression du magazine d'information et distribution du magazine d'information et autres supports - Communauté de communes Granville Terre et Mer
+- **FR-BOAMP:26-119592** · FR · p=64 · deadline=2027-01-14T12:00:00+00:00 · blockers=none · Signalisation cyclable, supports de signalétique touristiques / de services et patrimoniaux : Etude d'implantation et conception graphique
 - **FR-BOAMP:26-105321** · FR · p=58 · deadline=UNKNOWN · blockers=none · Mise en page du magazine Topo de la Bml - Relance
 - **FR-BOAMP:26-86431** · FR · p=58 · deadline=UNKNOWN · blockers=none · Magazine municipal, Agenda et Plan de ville de la Commune de Privas : Conception, mise en page, régie publicitaire, impression, façonnage et livraison sans diffusion
 - **FR-BOAMP:26-91257** · FR · p=58 · deadline=UNKNOWN · blockers=none · Refonte de la maquette graphique et mise en page du magazine de Saint-Malo Agglomération
 - **FR-BOAMP:26-92126** · FR · p=58 · deadline=UNKNOWN · blockers=none · Refonte graphique de la maquette, réalisation de la mise en page et d'impression du magazine municipal
 - **FR-BOAMP:26-92654** · FR · p=58 · deadline=UNKNOWN · blockers=none · Refonte graphique de la maquette, réalisation de la mise en page et d'impression du magazine municipal
 - **TED:665833-2026** · CHE · p=54 · deadline=2027-01-12T01:00:00+00:00 · blockers=none · Switzerland – Data services – (26163) 998 Technikpartner WEB
-- **CH-SIMAP:390cdb30-9e68-4c25-bed9-8384e4a366cc** · CH · p=54 · deadline=2027-01-12T22:59:00+00:00 · blockers=none · (26163) 998 Partenaire technique WEB
 
 ## digitization
 - **TED:209183-2024** · FRA · p=72 · deadline=UNKNOWN · blockers=none · France – Miscellaneous software development services and computer systems – Mise à disposition d’une solution de gestion de remboursement des frais de déplacements professionnels en mode software as a service et de prestations associées
 - **TED:794462-2026** · DEU · p=48 · deadline=2026-12-10T22:45:00+00:00 · blockers=none · Germany – Printing services – Rahmenvereinbarung über die Produktion, Druck, Lagerung und Versand von Flyern, Broschüren und sonstige Printmedien
 - **DE-DOE:16e5233e-0efc-4938-b4fb-6d0f3a3fad4a:01** · DE · p=48 · deadline=2026-12-21T08:30:00+00:00 · blockers=none · Rahmenvereinbarung über die Produktion, Druck, Lagerung und Versand von Flyern, Broschüren und sonstige Printmedien
 - **TED:848901-2026** · CZE · p=40 · deadline=2027-01-05T01:00:00+00:00 · blockers=none · Czechia – Servers – eGovernment - AISA MB - HW
+- **TED:859676-2026** · ESP · p=40 · deadline=2027-01-18T01:00:00+00:00 · blockers=none · Spain – Security cameras – Suministro, instalación y mantenimiento de ocho cámaras de lectura de matrículas OCR LPR y cuatro cámaras de videovigilancia en accesos de San Isidro y Médano, Municipio de Granadilla de Abona.
 - **TED:783293-2026** · POL · p=38 · deadline=2026-12-15T01:00:00+00:00 · blockers=none · Poland – Services related to printing – 48 miesięczna usługa wydruku wraz z systemem drukowania centralnego, obejmującego flotę urządzeń wielofunkcyjnych i drukarek (sprzęt) oraz systemy rozliczania kosztów, wydruku podążającego, monitoringu stanu urządzeń, optycznego rozpoznawania znaków”.
 - **PL-BZP:08df55f8-8188-f49a-70de-230001627622** · PL · p=38 · deadline=2026-12-18T09:00:00+00:00 · blockers=none · Dostawa licencji oprogramowania graficznego dla Katolickiego Uniwersytetu Lubelskiego Jana Pawła II.
 - **PL-BZP:08df55e3-5571-2766-70de-23000162711a** · PL · p=38 · deadline=2026-12-21T09:00:00+00:00 · blockers=none · Sukcesywna dostawa leków, płynów do przetoczeń, środków żywienia specjalnego, pasków testowych do pomiaru cukru dla potrzeb Opolskiego Centrum Rehabilitacji w Korfantowie Sp. z o.o.
@@ -132,10 +133,10 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **TED:823921-2026** · FRA · p=66 · deadline=2027-01-04T01:00:00+00:00 · blockers=none · France – Printing and related services – Prestations d'impression et de réalisation de supports de communication
 - **TED:850993-2026** · FRA · p=66 · deadline=2027-01-08T01:00:00+00:00 · blockers=none · France – Printing and related services – Prestations d'impression et de réalisation de supports de communication
 - **TED:804311-2026** · FRA · p=66 · deadline=2027-01-11T01:00:00+00:00 · blockers=none · France – Printing services – IMPRESSION DES SUPPORTS DE COMMUNICATION POUR LES BESOINS DE LA CAPL ET DE SA REGIE PALM BUS
-- **FR-BOAMP:26-108572** · FR · p=64 · deadline=2026-12-10T17:00:00+00:00 · blockers=none · Mise sous pli de documents de tous types pour les besoins du Département
 - **TED:783512-2026** · FRA · p=64 · deadline=2026-12-11T01:00:00+00:00 · blockers=none · France – Printing and delivery services – Prestations d'impression du magazine municipal et des supports de communication
 - **FR-BOAMP:26-108901** · FR · p=64 · deadline=2026-12-11T11:00:00+00:00 · blockers=none · Prestations d'impression du magazine municipal et des supports de communication
 - **FR-BOAMP:26-110475** · FR · p=64 · deadline=2026-12-11T12:00:00+00:00 · blockers=none · Travaux d'impression de supports de communication et documents administratifs (une année reconductible trois fois une année) Marché AG n° 7/2026
+- **FR-BOAMP:26-112931** · FR · p=64 · deadline=2026-12-14T17:00:00+00:00 · blockers=none · Prestations d’impression et de façonnage de documents de communication et administratifs pour le SMITOM du nord Seine-et-Marne
 
 ## promo_goods
 - **TED:805980-2026** · FRA · p=60 · deadline=2026-12-17T01:00:00+00:00 · blockers=none · France – Exhibition, fair and congress organisation services – Prestations de gestion et d'exploitation des stands modulaires d'OPCO Mobilités
@@ -145,10 +146,11 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **TED:808364-2026** · ITA · p=58 · deadline=2026-12-14T11:00:00+00:00 · blockers=none · Italy – Public relations services – TECHNICAL SPECIFICATIONS AND SELECTION PROCEDURE FOR THE BODY RESPONSIBLE FOR IMPLEMENTING THE SIMPLE PROGRAMME FOR THE INFORMATION AND PROMOTION OF AGRICULTURAL PRODUCTS IN THIRD-COUNTRY MARKETS: USA – CANADA
 - **TED:426994-2026** · FRA · p=56 · deadline=2026-12-31T01:00:00+00:00 · blockers=none · France – Information and promotion products – FOURNITURE DE GOODIES
 - **FR-BOAMP:26-116514** · FR · p=54 · deadline=2026-12-15T12:00:00+00:00 · blockers=none · Fourniture d'objets publicitaires, de communication, de produits dérivés Tisséo, et prestations associées
+- **FR-BOAMP:26-119196** · FR · p=48 · deadline=UNKNOWN · blockers=none · Fourniture d'objets publicitaires, de communication, de produits dérivés Tisséo, et prestations associées
 
 ## research_surveys
-- **US-SAM:4ee03cb045344d9898bd0b1f67b0177d** · US · p=55 · deadline=2026-12-09T18:00:00+00:00 · blockers=SOLE_SOURCE_OR_OEM · Springshare LibApps Cloud Software Subscriptions
 - **US-SAM:9afdd093aabb457c9567b81254be64e4** · US · p=47 · deadline=2026-12-11T17:00:00+00:00 · blockers=SOURCES_SOUGHT_OR_RFI · DE10--eCAMS Market Research RFI
+- **US-SAM:5b36db96b66145cda0066ba9153e8e9b** · US · p=47 · deadline=2026-12-15T16:00:00+00:00 · blockers=SOLE_SOURCE_OR_OEM · 6515-- BIONESS INTEGRATED THERAPY SYSTEM Sole Source
 - **US-SAM:1bc73cdeb55b46c8b49f3e3af562b2f7** · US · p=47 · deadline=2026-12-15T17:00:00+00:00 · blockers=SOURCES_SOUGHT_OR_RFI · Request for Information - Radio Frequency Identification
 - **US-SAM:1dfddbe3ad594d4084bfe5992da0af7c** · US · p=47 · deadline=2026-12-15T17:00:00+00:00 · blockers=SOURCES_SOUGHT_OR_RFI · Request for Information - Radio Frequency Identification
 - **US-SAM:87fd7c07b9ae45adb1b220d67cb6c491** · US · p=47 · deadline=2026-12-18T21:00:00+00:00 · blockers=SOURCES_SOUGHT_OR_RFI · Military Virtual Training Environment (MVTE)
@@ -156,6 +158,7 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **US-SAM:8f2c81e8b86f44d59ee4540988491b3a** · US · p=47 · deadline=2026-12-22T20:00:00+00:00 · blockers=SOURCES_SOUGHT_OR_RFI · REQUEST FOR INFORMATION (RFI) FOR GROUP 1 AND GROUP 2 UNMANNED AIRCRAFT SYSTEM (UAS) TRAINING, MISSION PLANNING, MISSION REHEARSAL, SIMULATION, AND QUALIFICATION MANAGEMENT SYSTEMS
 - **US-SAM:f2fb6bafa6ec4f72aeba3231e4961a44** · US · p=47 · deadline=2026-12-22T20:00:00+00:00 · blockers=SOURCES_SOUGHT_OR_RFI · REQUEST FOR INFORMATION (RFI) FOR GROUP 1 AND GROUP 2 UNMANNED AIRCRAFT SYSTEM (UAS) TRAINING, MISSION PLANNING, MISSION REHEARSAL, SIMULATION, AND QUALIFICATION MANAGEMENT SYSTEMS
 - **US-SAM:fa59c8d3be7b4ea98fb6372bc9f99ccc** · US · p=47 · deadline=2026-12-22T20:00:00+00:00 · blockers=SOURCES_SOUGHT_OR_RFI · REQUEST FOR INFORMATION (RFI) FOR GROUP 1 AND GROUP 2 UNMANNED AIRCRAFT SYSTEM (UAS) TRAINING, MISSION PLANNING, MISSION REHEARSAL, SIMULATION, AND QUALIFICATION MANAGEMENT SYSTEMS
+- **US-SAM:42efc23f65314888a432d3cde4c7be95** · US · p=47 · deadline=2026-12-24T23:00:00+00:00 · blockers=SOLE_SOURCE_OR_OEM · iPerformX MissionXR F-35A Simulation Software Licenses and Hardware Integration
 - **US-SAM:a7c7efc9e3ee491a9b3bafbf52a185ac** · US · p=46 · deadline=2026-12-11T04:00:00+00:00 · blockers=none · 48--VLV, REGUL PRESSURE
 - **US-SAM:600861129010497c8121548cb027ecff** · US · p=46 · deadline=2026-12-11T17:00:00+00:00 · blockers=none · Self-Contained Breathing apparatus (SCBAs) for NOA
 - **US-SAM:9d4df4a665a34fb0ae470ea201ee79af** · US · p=46 · deadline=2026-12-11T20:00:00+00:00 · blockers=none · 59--DIP LOOP CAB 46FT
@@ -166,13 +169,11 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **US-SAM:0044ee8156ce4eb28911764782010196** · US · p=46 · deadline=2026-12-14T04:00:00+00:00 · blockers=none · 59--ANTENNA, IN REPAIR/MODIFICATION OF
 - **US-SAM:28e74cb984804598bf86cf3ffaa2a6a5** · US · p=46 · deadline=2026-12-14T04:00:00+00:00 · blockers=none · 48--VALVE,LINEAR,DIRECT, IN REPAIR/MODIFICATION OF
 - **US-SAM:2a2c4615a22a421691a198a9b82a2a1c** · US · p=46 · deadline=2026-12-14T04:00:00+00:00 · blockers=none · 59--SENSOR SYSTEM, THER, IN REPAIR/MODIFICATION OF
-- **US-SAM:2b3a8a342084435daa9f29e850729212** · US · p=46 · deadline=2026-12-14T04:00:00+00:00 · blockers=none · 70--DISPLAY UNIT, IN REPAIR/MODIFICATION OF
 
 ## social_marketing
 - **TED:350690-2026** · DEU · p=46 · deadline=2030-02-19T23:00:59+00:00 · blockers=none · Germany – Advertising and marketing services – Development of Technical Aviation Safety Promotion Content
 - **TED:777635-2026** · DEU · p=44 · deadline=2026-12-11T01:00:00+00:00 · blockers=none · Germany – Data collection and collation services – Media Suite - Media Monitoring & Social Media Content Management
 - **TED:827543-2026** · DEU · p=44 · deadline=2026-12-11T01:00:00+00:00 · blockers=none · Germany – Data collection and collation services – Media Suite - Media Monitoring & Social Media Content Management
-- **GR-KHMDHS:26PROC020350253** · GR · p=40 · deadline=2026-12-10T11:00:00+00:00 · blockers=none · Πρόσκληση για κατάθεση προσφοράς για την Παροχή Υπηρεσιών Social Media Management και Social Media Advertising
 - **UK_FTS_OCDS:108199-2026** · GB · p=40 · deadline=2026-12-15T12:00:00+00:00 · blockers=none · Glasgow Business Growth Framework - Phase 4
 - **MT-EPPS:14295087** · MT · p=40 · deadline=2026-12-16T08:30:00+00:00 · blockers=none · SPD3/2026/073 - TENDER FOR THE PROVISION OF DIGITAL MARKETING SERVICES TO PROMOTE GOZO AS A HOLIDAY DESTINATION
 - **TED:672048-2023** · BEL · p=40 · deadline=UNKNOWN · blockers=none · Belgium – Marketing management consultancy services – Employer Branding
@@ -180,14 +181,15 @@ Review-order evidence only. No candidate is GREEN before DCE.
 ## software_resale
 - **TED:836733-2026** · FIN · p=58 · deadline=2026-12-14T11:00:00+00:00 · blockers=none · Finland – Surveying, hydrographic, oceanographic and hydrological instruments and appliances – Purchase of a high-quality autonomous underwater vehicle (glider)
 - **FI-HILMA:63536** · FI · p=56 · deadline=2026-12-29T11:00:00+00:00 · blockers=none · Purchase of a high-quality autonomous underwater vehicle (glider)
-- **US-SAM:4ee03cb045344d9898bd0b1f67b0177d** · US · p=55 · deadline=2026-12-09T18:00:00+00:00 · blockers=SOLE_SOURCE_OR_OEM · Springshare LibApps Cloud Software Subscriptions
 - **TED:795601-2026** · IRL · p=50 · deadline=2026-12-18T12:00:00+00:00 · blockers=none · Ireland – License management software package – Supplier to provide VMware Cloud Foundation software licences and support and associated Environmental services pursuant to a contract.
+- **CF:ocds-b5fd17-e0c028a0-17a9-4dc3-8da7-b8f095b56aca** · GB · p=50 · deadline=2026-12-21T15:00:00+00:00 · blockers=none · Reprocurement - ServiceNow Licenses
 - **TED:846256-2026** · NOR · p=50 · deadline=2026-12-24T11:00:00+00:00 · blockers=none · Norway – Software supply services – Software licences and operative customer consultancy services
 - **TED:823241-2026** · BEL · p=50 · deadline=2027-01-25T01:00:00+00:00 · blockers=none · Belgium – Computer equipment and supplies – Timestamping
 - **TED:699650-2026** · NOR · p=50 · deadline=2032-11-22T11:00:00+00:00 · blockers=none · Norway – Network equipment – Dynamic purchasing system for supplementary procurements, assistance and consultancy services for network systems and equipment.
 - **TED:545005-2024** · NOR · p=50 · deadline=2034-10-31T11:00:00+00:00 · blockers=none · Norway – Software package and information systems – Dynamic purchasing system for software licences
 - **US-SAM:2e1bfb153fbf3e898a9cbd1b0e255ae2** · US · p=50 · deadline=UNKNOWN · blockers=none · 70--Endgame software subscription renewals
 - **US-SAM:26e3dafb9935472499c3366442f52573** · US · p=48 · deadline=2026-12-11T18:00:00+00:00 · blockers=none · PIMC - Fire Alarm Replacement Services
+- **US-SAM:2f1ebb0844f247b09def127aff651284** · US · p=48 · deadline=2026-12-11T22:00:00+00:00 · blockers=none · MicroFocus Software Subscriptions
 - **US-SAM:c0d1877fdc934ce89d51c4cfa379045e** · US · p=48 · deadline=2026-12-11T23:00:00+00:00 · blockers=none · IT Solution for UIN
 - **TED:837601-2026** · NLD · p=48 · deadline=2026-12-14T11:00:00+00:00 · blockers=none · Netherlands – Air traffic control software package – UTM Drone Flight Planning Tool
 - **CA:BPM027005/35641** · CA · p=48 · deadline=2026-12-14T14:00:00+00:00 · blockers=none · HIP RedHat Renewal for IRCC
@@ -197,7 +199,6 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **CA:BPM027033/35695** · CA · p=48 · deadline=2026-12-17T02:00:00+00:00 · blockers=none · Red Hat Enterprise Linux for DND
 - **TED:856699-2026** · FIN · p=48 · deadline=2026-12-17T10:00:00+00:00 · blockers=none · Finland – Software package and information systems – Altair Hyperworks software licence units
 - **TED:681208-2026** · FRA · p=48 · deadline=2026-12-18T01:00:00+00:00 · blockers=none · France – Miscellaneous software package and computer systems – Acquisition de licences logicielles permettant l’extension de la plateforme collaborative de modélisation 3D, de gestion de projets et de simulation « Dassault Systèmes 3DEXPERIENCE », déjà utilisée au sein de l’Université d’Aix – Marseille
-- **CA:BPM026997/35616** · CA · p=48 · deadline=2026-12-18T11:00:00+00:00 · blockers=none · Alteryx Designer & Intelligence for CRTC
 
 ## transcription
 - **CA:20261307-IRB** · CA · p=38 · deadline=2026-12-21T14:00:00+00:00 · blockers=none · French Transcription Services - IRB
@@ -225,8 +226,10 @@ Review-order evidence only. No candidate is GREEN before DCE.
 ## video_media
 - **TED:761518-2026** · FRA · p=68 · deadline=2027-01-08T01:00:00+00:00 · blockers=none · France – Motion picture and video tape production and related services – Restauration, numérisation et sauvegarde de films cinématographiques et prestations associées
 - **TED:852270-2026** · NOR · p=48 · deadline=2027-01-06T11:00:00+00:00 · blockers=none · Norway – Business and management consultancy and related services – Framework agreement communication services 2027
+- **TED:858965-2026** · POL · p=40 · deadline=2026-12-29T01:00:00+00:00 · blockers=none · Poland – Information film production – Kompleksowa obsługa i prowadzenie Telewizji Małopolskiej
 - **TED:844926-2026** · BGR · p=40 · deadline=2027-01-06T02:00:00+00:00 · blockers=none · Bulgaria – Motion picture and video production services – „Информационни и комуникационни дейности по мярка за подкрепа "Подобрено качество на въздуха чрез модернизирана и призната национална система за измерване на качеството на въздуха и научни партньорства (ModAIRn)"
 - **TED:855092-2026** · NOR · p=40 · deadline=2027-01-06T11:00:00+00:00 · blockers=none · Norway – Business and management consultancy and related services – Framework agreement communication services 2027
+- **TED:858574-2026** · BEL · p=40 · deadline=2027-01-13T22:59:59+00:00 · blockers=none · Belgium – Software package and information systems – Framework Contract for CATE 2027 (Computer Assisted Translation Environment)
 - **TED:812031-2026** · NLD · p=40 · deadline=2027-01-15T00:00:00+00:00 · blockers=none · Netherlands – Machinery for working plastics – Turnkey delivery and maintenance of a combined multilayer blown and cast film system
 - **TED:842295-2026** · NLD · p=40 · deadline=2027-01-15T00:00:00+00:00 · blockers=none · Netherlands – Machinery for working plastics – Turnkey delivery and maintenance of a combined multilayer blown and cast film system
 - **TED:846859-2026** · IRL · p=40 · deadline=2027-01-15T14:00:00+00:00 · blockers=none · Ireland – Event services – AU3993F - Audio-Visual, Lighting, Staging and Event Management Services at Trinity College Dublin
