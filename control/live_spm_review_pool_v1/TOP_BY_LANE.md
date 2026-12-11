@@ -158,7 +158,6 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **US-SAM:f2fb6bafa6ec4f72aeba3231e4961a44** · US · p=47 · deadline=2026-12-22T20:00:00+00:00 · blockers=SOURCES_SOUGHT_OR_RFI · REQUEST FOR INFORMATION (RFI) FOR GROUP 1 AND GROUP 2 UNMANNED AIRCRAFT SYSTEM (UAS) TRAINING, MISSION PLANNING, MISSION REHEARSAL, SIMULATION, AND QUALIFICATION MANAGEMENT SYSTEMS
 - **US-SAM:fa59c8d3be7b4ea98fb6372bc9f99ccc** · US · p=47 · deadline=2026-12-22T20:00:00+00:00 · blockers=SOURCES_SOUGHT_OR_RFI · REQUEST FOR INFORMATION (RFI) FOR GROUP 1 AND GROUP 2 UNMANNED AIRCRAFT SYSTEM (UAS) TRAINING, MISSION PLANNING, MISSION REHEARSAL, SIMULATION, AND QUALIFICATION MANAGEMENT SYSTEMS
 - **US-SAM:42efc23f65314888a432d3cde4c7be95** · US · p=47 · deadline=2026-12-24T23:00:00+00:00 · blockers=SOLE_SOURCE_OR_OEM · iPerformX MissionXR F-35A Simulation Software Licenses and Hardware Integration
-- **US-SAM:9d4df4a665a34fb0ae470ea201ee79af** · US · p=46 · deadline=2026-12-11T20:00:00+00:00 · blockers=none · 59--DIP LOOP CAB 46FT
 - **US-SAM:8d1516eefdb6453f80db09a71f62652f** · US · p=46 · deadline=2026-12-11T20:30:00+00:00 · blockers=none · 10--BARREL,SUBCALIBER G, IN REPAIR/MODIFICATION OF
 - **US-SAM:fca4da51e0f54d9aaaf6e10c896d4b43** · US · p=46 · deadline=2026-12-11T21:00:00+00:00 · blockers=none · 66--INERTIAL MEASURING, IN REPAIR/MODIFICATION OF
 - **US-SAM:086fb89f62714d7abae8ad9e4c6fe54e** · US · p=46 · deadline=2026-12-13T00:00:00+00:00 · blockers=none · Y1JZ--Indefinite Delivery Indefinite Quantity (IDIQ) Design-Build & Construction Multiple Award Task Order Contract (MATOC) – National VA Healthcare Construction Program
@@ -168,6 +167,7 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **US-SAM:2a2c4615a22a421691a198a9b82a2a1c** · US · p=46 · deadline=2026-12-14T04:00:00+00:00 · blockers=none · 59--SENSOR SYSTEM, THER, IN REPAIR/MODIFICATION OF
 - **US-SAM:2b3a8a342084435daa9f29e850729212** · US · p=46 · deadline=2026-12-14T04:00:00+00:00 · blockers=none · 70--DISPLAY UNIT, IN REPAIR/MODIFICATION OF
 - **US-SAM:72e86a43da8a431e8e05856e5e1f168e** · US · p=46 · deadline=2026-12-14T04:00:00+00:00 · blockers=none · 58--INDICATOR,DEPTH, IN REPAIR/MODIFICATION OF
+- **US-SAM:bd79171ff1a34969bb81cc0574c890ac** · US · p=46 · deadline=2026-12-14T04:00:00+00:00 · blockers=none · 61--BATTERY ASSEMBLY, IN REPAIR/MODIFICATION OF
 
 ## social_marketing
 - **MT-EPPS:14356076** · MT · p=56 · deadline=2027-01-15T08:30:00+00:00 · blockers=none · REQUEST FOR QUOTATIONS FOR THE PROVISION OF SOCIAL MEDIA MANAGEMENT, ORIGINAL GRAPHIC CONTENT PRODUCTION AND PUBLISHING SERVICES FOR THE SANDLAND PROJECT FUNDED UNDER THE INTERREG VI-A ITALIA–MALTA PROGRAMME, AT THE UNIVERSITY OF MALTA (CUP: G13C25000150006)
@@ -235,6 +235,7 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **TED:846859-2026** · IRL · p=40 · deadline=2027-01-15T14:00:00+00:00 · blockers=none · Ireland – Event services – AU3993F - Audio-Visual, Lighting, Staging and Event Management Services at Trinity College Dublin
 - **US-SAM:05defec38392470ab6d4e968bea88b0f** · US · p=38 · deadline=2026-12-22T17:00:00+00:00 · blockers=none · JBMDL - Jumbotron/Outdoor LED Screens
 - **US-SAM:1ef265851ae54b64a4f62f4e76930b81** · US · p=38 · deadline=2026-12-22T17:00:00+00:00 · blockers=none · JBMDL - Jumbotron/Outdoor LED Screens
+- **US-SAM:f599f32aa1e9490294e7a924b9cc3b5c** · US · p=38 · deadline=2026-12-24T11:15:00+00:00 · blockers=none · Communications Firm for MCC Nepal Compact
 
 ## web_cms
 - **TED:808178-2026** · FRA · p=73 · deadline=2026-12-18T11:00:00+00:00 · blockers=none · France – World wide web (www) site design services – MARCHE DE REFONTE ET MAINTENANCE DU SITE INTERNET ACCORARENA.COM
