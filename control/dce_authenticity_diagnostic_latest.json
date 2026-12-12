@@ -1,38 +1,38 @@
 {
   "schema": "DCE_AUTHENTICITY_BACKLOG_DIAGNOSTIC_V1",
-  "latest_source_dce_run_id": 48816331685,
+  "latest_source_dce_run_id": 48949130855,
   "total_inbox_rows": 160,
-  "dce_authenticity_rows": 34,
+  "dce_authenticity_rows": 29,
   "portal_counts": {
-    "TED": 16,
+    "TED": 11,
     "DE_DOE": 2,
     "ES_PLACSP": 2,
     "GENERIC_PUBLIC_PAGE": 2,
-    "PL_EZAMOWIENIA": 2,
     "SK_UVO": 2,
     "US_SAM": 2,
     "WORLD_BANK": 2,
-    "ZA_ETENDERS": 1,
+    "ZA_ETENDERS": 2,
     "CYPRUS_EPPS": 1,
     "EE_RHR": 1,
-    "LV_IUB": 1
+    "LV_IUB": 1,
+    "PL_EZAMOWIENIA": 1
   },
   "status_counts": {
-    "UNKNOWN_RETRIEVED_DOCUMENT": 26,
-    "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED": 8
+    "UNKNOWN_RETRIEVED_DOCUMENT": 22,
+    "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED": 7
   },
   "reason_counts": {
-    "NON_AUTHORITATIVE": 33,
+    "NON_AUTHORITATIVE": 28,
     "AUTH_REQUIRED": 1
   },
   "method_counts": {},
   "recovery_opportunities": [
     {
       "portal": "TED",
-      "blocked": 16,
+      "blocked": 11,
       "likely_public_recovery_target": 0,
       "reason_counts": {
-        "NON_AUTHORITATIVE": 16
+        "NON_AUTHORITATIVE": 11
       }
     },
     {
@@ -53,14 +53,6 @@
     },
     {
       "portal": "GENERIC_PUBLIC_PAGE",
-      "blocked": 2,
-      "likely_public_recovery_target": 0,
-      "reason_counts": {
-        "NON_AUTHORITATIVE": 2
-      }
-    },
-    {
-      "portal": "PL_EZAMOWIENIA",
       "blocked": 2,
       "likely_public_recovery_target": 0,
       "reason_counts": {
@@ -92,6 +84,15 @@
       }
     },
     {
+      "portal": "ZA_ETENDERS",
+      "blocked": 2,
+      "likely_public_recovery_target": 0,
+      "reason_counts": {
+        "AUTH_REQUIRED": 1,
+        "NON_AUTHORITATIVE": 1
+      }
+    },
+    {
       "portal": "CYPRUS_EPPS",
       "blocked": 1,
       "likely_public_recovery_target": 0,
@@ -116,11 +117,11 @@
       }
     },
     {
-      "portal": "ZA_ETENDERS",
+      "portal": "PL_EZAMOWIENIA",
       "blocked": 1,
       "likely_public_recovery_target": 0,
       "reason_counts": {
-        "AUTH_REQUIRED": 1
+        "NON_AUTHORITATIVE": 1
       }
     }
   ],
@@ -159,12 +160,12 @@
         "notice_url": "https://pubblicitalegale.anticorruzione.it/bandi/fe511593-3ec0-4bd8-8a9a-44dccbe35655?ricercaArchivio=false"
       },
       {
-        "candidate_id": "PL-BZP:08df4ed9-623f-0581-9ef4-5c0001e81e6f",
-        "portal": "PL_EZAMOWIENIA",
-        "title": "Prowadzenie konta na Facebooku wraz ze współpracą dwóch influencerów oraz kampanią promocyjną w mediach społecznościowych",
-        "buyer": "Województwo Dolnośląskie - Urząd Marszałkowski Województwa Dolnośląskiego",
-        "status": "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED",
-        "notice_url": "https://ezamowienia.gov.pl/mo-client-board/bzp/notice-details/id/08df4ed9-623f-0581-9ef4-5c0001e81e6f"
+        "candidate_id": "SK-UVO:540250",
+        "portal": "SK_UVO",
+        "title": "Opravy hnacích náprav ZF",
+        "buyer": "Dopravný podnik Bratislava, akciová spoločnosť",
+        "status": "UNKNOWN_RETRIEVED_DOCUMENT",
+        "notice_url": "https://www.uvo.gov.sk/vyhladavanie/vyhladavanie-zakaziek/detail/540250?cHash=1ee2028c89598d4f377712ab29e79a74"
       }
     ],
     "AUTH_REQUIRED": [
