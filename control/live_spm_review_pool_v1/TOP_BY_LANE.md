@@ -36,7 +36,6 @@ Review-order evidence only. No candidate is GREEN before DCE.
 ## automation_data
 - **TED:836733-2026** · FIN · p=58 · deadline=2026-12-14T11:00:00+00:00 · blockers=none · Finland – Surveying, hydrographic, oceanographic and hydrological instruments and appliances – Purchase of a high-quality autonomous underwater vehicle (glider)
 - **FI-HILMA:63536** · FI · p=56 · deadline=2026-12-29T11:00:00+00:00 · blockers=none · Purchase of a high-quality autonomous underwater vehicle (glider)
-- **US-SAM:84cb4b33be0641c1b54c4de34b542ed5** · US · p=46 · deadline=2026-12-12T04:59:00+00:00 · blockers=none · NGA - Boosting Innovative GEOINT - Science & Technology Broad Agency Announcement (BIG-ST BAA): Topic # 07 � Lidar Analysis for Surface & Environmental Reconnaissance (LASER)
 - **US-SAM:0840b90b0143494699372f452d4d7e62** · US · p=46 · deadline=2026-12-15T04:59:00+00:00 · blockers=none · NGA - Boosting Innovative GEOINT - Science & Technology Broad Agency Announcement (BIG-ST BAA)
 - **US-SAM:3537ab8cc86b4ddbbafc822a5aa1bbad** · US · p=46 · deadline=2026-12-15T04:59:00+00:00 · blockers=none · NGA - Boosting Innovative GEOINT - Science & Technology Broad Agency Announcement (BIG-ST BAA)
 - **US-SAM:418f8b09efe24477b8af704cfa4f43a2** · US · p=46 · deadline=2026-12-15T04:59:00+00:00 · blockers=none · NGA - Boosting Innovative GEOINT - Science & Technology Broad Agency Announcement (BIG-ST BAA)
@@ -54,6 +53,7 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **US-SAM:f56b296c2b1946f1bb2f5286e3013281** · US · p=46 · deadline=2026-12-15T04:59:00+00:00 · blockers=none · NGA - Boosting Innovative GEOINT - Science & Technology Broad Agency Announcement (BIG-ST BAA)
 - **US-SAM:5abc1a0ed8ab4c5e8f6aa62aa745d210** · US · p=46 · deadline=2026-12-18T23:59:00+00:00 · blockers=none · Strategic Technology Office-wide Innovation Solutions Opening Announcement
 - **US-SAM:8e736623a12741069c6129071f37b14b** · US · p=46 · deadline=2026-12-18T23:59:00+00:00 · blockers=none · Strategic Technology Office-wide Innovation Solutions Opening Announcement
+- **US-SAM:4984511e4bbc4d01a21df55b30a88f02** · US · p=46 · deadline=2026-12-22T04:59:00+00:00 · blockers=none · NGA - Boosting Innovative GEOINT - Science & Technology Broad Agency Announcement (BIG-ST BAA): Topic # 07 � Lidar Analysis for Surface & Environmental Reconnaissance (LASER)
 
 ## design_dtp
 - **TED:801820-2026** · FRA · p=70 · deadline=2026-12-16T01:00:00+00:00 · blockers=none · France – Graphic design services – Prestations de graphisme sur tous supports de communication pour les besoins d'OPCO Mobilités
@@ -151,15 +151,16 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **US-SAM:5b36db96b66145cda0066ba9153e8e9b** · US · p=47 · deadline=2026-12-15T16:00:00+00:00 · blockers=SOLE_SOURCE_OR_OEM · 6515-- BIONESS INTEGRATED THERAPY SYSTEM Sole Source
 - **US-SAM:1bc73cdeb55b46c8b49f3e3af562b2f7** · US · p=47 · deadline=2026-12-15T17:00:00+00:00 · blockers=SOURCES_SOUGHT_OR_RFI · Request for Information - Radio Frequency Identification
 - **US-SAM:1dfddbe3ad594d4084bfe5992da0af7c** · US · p=47 · deadline=2026-12-15T17:00:00+00:00 · blockers=SOURCES_SOUGHT_OR_RFI · Request for Information - Radio Frequency Identification
+- **US-SAM:089927c744554eefab33e11589076fdc** · US · p=47 · deadline=2026-12-18T21:00:00+00:00 · blockers=SOURCES_SOUGHT_OR_RFI · Military Virtual Training Environment (MVTE)
 - **US-SAM:87fd7c07b9ae45adb1b220d67cb6c491** · US · p=47 · deadline=2026-12-18T21:00:00+00:00 · blockers=SOURCES_SOUGHT_OR_RFI · Military Virtual Training Environment (MVTE)
+- **US-SAM:8ca720ba227247499291774fa2d4d65b** · US · p=47 · deadline=2026-12-18T21:00:00+00:00 · blockers=SOURCES_SOUGHT_OR_RFI · Military Virtual Training Environment (MVTE)
 - **US-SAM:e882bc0257ff40c89e9726bbd964e8fa** · US · p=47 · deadline=2026-12-18T21:00:00+00:00 · blockers=SOURCES_SOUGHT_OR_RFI · Military Virtual Training Environment (MVTE)
+- **US-SAM:02a5dbd805a942038d13c5621e3963f0** · US · p=47 · deadline=2026-12-22T20:00:00+00:00 · blockers=SOURCES_SOUGHT_OR_RFI · REQUEST FOR INFORMATION (RFI) FOR GROUP 1 AND GROUP 2 UNMANNED AIRCRAFT SYSTEM (UAS) TRAINING, MISSION PLANNING, MISSION REHEARSAL, SIMULATION, AND QUALIFICATION MANAGEMENT SYSTEMS
 - **US-SAM:3a94b09505db4c01bf924c1f4e16b04b** · US · p=47 · deadline=2026-12-22T20:00:00+00:00 · blockers=SOURCES_SOUGHT_OR_RFI · REQUEST FOR INFORMATION (RFI) FOR GROUP 1 AND GROUP 2 UNMANNED AIRCRAFT SYSTEM (UAS) TRAINING, MISSION PLANNING, MISSION REHEARSAL, SIMULATION, AND QUALIFICATION MANAGEMENT SYSTEMS
 - **US-SAM:8f2c81e8b86f44d59ee4540988491b3a** · US · p=47 · deadline=2026-12-22T20:00:00+00:00 · blockers=SOURCES_SOUGHT_OR_RFI · REQUEST FOR INFORMATION (RFI) FOR GROUP 1 AND GROUP 2 UNMANNED AIRCRAFT SYSTEM (UAS) TRAINING, MISSION PLANNING, MISSION REHEARSAL, SIMULATION, AND QUALIFICATION MANAGEMENT SYSTEMS
 - **US-SAM:f2fb6bafa6ec4f72aeba3231e4961a44** · US · p=47 · deadline=2026-12-22T20:00:00+00:00 · blockers=SOURCES_SOUGHT_OR_RFI · REQUEST FOR INFORMATION (RFI) FOR GROUP 1 AND GROUP 2 UNMANNED AIRCRAFT SYSTEM (UAS) TRAINING, MISSION PLANNING, MISSION REHEARSAL, SIMULATION, AND QUALIFICATION MANAGEMENT SYSTEMS
 - **US-SAM:fa59c8d3be7b4ea98fb6372bc9f99ccc** · US · p=47 · deadline=2026-12-22T20:00:00+00:00 · blockers=SOURCES_SOUGHT_OR_RFI · REQUEST FOR INFORMATION (RFI) FOR GROUP 1 AND GROUP 2 UNMANNED AIRCRAFT SYSTEM (UAS) TRAINING, MISSION PLANNING, MISSION REHEARSAL, SIMULATION, AND QUALIFICATION MANAGEMENT SYSTEMS
 - **US-SAM:42efc23f65314888a432d3cde4c7be95** · US · p=47 · deadline=2026-12-24T23:00:00+00:00 · blockers=SOLE_SOURCE_OR_OEM · iPerformX MissionXR F-35A Simulation Software Licenses and Hardware Integration
-- **US-SAM:8d1516eefdb6453f80db09a71f62652f** · US · p=46 · deadline=2026-12-11T20:30:00+00:00 · blockers=none · 10--BARREL,SUBCALIBER G, IN REPAIR/MODIFICATION OF
-- **US-SAM:fca4da51e0f54d9aaaf6e10c896d4b43** · US · p=46 · deadline=2026-12-11T21:00:00+00:00 · blockers=none · 66--INERTIAL MEASURING, IN REPAIR/MODIFICATION OF
 - **US-SAM:086fb89f62714d7abae8ad9e4c6fe54e** · US · p=46 · deadline=2026-12-13T00:00:00+00:00 · blockers=none · Y1JZ--Indefinite Delivery Indefinite Quantity (IDIQ) Design-Build & Construction Multiple Award Task Order Contract (MATOC) – National VA Healthcare Construction Program
 - **US-SAM:6441f9c1c3c74c1b811c1cb0f35db6c4** · US · p=46 · deadline=2026-12-13T00:00:00+00:00 · blockers=none · Y1JZ--Indefinite Delivery Indefinite Quantity (IDIQ) Design-Build & Construction Multiple Award Task Order Contract (MATOC) – National VA Healthcare Construction Program
 - **US-SAM:0044ee8156ce4eb28911764782010196** · US · p=46 · deadline=2026-12-14T04:00:00+00:00 · blockers=none · 59--ANTENNA, IN REPAIR/MODIFICATION OF
@@ -167,7 +168,6 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **US-SAM:2a2c4615a22a421691a198a9b82a2a1c** · US · p=46 · deadline=2026-12-14T04:00:00+00:00 · blockers=none · 59--SENSOR SYSTEM, THER, IN REPAIR/MODIFICATION OF
 - **US-SAM:2b3a8a342084435daa9f29e850729212** · US · p=46 · deadline=2026-12-14T04:00:00+00:00 · blockers=none · 70--DISPLAY UNIT, IN REPAIR/MODIFICATION OF
 - **US-SAM:72e86a43da8a431e8e05856e5e1f168e** · US · p=46 · deadline=2026-12-14T04:00:00+00:00 · blockers=none · 58--INDICATOR,DEPTH, IN REPAIR/MODIFICATION OF
-- **US-SAM:bd79171ff1a34969bb81cc0574c890ac** · US · p=46 · deadline=2026-12-14T04:00:00+00:00 · blockers=none · 61--BATTERY ASSEMBLY, IN REPAIR/MODIFICATION OF
 
 ## social_marketing
 - **MT-EPPS:14356076** · MT · p=56 · deadline=2027-01-15T08:30:00+00:00 · blockers=none · REQUEST FOR QUOTATIONS FOR THE PROVISION OF SOCIAL MEDIA MANAGEMENT, ORIGINAL GRAPHIC CONTENT PRODUCTION AND PUBLISHING SERVICES FOR THE SANDLAND PROJECT FUNDED UNDER THE INTERREG VI-A ITALIA–MALTA PROGRAMME, AT THE UNIVERSITY OF MALTA (CUP: G13C25000150006)
@@ -187,17 +187,17 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **TED:699650-2026** · NOR · p=50 · deadline=2032-11-22T11:00:00+00:00 · blockers=none · Norway – Network equipment – Dynamic purchasing system for supplementary procurements, assistance and consultancy services for network systems and equipment.
 - **TED:545005-2024** · NOR · p=50 · deadline=2034-10-31T11:00:00+00:00 · blockers=none · Norway – Software package and information systems – Dynamic purchasing system for software licences
 - **US-SAM:2e1bfb153fbf3e898a9cbd1b0e255ae2** · US · p=50 · deadline=UNKNOWN · blockers=none · 70--Endgame software subscription renewals
-- **US-SAM:2f1ebb0844f247b09def127aff651284** · US · p=48 · deadline=2026-12-11T22:00:00+00:00 · blockers=none · MicroFocus Software Subscriptions
-- **US-SAM:c0d1877fdc934ce89d51c4cfa379045e** · US · p=48 · deadline=2026-12-11T23:00:00+00:00 · blockers=none · IT Solution for UIN
 - **TED:837601-2026** · NLD · p=48 · deadline=2026-12-14T11:00:00+00:00 · blockers=none · Netherlands – Air traffic control software package – UTM Drone Flight Planning Tool
 - **CA:BPM027005/35641** · CA · p=48 · deadline=2026-12-14T14:00:00+00:00 · blockers=none · HIP RedHat Renewal for IRCC
 - **US-SAM:edfb36550be04331b8fe8d0972b15585** · US · p=48 · deadline=2026-12-15T00:00:00+00:00 · blockers=none · Concurrent Real-Time iHawk Systems, RedHawk Software Licenses, and Annual Maintenance/Warranty
 - **TED:750821-2026** · NLD · p=48 · deadline=2026-12-15T01:00:00+00:00 · blockers=none · Netherlands – Air traffic control software package – UTM Drone Flight Planning Tool
 - **TED:804136-2026** · MKD · p=48 · deadline=2026-12-16T01:00:00+00:00 · blockers=none · North Macedonia – Servers – Server units and software licenses
+- **US-SAM:e3701ab7ce1743f3b7615263c3241de5** · US · p=48 · deadline=2026-12-16T16:00:00+00:00 · blockers=none · 7A21--VISN 9 AudioCARE - Additional Products
 - **CA:BPM027033/35695** · CA · p=48 · deadline=2026-12-17T02:00:00+00:00 · blockers=none · Red Hat Enterprise Linux for DND
 - **TED:856699-2026** · FIN · p=48 · deadline=2026-12-17T10:00:00+00:00 · blockers=none · Finland – Software package and information systems – Altair Hyperworks software licence units
 - **TED:681208-2026** · FRA · p=48 · deadline=2026-12-18T01:00:00+00:00 · blockers=none · France – Miscellaneous software package and computer systems – Acquisition de licences logicielles permettant l’extension de la plateforme collaborative de modélisation 3D, de gestion de projets et de simulation « Dassault Systèmes 3DEXPERIENCE », déjà utilisée au sein de l’Université d’Aix – Marseille
 - **TED:857722-2026** · FIN · p=48 · deadline=2026-12-18T10:00:00+00:00 · blockers=none · Finland – Software package and information systems – Altair Hyperworks software license units
+- **CA:BPM026997/35616** · CA · p=48 · deadline=2026-12-18T11:00:00+00:00 · blockers=none · Alteryx Designer & Intelligence for CRTC
 
 ## transcription
 - **CA:20261307-IRB** · CA · p=38 · deadline=2026-12-21T14:00:00+00:00 · blockers=none · French Transcription Services - IRB
@@ -235,7 +235,6 @@ Review-order evidence only. No candidate is GREEN before DCE.
 - **TED:846859-2026** · IRL · p=40 · deadline=2027-01-15T14:00:00+00:00 · blockers=none · Ireland – Event services – AU3993F - Audio-Visual, Lighting, Staging and Event Management Services at Trinity College Dublin
 - **US-SAM:05defec38392470ab6d4e968bea88b0f** · US · p=38 · deadline=2026-12-22T17:00:00+00:00 · blockers=none · JBMDL - Jumbotron/Outdoor LED Screens
 - **US-SAM:1ef265851ae54b64a4f62f4e76930b81** · US · p=38 · deadline=2026-12-22T17:00:00+00:00 · blockers=none · JBMDL - Jumbotron/Outdoor LED Screens
-- **US-SAM:f599f32aa1e9490294e7a924b9cc3b5c** · US · p=38 · deadline=2026-12-24T11:15:00+00:00 · blockers=none · Communications Firm for MCC Nepal Compact
 
 ## web_cms
 - **TED:808178-2026** · FRA · p=73 · deadline=2026-12-18T11:00:00+00:00 · blockers=none · France – World wide web (www) site design services – MARCHE DE REFONTE ET MAINTENANCE DU SITE INTERNET ACCORARENA.COM
