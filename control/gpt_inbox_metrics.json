@@ -1,6 +1,6 @@
 {
   "schema": "GPT_INBOX_HEALTH_V4_FAIR_SHARE_PROVENANCE",
-  "updated_at": "2026-12-12T07:58:23.741972+00:00",
+  "updated_at": "2026-12-12T07:59:11.420815+00:00",
   "inbox_schema": "GPT_WEB_REVIEW_INBOX_V3_FAIR_SHARE",
   "latest_source_dce_run_id": 48949130855,
   "counts": {
@@ -10,8 +10,8 @@
     "excluded_already_in_final_bank": 0,
     "pending_before_visible_cap": 169,
     "pending_by_stage": {
-      "BUSINESS_GATES": 130,
-      "DCE_AUTHENTICITY": 30
+      "BUSINESS_GATES": 131,
+      "DCE_AUTHENTICITY": 29
     },
     "pending_by_inbox_lane": {
       "GPT_PRIORITY": 105,
@@ -21,17 +21,17 @@
     },
     "pending_by_fit_band": {
       "HOT": 10,
-      "GOOD": 54,
+      "GOOD": 53,
       "MAYBE": 54,
-      "LOW": 42
+      "LOW": 43
     },
     "pending_by_portal": {
       "IRELAND_ETENDERS": 4,
-      "TED": 63,
+      "TED": 62,
       "MALTA_EPPS": 15,
       "US_SAM": 36,
       "CA_CANADABUYS": 3,
-      "WORLD_BANK": 8,
+      "WORLD_BANK": 9,
       "EE_RHR": 7,
       "CYPRUS_EPPS": 2,
       "DE_DOE": 2,
@@ -57,22 +57,22 @@
       "ELASTIC_FILL": 15
     },
     "selected_by_stage": {
-      "BUSINESS_GATES": 130,
-      "DCE_AUTHENTICITY": 30
+      "BUSINESS_GATES": 131,
+      "DCE_AUTHENTICITY": 29
     },
     "selected_by_band": {
       "HOT": 10,
-      "GOOD": 54,
+      "GOOD": 53,
       "MAYBE": 54,
-      "LOW": 42
+      "LOW": 43
     },
     "selected_by_portal": {
       "IRELAND_ETENDERS": 4,
-      "TED": 63,
+      "TED": 62,
       "MALTA_EPPS": 15,
       "US_SAM": 36,
       "CA_CANADABUYS": 3,
-      "WORLD_BANK": 8,
+      "WORLD_BANK": 9,
       "EE_RHR": 7,
       "CYPRUS_EPPS": 2,
       "DE_DOE": 2,
@@ -94,10 +94,10 @@
     "authenticity_target": 20,
     "low_surveillance_target": 20,
     "selected_by_lane": {
-      "SPM_PRIORITY": 98,
+      "SPM_PRIORITY": 100,
       "DCE_AUTHENTICITY_REPAIR": 20,
       "LOW_PORTAL_SURVEILLANCE": 20,
-      "ELASTIC_FILL": 22
+      "ELASTIC_FILL": 20
     },
     "selected_by_stage": {
       "BUSINESS_GATES": 122,
@@ -105,18 +105,18 @@
     },
     "selected_by_band": {
       "HOT": 10,
-      "GOOD": 40,
-      "MAYBE": 68,
-      "LOW": 42
+      "GOOD": 48,
+      "MAYBE": 62,
+      "LOW": 40
     },
     "selected_by_portal": {
       "IRELAND_ETENDERS": 4,
       "TED": 72,
-      "MALTA_EPPS": 15,
-      "US_SAM": 30,
-      "CA_CANADABUYS": 2,
-      "WORLD_BANK": 7,
-      "EE_RHR": 6,
+      "MALTA_EPPS": 13,
+      "US_SAM": 29,
+      "CA_CANADABUYS": 3,
+      "WORLD_BANK": 8,
+      "EE_RHR": 7,
       "CYPRUS_EPPS": 2,
       "ES_PLACSP": 4,
       "GENERIC_PUBLIC_PAGE": 4,
@@ -130,36 +130,47 @@
       "GR_KHMDHS": 1
     }
   },
-  "review_index_count": 1059,
+  "review_index_count": 1067,
   "review_index_counts": {
-    "pending_total_uncapped": 1059,
+    "pending_total_uncapped": 1067,
     "by_stage": {
-      "BUSINESS_GATES": 769,
-      "DCE_AUTHENTICITY": 290
+      "BUSINESS_GATES": 776,
+      "DCE_AUTHENTICITY": 291
     },
     "by_spm_fit_band": {
       "HOT": 10,
-      "GOOD": 40,
-      "MAYBE": 68,
-      "LOW": 941
+      "GOOD": 48,
+      "MAYBE": 62,
+      "LOW": 947
     },
     "rich_hot_window_target": 160,
-    "overflow_beyond_hot_160": 899,
+    "overflow_beyond_hot_160": 907,
     "cross_portal_duplicates_collapsed": 0
   },
-  "true_pending_before_hot_cap": 1059,
-  "overflow_beyond_hot_160": 899,
+  "true_pending_before_hot_cap": 1067,
+  "overflow_beyond_hot_160": 907,
   "assistant_read_batch_count": 16,
   "assistant_read_batch_size": 10,
   "assistant_read_batch_schema": "GPT_WEB_READ_BATCH_MANIFEST_V3_PROVENANCE_REFRESH",
   "provenance_overrides_applied_in_window": 0,
   "recovery_metrics": {},
   "index_recovery": {
-    "shard_files_scanned_this_refresh": 0,
-    "adjudication_rows_scanned_this_refresh": 0,
-    "gate_rows_seen_this_refresh": 0,
-    "authenticity_rows_seen_this_refresh": 0,
-    "source_runs_seen_this_refresh": []
+    "shard_files_scanned_this_refresh": 168,
+    "adjudication_rows_scanned_this_refresh": 1350,
+    "gate_rows_seen_this_refresh": 300,
+    "authenticity_rows_seen_this_refresh": 48,
+    "source_runs_seen_this_refresh": [
+      48949130855,
+      48816331685,
+      48682702842,
+      48496459890,
+      48369086525,
+      48227808707,
+      48146021755,
+      48012512453,
+      47930873088,
+      47782704289
+    ]
   },
   "healthy": true,
   "contract": "Health sidecar exposes the true uncapped GPT review backlog plus fair-share and read-surface provenance. GPT Web adjudicator remains the assistant; exact-ID authenticity retries are separately cooldown-limited below."
