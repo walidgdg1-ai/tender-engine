@@ -1,10 +1,10 @@
 {
   "schema": "DCE_AUTHENTICITY_BACKLOG_DIAGNOSTIC_V1",
-  "latest_source_dce_run_id": 49040070589,
+  "latest_source_dce_run_id": 49096383698,
   "total_inbox_rows": 160,
-  "dce_authenticity_rows": 23,
+  "dce_authenticity_rows": 20,
   "portal_counts": {
-    "TED": 5,
+    "TED": 2,
     "DE_DOE": 2,
     "ES_PLACSP": 2,
     "GENERIC_PUBLIC_PAGE": 2,
@@ -18,23 +18,15 @@
     "PL_EZAMOWIENIA": 1
   },
   "status_counts": {
-    "UNKNOWN_RETRIEVED_DOCUMENT": 16,
+    "UNKNOWN_RETRIEVED_DOCUMENT": 13,
     "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED": 7
   },
   "reason_counts": {
-    "NON_AUTHORITATIVE": 22,
+    "NON_AUTHORITATIVE": 19,
     "AUTH_REQUIRED": 1
   },
   "method_counts": {},
   "recovery_opportunities": [
-    {
-      "portal": "TED",
-      "blocked": 5,
-      "likely_public_recovery_target": 0,
-      "reason_counts": {
-        "NON_AUTHORITATIVE": 5
-      }
-    },
     {
       "portal": "DE_DOE",
       "blocked": 2,
@@ -61,6 +53,14 @@
     },
     {
       "portal": "SK_UVO",
+      "blocked": 2,
+      "likely_public_recovery_target": 0,
+      "reason_counts": {
+        "NON_AUTHORITATIVE": 2
+      }
+    },
+    {
+      "portal": "TED",
       "blocked": 2,
       "likely_public_recovery_target": 0,
       "reason_counts": {
