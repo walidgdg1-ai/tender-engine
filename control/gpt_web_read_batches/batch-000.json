@@ -1,7 +1,7 @@
 {
   "schema": "GPT_WEB_READ_BATCH_V3_PROVENANCE_REFRESH",
-  "generated_at": "2026-12-14T16:43:04.644241+00:00",
-  "source_inbox_updated_at": "2026-12-14T16:43:03.379267+00:00",
+  "generated_at": "2026-12-14T16:43:46.648617+00:00",
+  "source_inbox_updated_at": "2026-12-14T16:43:45.039810+00:00",
   "latest_source_dce_run_id": 49334498798,
   "batch_index": 0,
   "start_rank": 1,
@@ -82,6 +82,52 @@
         "shard": 4,
         "candidate_id": "IE:9391313",
         "release_tag": "dce-harvest-44580039881"
+      },
+      "evidence_quality": {
+        "raw_status": null,
+        "documents_with_text": null,
+        "text_chars": null,
+        "attributed_compact_snippets": 0,
+        "artifact_lookup_required_snippets": 0,
+        "all_compact_snippets_document_attributed": false
+      },
+      "evidence": {},
+      "provenance_override": null,
+      "evidence_instruction": "A compact snippet without document path+SHA is navigation evidence only. Follow artifact_locator before resolving a mandatory gate from legacy/unattributed material. Raw machine-format text is display-cleaned but must still be checked against its source artifact.",
+      "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
+    },
+    {
+      "candidate_id": "TED:867005-2026",
+      "title": "Ireland – Graphic design services – Design and Print",
+      "buyer": "Donegal 2040 Strategic Development Designated Activity Company",
+      "portal": "TED",
+      "notice_url": "https://ted.europa.eu/en/notice/-/detail/867005-2026",
+      "deadline": "2027-01-15T12:00:00+00:00",
+      "estimated_value": 30000.0,
+      "currency": "EUR",
+      "review_stage": "BUSINESS_GATES",
+      "gate_readiness": true,
+      "content_quality": "SUBSTANTIVE_DCE_PRESENT",
+      "evidence_gate_coverage": 14,
+      "spm_post_dce_score": 69,
+      "spm_fit_band": "HOT",
+      "spm_fit_reasons": [
+        "wordpress",
+        "graphic-design",
+        "visual-identity"
+      ],
+      "spm_friction_signals": [],
+      "deadline_authority_status": "DCE_AUTHORITATIVE_SUBMISSION_DATE_OVERRIDES_NOTICE_METADATA",
+      "deadline_conflict": false,
+      "authoritative_submission_date": null,
+      "source_dce_run_id": 49334498798,
+      "source_shard": 31,
+      "review_key": "b9db45a23a2a7f7e053fa6508ab6b7dc794129c0ea1ffeb6da9331f527a0c272",
+      "artifact_locator": {
+        "dce_run_id": 49334498798,
+        "shard": 31,
+        "candidate_id": "TED:867005-2026",
+        "release_tag": "dce-harvest-49334498798"
       },
       "evidence_quality": {
         "raw_status": null,
@@ -396,51 +442,6 @@
         "shard": 1,
         "candidate_id": "US-SAM:1489759659dd478ab2af56447c6974ae",
         "release_tag": "dce-harvest-49334498798"
-      },
-      "evidence_quality": {
-        "raw_status": null,
-        "documents_with_text": null,
-        "text_chars": null,
-        "attributed_compact_snippets": 0,
-        "artifact_lookup_required_snippets": 0,
-        "all_compact_snippets_document_attributed": false
-      },
-      "evidence": {},
-      "provenance_override": null,
-      "evidence_instruction": "A compact snippet without document path+SHA is navigation evidence only. Follow artifact_locator before resolving a mandatory gate from legacy/unattributed material. Raw machine-format text is display-cleaned but must still be checked against its source artifact.",
-      "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
-    },
-    {
-      "candidate_id": "TED:844690-2026",
-      "title": "France – Printing services – PRESTATIONS D’IMPRESSION DE DOCUMENTS DE COMMUNICATION SUR PAPIER POUR LES BESOINS DE SCIENCES PO LILLE",
-      "buyer": "Sciences Po Lille",
-      "portal": "TED",
-      "notice_url": "https://ted.europa.eu/en/notice/-/detail/844690-2026",
-      "deadline": "2027-01-25T01:00:00+00:00",
-      "estimated_value": null,
-      "currency": null,
-      "review_stage": "BUSINESS_GATES",
-      "gate_readiness": true,
-      "content_quality": "SUBSTANTIVE_DCE_PRESENT",
-      "evidence_gate_coverage": 11,
-      "spm_post_dce_score": 65,
-      "spm_fit_band": "HOT",
-      "spm_fit_reasons": [
-        "printing-services",
-        "printing-service"
-      ],
-      "spm_friction_signals": [],
-      "deadline_authority_status": "DCE_MULTIPLE_SUBMISSION_DEADLINES_REVIEW_REQUIRED",
-      "deadline_conflict": false,
-      "authoritative_submission_date": null,
-      "source_dce_run_id": 47782704289,
-      "source_shard": 28,
-      "review_key": "adb720f213692daf6fbafd1dd0471caf0c59d111a374b2021ddcbeced583c716",
-      "artifact_locator": {
-        "dce_run_id": 47782704289,
-        "shard": 28,
-        "candidate_id": "TED:844690-2026",
-        "release_tag": "dce-harvest-47782704289"
       },
       "evidence_quality": {
         "raw_status": null,
