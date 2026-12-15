@@ -1,23 +1,23 @@
 {
   "schema": "QWEN_LIVE_DCE_SELECTION_SUMMARY_CODED_V2",
-  "generated_at_utc": "2026-11-08T22:48:40+00:00",
+  "generated_at_utc": "2026-12-15T07:58:57+00:00",
   "source_run": "32327417448",
   "state_rows": 78373,
   "ledger_rows": 126459,
   "snapshot_rows": 126459,
   "blocked_ids": 34384,
-  "durable_attempted_exact_versions_ignored": 7680,
-  "valid_exact_hash_current_unattempted": 15050,
-  "eligible_keep_for_dce": 10736,
-  "review_worthy_rejects_promoted_to_explore": 2234,
+  "durable_attempted_exact_versions_ignored": 7612,
+  "valid_exact_hash_current_unattempted": 14630,
+  "eligible_keep_for_dce": 10390,
+  "review_worthy_rejects_promoted_to_explore": 2220,
   "stale_hash_ignored": 0,
   "missing_snapshot": 0,
-  "expired_ignored": 38269,
+  "expired_ignored": 38757,
   "selected": 160,
   "selection_decisions": {
-    "STRONG_FIT": 82,
+    "STRONG_FIT": 81,
     "MAYBE": 48,
-    "REJECT_OBVIOUS": 30
+    "REJECT_OBVIOUS": 31
   },
   "selection_survival": {
     "KEEP": 159,
@@ -26,8 +26,8 @@
   "selection_lanes": {
     "qwen-primary-coded": 80,
     "qwen-explore-coded": 48,
-    "qwen-reject-audit-coded": 30,
-    "qwen-elastic-coded": 2
+    "qwen-reject-audit-coded": 31,
+    "qwen-elastic-coded": 1
   },
   "selection_freshness": {
     "historical_backfill": 160
@@ -57,10 +57,10 @@
   "base_candidate_pool": 640,
   "requested_final_limit": 160,
   "candidate_pool_decisions": {
-    "STRONG_FIT": 196,
-    "FIT": 226,
-    "MAYBE": 188,
-    "REJECT_OBVIOUS": 30
+    "STRONG_FIT": 179,
+    "FIT": 221,
+    "MAYBE": 209,
+    "REJECT_OBVIOUS": 31
   },
   "candidate_pool_lanes": {
     "qwen-primary": 320,
@@ -69,7 +69,7 @@
   },
   "code_prior": {
     "positive_code_rows_in_pool": 0,
-    "noncore_code_contradictions_in_pool": 6,
+    "noncore_code_contradictions_in_pool": 7,
     "positive_code_rows_selected": 0,
     "noncore_code_contradictions_selected": 1,
     "policy": "priority_only_never_drop_never_eligibility",
