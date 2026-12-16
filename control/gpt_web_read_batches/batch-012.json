@@ -1,8 +1,8 @@
 {
   "schema": "GPT_WEB_READ_BATCH_V3_PROVENANCE_REFRESH",
-  "generated_at": "2026-12-16T15:38:11.518764+00:00",
-  "source_inbox_updated_at": "2026-12-16T14:29:02.432166+00:00",
-  "latest_source_dce_run_id": 49818674808,
+  "generated_at": "2026-12-16T17:15:23.133099+00:00",
+  "source_inbox_updated_at": "2026-12-16T17:15:21.730994+00:00",
+  "latest_source_dce_run_id": 49854844931,
   "batch_index": 12,
   "start_rank": 121,
   "end_rank": 130,
@@ -31,19 +31,61 @@
       "deadline_authority_status": "MISSING",
       "deadline_conflict": false,
       "authoritative_submission_date": null,
-      "source_dce_run_id": 49732506617,
+      "source_dce_run_id": 49854844931,
       "source_shard": 13,
-      "review_key": "2e12b01e14c02930611850b85bd56b55ef4db723c16d13474bd381de63169a49",
+      "review_key": "a33e1efbe5ec6848a231966c1d95d3c8187ba2ad64a4a732153e4aa60ab0f736",
       "artifact_locator": {
-        "dce_run_id": 49732506617,
+        "dce_run_id": 49854844931,
         "shard": 13,
         "candidate_id": "TED:834422-2026",
-        "release_tag": "dce-harvest-49732506617"
+        "release_tag": "dce-harvest-49854844931"
       },
       "evidence_quality": {
-        "raw_status": "DOWNLOADED_PUBLIC",
-        "documents_with_text": 21,
-        "text_chars": 304669,
+        "raw_status": null,
+        "documents_with_text": null,
+        "text_chars": null,
+        "attributed_compact_snippets": 0,
+        "artifact_lookup_required_snippets": 0,
+        "all_compact_snippets_document_attributed": false
+      },
+      "evidence": {},
+      "provenance_override": null,
+      "evidence_instruction": "A compact snippet without document path+SHA is navigation evidence only. Follow artifact_locator before resolving a mandatory gate from legacy/unattributed material. Raw machine-format text is display-cleaned but must still be checked against its source artifact.",
+      "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
+    },
+    {
+      "candidate_id": "US-SAM:92cbbaf7586b4d3492eb7f500f89d7fa",
+      "title": "12--PERISCOPE,TUBE,OUT",
+      "buyer": "DEPT OF DEFENSE",
+      "portal": "US_SAM",
+      "notice_url": "https://sam.gov/opp/92cbbaf7586b4d3492eb7f500f89d7fa/view",
+      "deadline": "2027-01-07T20:00:00+00:00",
+      "estimated_value": null,
+      "currency": null,
+      "review_stage": "DCE_AUTHENTICITY",
+      "gate_readiness": false,
+      "content_quality": "UNKNOWN_RETRIEVED_DOCUMENT",
+      "evidence_gate_coverage": 0,
+      "spm_post_dce_score": 11,
+      "spm_fit_band": "LOW",
+      "spm_fit_reasons": [],
+      "spm_friction_signals": [],
+      "deadline_authority_status": "MISSING",
+      "deadline_conflict": false,
+      "authoritative_submission_date": null,
+      "source_dce_run_id": 49854844931,
+      "source_shard": 1,
+      "review_key": "20bdbb837475e3cb47c2cc60303a1bbb97260162521b0e0e2dfc3881aa10fe8c",
+      "artifact_locator": {
+        "dce_run_id": 49854844931,
+        "shard": 1,
+        "candidate_id": "US-SAM:92cbbaf7586b4d3492eb7f500f89d7fa",
+        "release_tag": "dce-harvest-49854844931"
+      },
+      "evidence_quality": {
+        "raw_status": null,
+        "documents_with_text": null,
+        "text_chars": null,
         "attributed_compact_snippets": 0,
         "artifact_lookup_required_snippets": 0,
         "all_compact_snippets_document_attributed": false
@@ -83,9 +125,9 @@
         "release_tag": "dce-harvest-33783853424"
       },
       "evidence_quality": {
-        "raw_status": "DOWNLOADED_PUBLIC",
-        "documents_with_text": 2,
-        "text_chars": 1295,
+        "raw_status": null,
+        "documents_with_text": null,
+        "text_chars": null,
         "attributed_compact_snippets": 0,
         "artifact_lookup_required_snippets": 0,
         "all_compact_snippets_document_attributed": false
@@ -336,27 +378,14 @@
         "release_tag": "dce-harvest-32363822696"
       },
       "evidence_quality": {
-        "raw_status": "DOWNLOADED_PUBLIC",
-        "documents_with_text": 3,
-        "text_chars": 39946,
-        "attributed_compact_snippets": 1,
+        "raw_status": null,
+        "documents_with_text": null,
+        "text_chars": null,
+        "attributed_compact_snippets": 0,
         "artifact_lookup_required_snippets": 0,
-        "all_compact_snippets_document_attributed": true
+        "all_compact_snippets_document_attributed": false
       },
-      "evidence": {
-        "sla_onsite": [
-          {
-            "text": "rtale Internet Portale Internet Punto di erogazione dei servizi web per gli utenti esterni ANAC Servizi ANAC Servizi ANAC Nucleo centralizzato di servizi che contengono la logica di Business dell’Autorità. PVL Pubblicità a valore legale Tabella 1 - Definizioni e acronimi 2 Obiettivo del documento Il presente documento contiene le informazioni necessarie al corretto utilizzo dell’applicazione “Nuova Piattaforma di Pubblicità legale”; la piattaforma attua gli articoli 27,84 e 85 del D.Lgs. 36/2023, secondo quanto di…",
-            "source": "files/manuale_utente_pvl.pdf",
-            "source_url": "https://pubblicitalegale.anticorruzione.it/assets/manuale_utente_pvl.pdf",
-            "source_sha256": "c88c2434a363dc55007fab6a9a21c0a4035d6cc01dfe07805fed25f8d2017956",
-            "source_kind": "pdf",
-            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
-            "raw_machine_format": false,
-            "artifact_lookup_required": false
-          }
-        ]
-      },
+      "evidence": {},
       "provenance_override": null,
       "evidence_instruction": "A compact snippet without document path+SHA is navigation evidence only. Follow artifact_locator before resolving a mandatory gate from legacy/unattributed material. Raw machine-format text is display-cleaned but must still be checked against its source artifact.",
       "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
@@ -391,71 +420,14 @@
         "release_tag": "dce-harvest-49194220721"
       },
       "evidence_quality": {
-        "raw_status": "DOWNLOADED_PUBLIC",
-        "documents_with_text": 2,
-        "text_chars": 63241,
-        "attributed_compact_snippets": 5,
+        "raw_status": null,
+        "documents_with_text": null,
+        "text_chars": null,
+        "attributed_compact_snippets": 0,
         "artifact_lookup_required_snippets": 0,
-        "all_compact_snippets_document_attributed": true
+        "all_compact_snippets_document_attributed": false
       },
-      "evidence": {
-        "staffing_team": [
-          {
-            "text": "ilmowym ogłoszono dziś start jubileuszowej, 20. edycji Dolnośląskiego i Wrocławskiego Konkursu Filmowego. To wspólna inicjatywa... [ więcej ] Pszczoły pod ochroną regionu. Kolejne wsparcie... Urząd Marszałkowski 30-04-2026 Milion złotych na wsparcie pszczelarzy, rozwój pasiek edukacyjnych i działania na rzecz bioróżnorodności – Samorząd Województwa Dolnośląskiego kontynuuje... [ więcej ] Start sezonu rowerowego na Dolnym Śląsku! Urząd Marszałkowski 27-04-2026 Setki kilometrów tras, które prowadzą przez najbardziej…",
-            "source": "files/portal_page_http.txt",
-            "source_url": null,
-            "source_sha256": "08a4dd16d5a50d487e34cb7244d36050a65c4c55f9ca0bc581ed6009659853ca",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": false,
-            "artifact_lookup_required": false
-          }
-        ],
-        "sla_onsite": [
-          {
-            "text": "===== FILE: files/Na_Dobrej_Drodze_nr_3_2026.pdf ===== 1 SŁOWO WSTĘPNE WYDAWCA Urząd Marszałkowski Województwa Dolnośląskiego – Kancelaria Sejmiku Województwa Dolnośląskiego Plac Powstańców Warszawy 1, 50-153 Wrocław MIEJSCE REDAKCJI Kancelaria Sejmiku Województwa Dolnośląskiego Plac Powstańców Warszawy 1, 50-153 Wrocław Kontakt: sejmik@dolnyslask.pl REDAKCJA Redaktor naczelna – Celina Marchewka Stale współpracują: pracownicy departamentów UMWD oraz podmioty Samorządu Województwa Dolnośląskiego PROJEKT I DRUK Agen…",
-            "source": "files/Na_Dobrej_Drodze_nr_3_2026.pdf",
-            "source_url": "https://umwd.dolnyslask.pl/fileadmin/user_upload/Biuro_Prasowe/Dolnyslask_na_dobrej_drodze/Na_Dobrej_Drodze_nr_3_2026.pdf",
-            "source_sha256": "c0e3eb3f8795e8854d816855068fb4af4a365aff0046d617215843f361868443",
-            "source_kind": "pdf",
-            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
-            "raw_machine_format": false,
-            "artifact_lookup_required": false
-          },
-          {
-            "text": "cław MIEJSCE REDAKCJI Kancelaria Sejmiku Województwa Dolnośląskiego Plac Powstańców Warszawy 1, 50-153 Wrocław Kontakt: sejmik@dolnyslask.pl REDAKCJA Redaktor naczelna – Celina Marchewka Stale współpracują: pracownicy departamentów UMWD oraz podmioty Samorządu Województwa Dolnośląskiego PROJEKT I DRUK Agencja Wydawnicza ARGI s.c., www.argi.pl ZDJĘCIA Okładka: Zamek Książ, fot. UMWD Str. 9: „Najstarsze rękopisy na papierze z Dusznik”, fot. Muzeum Papiernictwa Pozostałe zdjęcia: fot. UMWD, materiały powierzone Samor…",
-            "source": "files/Na_Dobrej_Drodze_nr_3_2026.pdf",
-            "source_url": "https://umwd.dolnyslask.pl/fileadmin/user_upload/Biuro_Prasowe/Dolnyslask_na_dobrej_drodze/Na_Dobrej_Drodze_nr_3_2026.pdf",
-            "source_sha256": "c0e3eb3f8795e8854d816855068fb4af4a365aff0046d617215843f361868443",
-            "source_kind": "pdf",
-            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
-            "raw_machine_format": false,
-            "artifact_lookup_required": false
-          }
-        ],
-        "ip_data_security": [
-          {
-            "text": "IA I ZAWODY STRZELECKIE DLA STRAŻAKÓW OSP Budżet ponad 377 tys. zł Samorząd Województwa Dolnośląskiego wspiera również ratownictwo górskie i wodne. Ponad 2 mln zł trafiło do grup GOPR na zakup sprzętu, szkolenia i modernizację zaplecza ratowniczego, a 600 tys. zł przeznaczono na działalność ratowników wodnych. Kolejne 3 mln zł przyznano Państwowej Straży Pożarnej na samochody do zwalczania zagrożeń środowiskowych, a środki otrzymały także Policja i Straż Graniczna na wyposaże- nie oraz poprawę warunków pracy. Równ…",
-            "source": "files/Na_Dobrej_Drodze_nr_3_2026.pdf",
-            "source_url": "https://umwd.dolnyslask.pl/fileadmin/user_upload/Biuro_Prasowe/Dolnyslask_na_dobrej_drodze/Na_Dobrej_Drodze_nr_3_2026.pdf",
-            "source_sha256": "c0e3eb3f8795e8854d816855068fb4af4a365aff0046d617215843f361868443",
-            "source_kind": "pdf",
-            "provenance_strength": "SOURCE_URL_ATTRIBUTED",
-            "raw_machine_format": false,
-            "artifact_lookup_required": false
-          },
-          {
-            "text": "nik w swojej historii, a w tle trwają kolejne... [ więcej ] Dolny Śląsk liderem profilaktyki raka prostaty Urząd Marszałkowski 15-04-2026 Ponad 4600 przebadanych mężczyzn i 105 wykrytych zmian nowotworowych – to efekty pilotażowego programu profilaktyki raka prostaty realizowanego na Dolnym... [ więcej ] 1 2 3 4 5 6 7 8 9 10 Multimedia Dolnośląskie - Poszerzamy Perspektywę Dolnośląskie - Poszerzamy Perspektywę + zobacz inne Konkurs architektoniczno-urbanistyczny + https://inwdo.pl/konkurs-architektoniczno-urbanist…",
-            "source": "files/portal_page_http.txt",
-            "source_url": null,
-            "source_sha256": "08a4dd16d5a50d487e34cb7244d36050a65c4c55f9ca0bc581ed6009659853ca",
-            "source_kind": "text",
-            "provenance_strength": "DOCUMENT_HASH_ATTRIBUTED",
-            "raw_machine_format": false,
-            "artifact_lookup_required": false
-          }
-        ]
-      },
+      "evidence": {},
       "provenance_override": null,
       "evidence_instruction": "A compact snippet without document path+SHA is navigation evidence only. Follow artifact_locator before resolving a mandatory gate from legacy/unattributed material. Raw machine-format text is display-cleaned but must still be checked against its source artifact.",
       "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
@@ -490,51 +462,9 @@
         "release_tag": "dce-harvest-32276950674"
       },
       "evidence_quality": {
-        "raw_status": "DOWNLOADED_PUBLIC",
-        "documents_with_text": 1,
-        "text_chars": 1316,
-        "attributed_compact_snippets": 0,
-        "artifact_lookup_required_snippets": 0,
-        "all_compact_snippets_document_attributed": false
-      },
-      "evidence": {},
-      "provenance_override": null,
-      "evidence_instruction": "A compact snippet without document path+SHA is navigation evidence only. Follow artifact_locator before resolving a mandatory gate from legacy/unattributed material. Raw machine-format text is display-cleaned but must still be checked against its source artifact.",
-      "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
-    },
-    {
-      "candidate_id": "US-SAM:1608990e339249edbfce47acd2bdd690",
-      "title": "CDS SWM",
-      "buyer": "DEPT OF DEFENSE",
-      "portal": "US_SAM",
-      "notice_url": "https://sam.gov/opp/1608990e339249edbfce47acd2bdd690/view",
-      "deadline": "2026-12-16T17:00:00+00:00",
-      "estimated_value": null,
-      "currency": null,
-      "review_stage": "DCE_AUTHENTICITY",
-      "gate_readiness": false,
-      "content_quality": "UNKNOWN_RETRIEVED_DOCUMENT",
-      "evidence_gate_coverage": 0,
-      "spm_post_dce_score": 11,
-      "spm_fit_band": "LOW",
-      "spm_fit_reasons": [],
-      "spm_friction_signals": [],
-      "deadline_authority_status": "MISSING",
-      "deadline_conflict": false,
-      "authoritative_submission_date": null,
-      "source_dce_run_id": 49334498798,
-      "source_shard": 7,
-      "review_key": "510dc5ba9a965626366b0e1a56a5f78ac85069992ddb4f228daf0760a43ea16c",
-      "artifact_locator": {
-        "dce_run_id": 49334498798,
-        "shard": 7,
-        "candidate_id": "US-SAM:1608990e339249edbfce47acd2bdd690",
-        "release_tag": "dce-harvest-49334498798"
-      },
-      "evidence_quality": {
-        "raw_status": "DOWNLOADED_PUBLIC",
-        "documents_with_text": 3,
-        "text_chars": 51958,
+        "raw_status": null,
+        "documents_with_text": null,
+        "text_chars": null,
         "attributed_compact_snippets": 0,
         "artifact_lookup_required_snippets": 0,
         "all_compact_snippets_document_attributed": false
@@ -574,85 +504,14 @@
         "release_tag": "dce-harvest-32046506625"
       },
       "evidence_quality": {
-        "raw_status": "DOWNLOADED_PUBLIC",
-        "documents_with_text": 1,
-        "text_chars": 13563,
+        "raw_status": null,
+        "documents_with_text": null,
+        "text_chars": null,
         "attributed_compact_snippets": 0,
-        "artifact_lookup_required_snippets": 6,
+        "artifact_lookup_required_snippets": 0,
         "all_compact_snippets_document_attributed": false
       },
-      "evidence": {
-        "certifications_partner": [
-          {
-            "text": "unit&eacute; de conditionnement de vaccins&nbsp;;</li> <li>Acquisition de mat&eacute;riels roulants au profit du sous-secteur de l&rsquo;&eacute;levage et de l&rsquo;UGP/FSRP&nbsp;;</li> <li>Mise en place d&#39;une M&eacute;ga plateforme digitale :</li> <li>Conception, Impl&eacute;mentation, h&eacute;bergement et d&eacute;ploiement des applications&nbsp;;</li> <li>Acquisition &eacute;quipements pour le laboratoire National de l&#39;&Eacute;levage&nbsp;;</li> <li>Acquisition de semences pour la r&eacute;habilitatio…",
-            "source": null,
-            "source_url": null,
-            "source_sha256": null,
-            "source_kind": null,
-            "provenance_strength": "LEGACY_UNATTRIBUTED",
-            "raw_machine_format": false,
-            "artifact_lookup_required": true
-          }
-        ],
-        "staffing_team": [
-          {
-            "text": "orologiques)&nbsp;;</li> <li>&Eacute;tude architecturale et technique des infrastructures pour la mise en place d&#39;un centre d&#39;excellence de conseil agricole et rural&nbsp;;</li> <li>Recrutement d&#39;un cabinet pour la mise en place des syst&egrave;mes d&rsquo;information&nbsp;;</li> <li>Recrutement d&#39;un consultant pour l&rsquo;&eacute;tude, la Supervision et contr&ocirc;le des travaux et &eacute;quipements /z (R&eacute;habilitation et extension de 2700 ha de PIV-Vall&eacute;e du fleuve S&eacute;n&eacu…",
-            "source": null,
-            "source_url": null,
-            "source_sha256": null,
-            "source_kind": null,
-            "provenance_strength": "LEGACY_UNATTRIBUTED",
-            "raw_machine_format": false,
-            "artifact_lookup_required": true
-          }
-        ],
-        "sla_onsite": [
-          {
-            "text": "&eacute;s pour les Emprunteurs sollicitant le Financement de Projet d&rsquo;Investissement (FPI)&nbsp;: Fournitures, Travaux, Services Autres que des Services de Consultants et Services de Consultants (&eacute;dit&eacute; en novembre 2020, r&eacute;vis&eacute; en septembre 2023).</p> <p>Les avis relatifs aux diff&eacute;rents march&eacute;s qui doivent &ecirc;tre pass&eacute;s conform&eacute;ment aux proc&eacute;dures d&#39;appel &agrave; la concurrence internationale de la Banque mondiale seront publi&eacute;s, d…",
-            "source": null,
-            "source_url": null,
-            "source_sha256": null,
-            "source_kind": null,
-            "provenance_strength": "LEGACY_UNATTRIBUTED",
-            "raw_machine_format": false,
-            "artifact_lookup_required": true
-          }
-        ],
-        "term_value": [
-          {
-            "text": "> <ul> <li>SC3.1 Faciliter le commerce &agrave; travers les principaux corridors et consolider le syst&egrave;me de r&eacute;serves alimentaires</li> <li>SC3.2 Soutenir le d&eacute;veloppement des cha&icirc;nes de valeur strat&eacute;giques et r&eacute;gionales.</li> </ul> </li> <li>Composante 4. Intervention d&rsquo;urgence contingente (CERC)</li> <li>Composante 5. Gestion du programme.</li> </ul> <p>Les projets de march&eacute;s de Fournitures, Travaux, Services Autres que des Services de Consultants et Services…",
-            "source": null,
-            "source_url": null,
-            "source_sha256": null,
-            "source_kind": null,
-            "provenance_strength": "LEGACY_UNATTRIBUTED",
-            "raw_machine_format": false,
-            "artifact_lookup_required": true
-          },
-          {
-            "text": "ur de mati&egrave;re organique et tari&egrave;re motoris&eacute;e)&nbsp;;</li> <li>Acquisition et entretien d&#39;animaux reproducteurs et exp&eacute;rimentaux pour l&#39;&Eacute;cole Inter-&Eacute;tats des Sciences et M&eacute;dicines V&eacute;t&eacute;rinaires&nbsp;;</li> <li>Fourniture et installation de groupes motopompes (GMP) et de groupes &eacute;lectropompes (GEP) pour la r&eacute;habilitation de 2000 ha de PIV-Vall&eacute;e du fleuve S&eacute;n&eacute;gal&nbsp;;</li> <li>Solarisation et renouvellement de …",
-            "source": null,
-            "source_url": null,
-            "source_sha256": null,
-            "source_kind": null,
-            "provenance_strength": "LEGACY_UNATTRIBUTED",
-            "raw_machine_format": false,
-            "artifact_lookup_required": true
-          }
-        ],
-        "forms_signatures": [
-          {
-            "text": "nbsp; Agriculture</p> <p><strong>Cr&eacute;dit No&nbsp;:</strong>&nbsp; &nbsp;&nbsp;&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 74860-SN</p> <p><strong>ID No du projet&nbsp;: &nbsp;&nbsp;&nbsp;</strong>P180244</p> <p>Le Programme de R&eacute;silience du Syst&egrave;me Alimentaire en Afrique de l&rsquo;Ouest (PRSA/FSRP) approuv&eacute; par les Administrateurs de la Banque mondiale le 18 novembre 2021 est mis en &oelig;uvre dans le cadre d&rsquo;une approche programmatique multi-phases. Les phases I et II comprennent le Burk…",
-            "source": null,
-            "source_url": null,
-            "source_sha256": null,
-            "source_kind": null,
-            "provenance_strength": "LEGACY_UNATTRIBUTED",
-            "raw_machine_format": false,
-            "artifact_lookup_required": true
-          }
-        ]
-      },
+      "evidence": {},
       "provenance_override": null,
       "evidence_instruction": "A compact snippet without document path+SHA is navigation evidence only. Follow artifact_locator before resolving a mandatory gate from legacy/unattributed material. Raw machine-format text is display-cleaned but must still be checked against its source artifact.",
       "finality": "NOT_A_VERDICT_ASSISTANT_MUST_ADJUDICATE"
