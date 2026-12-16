@@ -1,10 +1,10 @@
 {
   "schema": "DCE_AUTHENTICITY_BACKLOG_DIAGNOSTIC_V1",
-  "latest_source_dce_run_id": 49544649319,
+  "latest_source_dce_run_id": 49732506617,
   "total_inbox_rows": 160,
-  "dce_authenticity_rows": 20,
+  "dce_authenticity_rows": 21,
   "portal_counts": {
-    "TED": 2,
+    "TED": 3,
     "DE_DOE": 2,
     "ES_PLACSP": 2,
     "GENERIC_PUBLIC_PAGE": 2,
@@ -19,14 +19,22 @@
   },
   "status_counts": {
     "UNKNOWN_RETRIEVED_DOCUMENT": 13,
-    "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED": 7
+    "SUBSTANTIVE_DCE_RELEVANCE_UNVERIFIED": 8
   },
   "reason_counts": {
-    "NON_AUTHORITATIVE": 19,
+    "NON_AUTHORITATIVE": 20,
     "AUTH_REQUIRED": 1
   },
   "method_counts": {},
   "recovery_opportunities": [
+    {
+      "portal": "TED",
+      "blocked": 3,
+      "likely_public_recovery_target": 0,
+      "reason_counts": {
+        "NON_AUTHORITATIVE": 3
+      }
+    },
     {
       "portal": "DE_DOE",
       "blocked": 2,
@@ -61,14 +69,6 @@
     },
     {
       "portal": "SK_UVO",
-      "blocked": 2,
-      "likely_public_recovery_target": 0,
-      "reason_counts": {
-        "NON_AUTHORITATIVE": 2
-      }
-    },
-    {
-      "portal": "TED",
       "blocked": 2,
       "likely_public_recovery_target": 0,
       "reason_counts": {
@@ -127,12 +127,12 @@
   "samples_by_reason": {
     "NON_AUTHORITATIVE": [
       {
-        "candidate_id": "TED:819843-2026",
+        "candidate_id": "TED:834422-2026",
         "portal": "TED",
-        "title": "Spain – Digital printing services – Trabajos de digitalización sobre la documentación Archivo Nacional",
-        "buyer": "Departament de Cultura",
+        "title": "Cyprus – Printing services – Εκτύπωση Διδακτικών Βιβλίων ΥΑΠ (ΥΑΠ 26/26)",
+        "buyer": "Υπουργείο Παιδείας Αθλητισμού και Νεολαίας",
         "status": "UNKNOWN_RETRIEVED_DOCUMENT",
-        "notice_url": "https://ted.europa.eu/en/notice/-/detail/819843-2026"
+        "notice_url": "https://ted.europa.eu/en/notice/-/detail/834422-2026"
       },
       {
         "candidate_id": "DE-DOE:93503885-9bed-4b3b-bf52-1fe9917eeb06:01",
