@@ -1,14 +1,14 @@
 {
   "schema": "GPT_INBOX_HEALTH_V4_FAIR_SHARE_PROVENANCE",
-  "updated_at": "2026-12-17T03:31:55.054848+00:00",
+  "updated_at": "2026-12-17T10:16:53.780010+00:00",
   "inbox_schema": "GPT_WEB_REVIEW_INBOX_V3_FAIR_SHARE",
-  "latest_source_dce_run_id": 49967263539,
+  "latest_source_dce_run_id": 50028574460,
   "counts": {
     "pending_gpt_web_review": 160,
     "reviewed_ticks_total": 540,
     "excluded_already_reviewed": 0,
     "excluded_already_in_final_bank": 0,
-    "pending_before_visible_cap": 169,
+    "pending_before_visible_cap": 168,
     "pending_by_stage": {
       "BUSINESS_GATES": 140,
       "DCE_AUTHENTICITY": 20
@@ -20,15 +20,15 @@
     },
     "pending_by_fit_band": {
       "HOT": 13,
-      "GOOD": 49,
-      "MAYBE": 61,
+      "GOOD": 51,
+      "MAYBE": 59,
       "LOW": 37
     },
     "pending_by_portal": {
       "TED": 64,
-      "IRELAND_ETENDERS": 10,
+      "IRELAND_ETENDERS": 11,
       "MALTA_EPPS": 11,
-      "US_SAM": 32,
+      "US_SAM": 31,
       "CA_CANADABUYS": 4,
       "WORLD_BANK": 6,
       "PL_EZAMOWIENIA": 5,
@@ -59,15 +59,15 @@
     },
     "selected_by_band": {
       "HOT": 13,
-      "GOOD": 49,
-      "MAYBE": 61,
+      "GOOD": 51,
+      "MAYBE": 59,
       "LOW": 37
     },
     "selected_by_portal": {
       "TED": 64,
-      "IRELAND_ETENDERS": 10,
+      "IRELAND_ETENDERS": 11,
       "MALTA_EPPS": 11,
-      "US_SAM": 32,
+      "US_SAM": 31,
       "CA_CANADABUYS": 4,
       "WORLD_BANK": 6,
       "PL_EZAMOWIENIA": 5,
@@ -90,30 +90,30 @@
     "authenticity_target": 20,
     "low_surveillance_target": 20,
     "selected_by_lane": {
-      "SPM_PRIORITY": 115,
+      "SPM_PRIORITY": 119,
       "DCE_AUTHENTICITY_REPAIR": 20,
       "LOW_PORTAL_SURVEILLANCE": 20,
-      "ELASTIC_FILL": 5
+      "ELASTIC_FILL": 1
     },
     "selected_by_stage": {
-      "BUSINESS_GATES": 135,
-      "DCE_AUTHENTICITY": 25
+      "BUSINESS_GATES": 139,
+      "DCE_AUTHENTICITY": 21
     },
     "selected_by_band": {
       "HOT": 13,
-      "GOOD": 44,
-      "MAYBE": 65,
+      "GOOD": 42,
+      "MAYBE": 67,
       "LOW": 38
     },
     "selected_by_portal": {
-      "TED": 70,
-      "IRELAND_ETENDERS": 9,
+      "TED": 67,
+      "IRELAND_ETENDERS": 10,
       "MALTA_EPPS": 10,
-      "US_SAM": 27,
+      "US_SAM": 28,
       "CA_CANADABUYS": 3,
       "WORLD_BANK": 7,
       "PL_EZAMOWIENIA": 5,
-      "EE_RHR": 10,
+      "EE_RHR": 11,
       "CYPRUS_EPPS": 1,
       "ES_PLACSP": 4,
       "GENERIC_PUBLIC_PAGE": 4,
@@ -125,36 +125,37 @@
       "SCOTLAND_PCS": 1
     }
   },
-  "review_index_count": 1093,
+  "review_index_count": 1096,
   "review_index_counts": {
-    "pending_total_uncapped": 1093,
+    "pending_total_uncapped": 1096,
     "by_stage": {
-      "BUSINESS_GATES": 802,
+      "BUSINESS_GATES": 805,
       "DCE_AUTHENTICITY": 291
     },
     "by_spm_fit_band": {
       "HOT": 13,
-      "GOOD": 55,
-      "MAYBE": 70,
-      "LOW": 955
+      "GOOD": 57,
+      "MAYBE": 72,
+      "LOW": 954
     },
     "rich_hot_window_target": 160,
-    "overflow_beyond_hot_160": 933,
-    "cross_portal_duplicates_collapsed": 8
+    "overflow_beyond_hot_160": 936,
+    "cross_portal_duplicates_collapsed": 7
   },
-  "true_pending_before_hot_cap": 1093,
-  "overflow_beyond_hot_160": 933,
+  "true_pending_before_hot_cap": 1096,
+  "overflow_beyond_hot_160": 936,
   "assistant_read_batch_count": 16,
   "assistant_read_batch_size": 10,
   "assistant_read_batch_schema": "GPT_WEB_READ_BATCH_MANIFEST_V3_PROVENANCE_REFRESH",
   "provenance_overrides_applied_in_window": 0,
   "recovery_metrics": {},
   "index_recovery": {
-    "shard_files_scanned_this_refresh": 155,
-    "adjudication_rows_scanned_this_refresh": 1221,
-    "gate_rows_seen_this_refresh": 327,
-    "authenticity_rows_seen_this_refresh": 35,
+    "shard_files_scanned_this_refresh": 147,
+    "adjudication_rows_scanned_this_refresh": 1153,
+    "gate_rows_seen_this_refresh": 307,
+    "authenticity_rows_seen_this_refresh": 31,
     "source_runs_seen_this_refresh": [
+      50028574460,
       49967263539,
       49931338558,
       49854844931,
@@ -163,8 +164,7 @@
       49544649319,
       49334498798,
       49194220721,
-      49096383698,
-      49040070589
+      49096383698
     ]
   },
   "healthy": true,
