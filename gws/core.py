@@ -140,16 +140,16 @@ def fingerprint(title: str, buyer: str) -> str:
 # ---------------- keyword prefilter (cheap, before any LLM) ----------------
 POSITIVE = [
     # EN
-    r"website", r"web ?site", r"web development", r"web design", r"microsite", r"landing page", r"portal",
+    r"website", r"web ?site", r"web development", r"web design", r"microsite", r"landing page",
     r"\bcms\b", r"wordpress", r"drupal", r"dashboard", r"data visuali[sz]ation", r"infographic",
     r"video", r"film(ing)?\b", r"animation", r"motion graphic", r"explainer", r"documentary",
     r"e-?learning", r"online (course|training|learning)", r"\bmooc\b", r"brand(ing)?\b", r"visual identity",
     r"logo", r"graphic design", r"annual report", r"brochure", r"newsletter", r"communication(s)? (campaign|services|support)",
     r"dissemination", r"social media", r"translation", r"subtitl", r"transcription", r"digiti[sz]ation", r"\bocr\b",
-    r"automation", r"chatbot", r"app development", r"mobile app",
+    r"chatbot", r"mobile app",
     # FR
     r"site (internet|web)", r"refonte", r"vid[ée]o", r"identit[ée] visuelle", r"charte graphique", r"motion design",
-    r"tableau de bord", r"traduction", r"sous-titr", r"num[ée]risation", r"plateforme", r"communication",
+    r"tableau de bord", r"traduction", r"sous-titr", r"num[ée]risation", r"campagne de communication", r"sensibilisation",
     # NL / DE / ES / IT
     r"webs(ite|ites)", r"huisstijl", r"vertaling", r"internetseite", r"webseite", r"internetauftritt", r"relaunch",
     r"[üu]bersetzung", r"erkl[äa]rvideo", r"sitio web", r"p[áa]gina web", r"traducci[óo]n", r"sito web", r"traduzione",
@@ -159,12 +159,13 @@ NEGATIVE = [
     r"casino", r"gambling", r"lottery", r"betting", r"loterie",
     r"construction works", r"travaux de", r"road works", r"asphalt", r"catering", r"cleaning services",
     r"vehicle", r"fuel", r"medical equipment", r"pharmaceutical", r"weapon", r"ammunition", r"munitions",
+    r"surveillance", r"cctv", r"kubernetes", r"server", r"equipment", r"supplies", r"furniture", r"hardware",
+    r"dostaw", r"lieferung", r"fourniture", r"licen[cs]", r"maintenance", r"infrastructure", r"network",
     r"\bsap\b", r"\berp\b", r"mainframe", r"data cent(er|re)", r"hardware supply",
 ]
 _POS = re.compile("|".join(POSITIVE), re.I)
 _NEG = re.compile("|".join(NEGATIVE), re.I)
-CPV_GOOD = ("722", "7221", "7241", "7231", "7226", "79341", "79342", "79416", "79822", "79530", "79540",
-            "92111", "92112", "80420", "80500", "48000")
+CPV_GOOD = ("72413", "79341", "79342", "79416", "79822", "79530", "92111", "92112", "80420")
 
 
 def prefilter(r: dict) -> bool:
