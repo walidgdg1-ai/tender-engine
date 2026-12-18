@@ -33,9 +33,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout: |
-            gws
-            .github
+          fetch-depth: 1
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
