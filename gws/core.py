@@ -156,10 +156,10 @@ POSITIVE = [
 ]
 NEGATIVE = [
     r"\bmusic", r"musique", r"concert", r"alcohol", r"alcool", r"\bbeer\b", r"\bwine\b", r"\bvin\b", r"brewery",
-    r"casino", r"gambling", r"lottery", r"betting", r"loterie",
+    r"casino", r"gambling", r"lottery", r"betting", r"loterie", r"lutrij", r"lotter", r"wett",
     r"construction works", r"travaux de", r"road works", r"asphalt", r"catering", r"cleaning services",
     r"vehicle", r"fuel", r"medical equipment", r"pharmaceutical", r"weapon", r"ammunition", r"munitions",
-    r"surveillance", r"cctv", r"kubernetes", r"server", r"equipment", r"supplies", r"furniture", r"hardware",
+    r"surveillance", r"telecommunicat", r"t[ée]l[ée]com", r"telefon", r"telephon", r"endoscop", r"videolaring", r"videokolon", r"videogastro", r"medical", r"m[ée]dica", r"suivi-animation", r"suivi animation", r"cctv", r"kubernetes", r"server", r"equipment", r"supplies", r"furniture", r"hardware",
     r"dostaw", r"lieferung", r"fourniture", r"licen[cs]", r"maintenance", r"infrastructure", r"network",
     r"\bsap\b", r"\berp\b", r"mainframe", r"data cent(er|re)", r"hardware supply",
 ]
