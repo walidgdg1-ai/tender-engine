@@ -10,6 +10,10 @@ Objectif : voir **toute** la commande publique et tous les projets financés com
       CH simap, AT, LU, IE eTenders, ES PLACSP, PT BASE, IT ANAC, DK, NO Doffin, FI Hilma, EE, LT, LV, PL BZP, CZ, SK,
       GR, CY, MT, UK Public Contracts Scotland + Proactis, QC SEAO, UNGM, ZA eTenders, AusTender
 - [ ] SAM.gov (clé gratuite à mettre dans les secrets)
+- [ ] CanadaBuys : refuse les robots (403) → demander l'accès / passer par le portail officiel, pas de contournement
+- [ ] Recherche web d'appels d'offres privés : via une API de recherche officielle (Brave Search / Google Programmable Search, clé gratuite à fournir)
+- [ ] NZ GETS (flux RSS public), Kohesio (exports CSV par pays sur kohesio.ec.europa.eu/services)
+- [ ] À réparer : ES PLACSP (timeout), IT ANAC (0), AT (404), CY (fail-closed), UK PCS (timeout), UK Proactis (TLS), UNGM, ZA, AU
 - [ ] US State & Local : portails des 50 États + grandes villes (BidNet, Periscope/Bonfire publics, OpenGov)
 - [ ] NZ GETS, AU États (NSW eTendering, Vic, Qld), Canada provinces (MERX public, BC Bid, Alberta)
 - [ ] Kohesio (FEDER/FSE), KEEP (Interreg), LIFE, Erasmus+ results, Creative Europe

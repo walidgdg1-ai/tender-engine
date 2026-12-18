@@ -24,7 +24,7 @@ TODAY = datetime.now(timezone.utc).date().isoformat()
 LEGACY = {
     "be": ("discover_be_eproc_public.py", "BE", {"BE_SCAN_DAYS": "60", "BE_MAX_PAGES": "400"}),
     "nl": ("discover_nl_tenderned_rss.py", "NL", {}),
-    "de": ("discover_de_doe_production.py", "DE", {"DE_DOE_DELTA_MONTHS": "2"}),
+    "de": ("discover_de_doe_ocds.py", "DE", {"DE_DOE_DELTA_MONTHS": "2"}),
     "ch": ("discover_ch_simap.py", "CH", {}),
     "at": ("discover_at_datagv.py", "AT", {}),
     "lu": ("discover_lux_pmp.py", "LU", {}),
@@ -52,6 +52,7 @@ LEGACY = {
     "au": ("discover_austender_production.py", "AU", {}),
 }
 TIMEOUT = int(os.getenv("GWS_LEGACY_TIMEOUT", "900"))
+SLOW = {"es": 2400, "uk_pcs": 2400, "za": 2400, "de": 2400, "it": 1800}
 
 
 def _first(d: dict, *keys):
@@ -105,7 +106,7 @@ def run_legacy(key: str) -> list[dict]:
     if not env.get("CHROME_BIN"):
         env["CHROME_BIN"] = shutil.which("google-chrome") or shutil.which("chromium") or ""
     proc = subprocess.run([sys.executable, str(path)], cwd=REPO, env=env, capture_output=True, text=True,
-                          timeout=TIMEOUT)
+                          timeout=SLOW.get(key, TIMEOUT))
     rows = []
     for name in ("current.jsonl", "raw.jsonl"):
         f = out / name
@@ -117,7 +118,18 @@ def run_legacy(key: str) -> list[dict]:
                     pass
             if rows:
                 break
+    stats = ""
+    if (out / "stats.json").exists():
+        try:
+            st = json.loads((out / "stats.json").read_text())
+            stats = json.dumps({k: st.get(k) for k in ("errors", "raw_materialized", "current_materialized")})[:600]
+        except ValueError:
+            pass
     shutil.rmtree(out, ignore_errors=True)
-    if not rows and proc.returncode != 0:
-        raise RuntimeError(f"exit {proc.returncode}: {(proc.stderr or proc.stdout)[-300:]}")
+    if not rows:
+        tail = [ln for ln in (proc.stderr or "").splitlines() if ln.strip()][-6:]
+        msg = f"exit {proc.returncode} | stats {stats} | stderr {' / '.join(tail)[-700:]}"
+        if proc.returncode != 0:
+            raise RuntimeError(msg)
+        print(f"[{key}] empty: {msg}", flush=True)
     return [m for m in (_map(r, key, country) for r in rows) if m]

@@ -284,8 +284,16 @@ def uk_ukri() -> list[dict]:
     out = []
     lo = (TODAY - timedelta(days=45)).isoformat()
     for page in range(1, 21):
-        data = http_json("https://gtr.ukri.org/api/projects", params={"p": page, "s": 100, "sf": "pro.sd", "so": "D"},
-                         headers={"Accept": "application/vnd.rcuk.gtr.json-v7"})
+        data, last = None, None
+        for url, hdr in (("https://gtr.ukri.org/gtr/api/projects.json", {"Accept": "application/json"}),
+                         ("https://gtr.ukri.org/api/projects", {"Accept": "application/vnd.rcuk.gtr.json-v7"})):
+            try:
+                data = http_json(url, params={"p": page, "s": 100, "sf": "pro.sd", "so": "D"}, headers=hdr, retries=1)
+                break
+            except Exception as e:  # noqa: BLE001
+                last = e
+        if data is None:
+            raise last
         projs = data.get("project") or []
         stop = False
         for p in projs:
@@ -312,6 +320,7 @@ def us_usaspending_grants() -> list[dict]:
                         "time_period": [{"start_date": (TODAY - timedelta(days=30)).isoformat(),
                                          "end_date": TODAY.isoformat()}],
                         "award_amounts": [{"lower_bound": 200000}]},
+            "subawards": False,
             "fields": ["Award ID", "Recipient Name", "Award Amount", "Description", "Start Date", "Awarding Agency",
                        "generated_internal_id"],
             "limit": 100, "page": 1, "sort": "Award Amount", "order": "desc"}
