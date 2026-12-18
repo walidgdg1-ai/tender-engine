@@ -25,7 +25,7 @@
 | x_de | 0 | 0 | RuntimeError: exit 3: ss bound. Currentness is recalculated  |
 | x_dk | 725 | 725 |  |
 | x_ee | 0 | 0 |  |
-| x_es | 0 | 0 | TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12. |
+| x_es | 8361 | 8361 | TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12. |
 | x_fi | 1477 | 1477 |  |
 | x_gr | 6100 | 6100 |  |
 | x_ie | 534 | 534 |  |
@@ -106,6 +106,8 @@
 - **None** — [Production of IEC Materials for behavioral change communication campaign.](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487362) · Adolescent Girls Initiative for Learning and Empowerment · Nigeria · deadline None  
   →  · budget ? · ⚠ 
   📂 DCE: no_doc_url
+- **None** — [Norway – Motion picture projection services – Operation of cinemas and kiosks - concession contract](https://ted.europa.eu/en/notice/-/detail/783524-2026) · Lørenskog kommune · NOR · deadline None  
+  →  · budget ? · ⚠ 
 - **None** — [Conception, réalisation et gestion de projet de la campagne de prévention de l’Assurance immobilière Berne (AIB)](https://www.simap.ch/en/project-detail/1ce37b7f-a884-4030-a65e-67acec294f7b) · Assurance immobilière Berne (AIB) · CH · deadline None  
   →  · budget ? · ⚠ 
 - **None** — [MP-260000 renouvellement complet de la Osttangente de Bâle / numérisation des archives](https://www.simap.ch/en/project-detail/c334ce96-991f-47d8-97e5-c206b350256e) · Eidgenössisches Departement für Umwelt, Verkehr, Energie und · CH · deadline None  
@@ -113,8 +115,6 @@
 - **None** — [PrestImp_B2 / Impression et finition de brochures, dépliants et flyers](https://www.simap.ch/en/project-detail/6dc64468-cb44-46dc-9101-128c4880ccca) · Centrale municipale d'achat et d'impression de la Ville de G · CH · deadline None  
   →  · budget ? · ⚠ 
 - **None** — [Red Hat JBoss EAP ELS](https://udbud.dk/detaljevisning?noticeId=a01afeb6-9f90-497b-b937-ff02d5f58373&noticeVersion=01&noticePublicationNumber=) · Styrelsen for It og Læring · DK · deadline None  
-  →  · budget ? · ⚠ 
-- **None** — [B540 BRS Næstved - Øvelseshus](https://udbud.dk/detaljevisning?noticeId=e549860c-0784-4431-a120-312bb3fc4857&noticeVersion=01&noticePublicationNumber=) · Forsvaret og Forsvarsministeriets styrelser · DK · deadline None  
   →  · budget ? · ⚠ 
 
 ## Projets financés à prospecter (25)
