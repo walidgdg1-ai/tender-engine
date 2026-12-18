@@ -80,7 +80,7 @@ def collect(con, names: list[str]) -> None:
         except Exception as e:  # noqa: BLE001
             return name, [], f"{type(e).__name__}: {e}"[:500]
 
-    with ThreadPoolExecutor(max_workers=4) as pool:
+    with ThreadPoolExecutor(max_workers=int(os.getenv('GWS_WORKERS', '6'))) as pool:
         for name, rows, err in pool.map(one, names):
             ins = upsert(con, rows) if rows else 0
             con.execute("INSERT INTO runs VALUES (?,?,?,?,?)", (now_iso(), name, len(rows), ins, err))

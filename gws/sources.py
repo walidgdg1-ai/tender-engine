@@ -253,7 +253,117 @@ def us_nsf() -> list[dict]:
     return out
 
 
+def us_nih() -> list[dict]:
+    """US — NIH RePORTER projects starting in the last 30 days (no key)."""
+    out, offset = [], 0
+    lo = (TODAY - timedelta(days=30)).isoformat()
+    while offset < 5000:
+        data = http_json("https://api.reporter.nih.gov/v2/projects/search", body={
+            "criteria": {"project_start_date": {"from_date": lo, "to_date": TODAY.isoformat()}},
+            "include_fields": ["ApplId", "ProjectTitle", "Organization", "ContactPiName", "ProjectStartDate",
+                               "AwardAmount", "AbstractText", "ProjectDetailUrl"],
+            "offset": offset, "limit": 500})
+        res = data.get("results") or []
+        for p in res:
+            org = (p.get("organization") or {})
+            out.append({
+                "id": f"nih:{p.get('appl_id')}", "kind": "funded_project", "source": "NIH", "country": "US",
+                "title": clean(p.get("project_title"), 400),
+                "buyer": clean(f"{org.get('org_name', '')} — PI {p.get('contact_pi_name', '')}", 300),
+                "description": clean(p.get("abstract_text")), "url": p.get("project_detail_url") or "",
+                "published": None, "deadline": iso_date(p.get("project_start_date")),
+                "value": p.get("award_amount"), "currency": "USD"})
+        if len(res) < 500:
+            break
+        offset += 500
+    return out
+
+
+def uk_ukri() -> list[dict]:
+    """UK — UKRI Gateway to Research, projects starting recently (no key)."""
+    out = []
+    lo = (TODAY - timedelta(days=45)).isoformat()
+    for page in range(1, 21):
+        data = http_json("https://gtr.ukri.org/api/projects", params={"p": page, "s": 100, "sf": "pro.sd", "so": "D"},
+                         headers={"Accept": "application/vnd.rcuk.gtr.json-v7"})
+        projs = data.get("project") or []
+        stop = False
+        for p in projs:
+            fund = (p.get("fund") or {})
+            start = iso_date(fund.get("start") or p.get("start"))
+            if start and start < lo:
+                stop = True
+                continue
+            out.append({
+                "id": f"ukri:{p.get('id')}", "kind": "funded_project", "source": "UKRI", "country": "GB",
+                "title": clean(p.get("title"), 400), "buyer": clean(p.get("leadOrganisationDepartment"), 300),
+                "description": clean(p.get("abstractText")), "url": f"https://gtr.ukri.org/projects?ref={p.get('grantReference', '')}",
+                "published": None, "deadline": start,
+                "value": ((fund.get("valuePounds") or {}).get("amount") if isinstance(fund.get("valuePounds"), dict) else fund.get("valuePounds")),
+                "currency": "GBP"})
+        if stop or not projs:
+            break
+    return out
+
+
+def us_usaspending_grants() -> list[dict]:
+    """US — federal grants to non-profits/universities/local gov signed recently (USAspending, no key)."""
+    body = {"filters": {"award_type_codes": ["02", "03", "04", "05"],
+                        "time_period": [{"start_date": (TODAY - timedelta(days=30)).isoformat(),
+                                         "end_date": TODAY.isoformat()}],
+                        "award_amounts": [{"lower_bound": 200000}]},
+            "fields": ["Award ID", "Recipient Name", "Award Amount", "Description", "Start Date", "Awarding Agency",
+                       "generated_internal_id"],
+            "limit": 100, "page": 1, "sort": "Award Amount", "order": "desc"}
+    out = []
+    for page in range(1, 21):
+        body["page"] = page
+        data = http_json("https://api.usaspending.gov/api/v2/search/spending_by_award/", body=body)
+        res = data.get("results") or []
+        for a in res:
+            out.append({
+                "id": f"usas:{a.get('generated_internal_id')}", "kind": "funded_project", "source": "USAspending",
+                "country": "US", "title": clean(a.get("Description"), 400) or clean(a.get("Award ID")),
+                "buyer": clean(f"{a.get('Recipient Name', '')} (funder: {a.get('Awarding Agency', '')})", 300),
+                "description": clean(a.get("Description")),
+                "url": f"https://www.usaspending.gov/award/{a.get('generated_internal_id')}",
+                "published": None, "deadline": iso_date(a.get("Start Date")), "value": a.get("Award Amount"),
+                "currency": "USD"})
+        if not (data.get("page_metadata") or {}).get("hasNext"):
+            break
+    return out
+
+
+def canada_buys() -> list[dict]:
+    """Canada federal — CanadaBuys open tender notices CSV (no key)."""
+    text = http("https://canadabuys.canada.ca/opendata/pub/openTenderNotice-ouvertAvisAppelOffres.csv",
+                timeout=180).decode("utf-8-sig", "replace")
+    out = []
+    for r in csv.DictReader(io.StringIO(text)):
+        g = lambda *ks: next((r[k] for k in r if k and any(x in k.lower() for x in ks) and r[k]), "")  # noqa: E731
+        ref = g("referencenumber", "reference")
+        dl = iso_date(g("tenderclosingdate", "closing"))
+        if not ref or (dl and dl < TODAY.isoformat()):
+            continue
+        out.append({
+            "id": f"canadabuys:{ref}", "kind": "tender", "source": "CanadaBuys", "country": "CA",
+            "title": clean(g("title-titre-eng", "title-titre", "title"), 400),
+            "buyer": clean(g("contractingentityname-nomentitcontractante-eng", "contractingentityname", "entity"), 300),
+            "description": clean(g("tenderdescription-descriptionappeloffres-eng", "description")),
+            "url": g("noticeurl-urlavis-eng", "noticeurl", "url"), "published": iso_date(g("publicationdate")),
+            "deadline": dl, "value": None, "currency": "CAD",
+            "cpv": [], "raw": json.dumps({"doc_urls": [g("noticeurl-urlavis-eng", "noticeurl")]})})
+    return out
+
+
 SOURCES = {
     "ted": ted, "uk_fts": uk_find_a_tender, "uk_cf": uk_contracts_finder, "boamp": fr_boamp,
     "worldbank": worldbank, "sam": us_sam, "cordis": cordis_horizon, "nsf": us_nsf,
+    "nih": us_nih, "ukri": uk_ukri, "usaspending": us_usaspending_grants, "canadabuys": canada_buys,
 }
+
+# national connectors inherited from the v2 engine
+from legacy import LEGACY, run_legacy  # noqa: E402
+
+for _k in LEGACY:
+    SOURCES[f"x_{_k}"] = (lambda k: (lambda: run_legacy(k)))(_k)
