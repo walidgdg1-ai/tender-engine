@@ -9,14 +9,17 @@
 | ted | 12516 | 12516 |  |
 | uk_cf | 180 | 116 |  |
 | uk_fts | 203 | 163 |  |
-| worldbank | 1848 | 461 |  |
+| worldbank | 2310 | 461 |  |
 
 ## Appels d'offres ouverts (25)
 
-- **95** — [PRESTATIONS DE PRISES DE VUE AUDIOVISUELLES POUR LA VILLE DE TERVILLE](https://www.boamp.fr/pages/avis/?q=idweb:26-120860) · COMMUNE DE TERVILLE · FR · deadline 2027-01-12  
+- **95** — [Netherlands – Graphic design services – Raamovereenkomst Grafische vormgeving](https://ted.europa.eu/en/notice/-/detail/790482-2026) · Gemeente Bergen op Zoom · NLD · deadline 2027-01-07  
   →  · budget ? · ⚠ 
   📂 DCE: page_only
-- **95** — [Finland – Translation services – Kielenhuoltopalvelut Työterveyslaitokselle](https://ted.europa.eu/en/notice/-/detail/879018-2026) · Työterveyslaitos · FIN · deadline 2027-01-14  
+- **95** — [France – Advertising campaign services – Campagnes de webmarketing Grenoble Alpes Métropole](https://ted.europa.eu/en/notice/-/detail/805244-2026) · GRENOBLE ALPES METROPOLE · FRA · deadline 2027-01-11  
+  →  · budget ? · ⚠ 
+  📂 DCE: ok
+- **95** — [PRESTATIONS DE PRISES DE VUE AUDIOVISUELLES POUR LA VILLE DE TERVILLE](https://www.boamp.fr/pages/avis/?q=idweb:26-120860) · COMMUNE DE TERVILLE · FR · deadline 2027-01-12  
   →  · budget ? · ⚠ 
   📂 DCE: page_only
 - **95** — [France – Motion picture and video production services – Projet PULSE - Production audiovisuelle de la Galerie et des méd](https://ted.europa.eu/en/notice/-/detail/872510-2026) · CAP SCIENCES · FRA · deadline 2027-01-15  
@@ -25,10 +28,16 @@
 - **95** — [Traitement de documents audiovisuels et services associés](https://www.boamp.fr/pages/avis/?q=idweb:26-122475) · Inrap · FR · deadline 2027-01-15  
   →  · budget ? · ⚠ 
   📂 DCE: login_wall
-- **95** — [France – Motion picture and video tape production and related services – PRESTATIONS DE REPORTAGES VIDEOS POUR LE COMPTE](https://ted.europa.eu/en/notice/-/detail/869878-2026) · CMAR PACA · FRA · deadline 2027-01-20  
+- **95** — [Production de contenus photos et vidéos et postproduction](https://www.boamp.fr/pages/avis/?q=idweb:26-113743) · FILIERIS · FR · deadline 2027-01-15  
+  →  · budget ? · ⚠ 
+  📂 DCE: ok
+- **95** — [ACCORD-CADRE RELATIF A LA REALISATION DE VIDEOS ET DE MONTAGES VIDEO POUR L'INSTITUT IMAGINE](https://www.boamp.fr/pages/avis/?q=idweb:26-120632) · Institut des maladies génétiques Imagine · FR · deadline 2027-01-18  
+  →  · budget ? · ⚠ 
+  📂 DCE: page_only
+- **95** — [PRESTATIONS DE REPORTAGES VIDEOS POUR LE COMPTE DE LA CHAMBRE DE METIERS ET DE L'ARTISANAT DE LA REGION PROVENCE-ALPES-C](https://www.boamp.fr/pages/avis/?q=idweb:26-120150) · CMAR PACA · FR · deadline 2027-01-20  
   →  · budget ? · ⚠ 
   📂 DCE: login_wall
-- **95** — [MARCHE DE COMMUNICATION](https://www.boamp.fr/pages/avis/?q=idweb:26-120634) · CDC MEDULLIENNE · FR · deadline 2027-01-22  
+- **95** — [Mise en place d'une plateforme web départementale multi-sites et refonte du site internet institutionnel de la Creuse et](https://www.boamp.fr/pages/avis/?q=idweb:26-119239) · Conseil Departemental De La Creuse · FR · deadline 2027-01-21  
   →  · budget ? · ⚠ 
   📂 DCE: ok
 - **95** — [Mise En oeuvre D'Actions De Communication Au Profit De L'Operation D'Ouverture Du Cailly](https://www.boamp.fr/pages/avis/?q=idweb:26-122130) · Syndicats des Bassins Versants Cailly-Aubette-Robec · FR · deadline 2027-01-22  
@@ -36,7 +45,22 @@
   📂 DCE: ok
 - **95** — [Ireland – E-learning services – Multi Party Framework agreement for the provision of eLearning and digital learning serv](https://ted.europa.eu/en/notice/-/detail/873981-2026) · Coillte CGA · IRL · deadline 2027-01-26  
   →  · budget ? · ⚠ 
+  📂 DCE: page_only
+- **95** — [Refonte du site internet institutionnel et création d'une application mobile liée](https://www.boamp.fr/pages/avis/?q=idweb:26-118373) · ville de Ferney Voltaire · FR · deadline 2027-01-26  
+  →  · budget ? · ⚠ 
+  📂 DCE: no_doc_url
+- **95** — [Transcription et encodage XML TEI d’almanachs de langue anglaise du XIX siècle](https://www.boamp.fr/pages/avis/?q=idweb:26-120693) · UNIVERSITE DE CAEN NORMANDIE · FR · deadline 2027-01-27  
+  →  · budget ? · ⚠ 
+  📂 DCE: login_wall
+- **95** — [Ireland – Graphic design services – Request for Tenders for the provision of full graphic design and management of print](https://ted.europa.eu/en/notice/-/detail/873983-2026) · Bord Iascaigh Mhara - Irish Sea Fisheries Board ( BIM ) · IRL · deadline 2027-01-29  
+  →  · budget ? · ⚠ 
+  📂 DCE: page_only
+- **95** — [Prestations de transcriptions](https://www.boamp.fr/pages/avis/?q=idweb:26-117949) · ARS Grand-est · FR · deadline 2027-02-05  
+  →  · budget ? · ⚠ 
   📂 DCE: ok
+- **95** — [Ireland – World wide web (www) site design services – UCDOPP5638 Dynamic Purchasing System for Web Design and Services](https://ted.europa.eu/en/notice/-/detail/765016-2026) · University College Dublin ( UCD ) · IRL · deadline 2036-12-07  
+  →  · budget ? · ⚠ 
+  📂 DCE: page_only
 - **None** — [Procurement of Video and Podcast on Mangrove Protection and Management in Indonesia (1.1.6.B.2)](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487547) · Mangroves for Coastal Resilience Project · Indonesia · deadline None  
   →  · budget ? · ⚠ 
   📂 DCE: no_doc_url
@@ -58,22 +82,6 @@
 - **None** — [Italy – Public relations services – TECHNICAL SPECIFICATIONS AND SELECTION PROCEDURE FOR THE IMPLEMENTING BODY FOR THE M](https://ted.europa.eu/en/notice/-/detail/794697-2026) · CONSORZIO TUTELA VINI D'ABRUZZO · ITA · deadline 2026-12-18  
   →  · budget ? · ⚠ 
 - **None** — [Malta – Public relations services – SPD2/2026/068 - Tender for the Provision of Destination Public Relations Services in](https://ted.europa.eu/en/notice/-/detail/796223-2026) · Sectoral Procurement Directorate · MLT · deadline 2026-12-18  
-  →  · budget ? · ⚠ 
-- **None** — [France – Miscellaneous engineering services – ANIMATION DU SITE Zone de Protection Spéciale FR2410010 « PETITE BEAUCE » ](https://ted.europa.eu/en/notice/-/detail/799777-2026) · COMMUNAUTE DE COMMUNES BEAUCE VAL DE LOIRE · FRA · deadline 2026-12-18  
-  →  · budget ? · ⚠ 
-- **None** — [Belgium – Test and evaluation – Framework service contract for defence testing and evaluation campaigns and other operat](https://ted.europa.eu/en/notice/-/detail/799926-2026) · European Defence Agency · BEL · deadline 2026-12-18  
-  →  · budget ? · ⚠ 
-- **None** — [Spain – Advertising campaign services – Realización de la campaña de puesta en valor del comercio vasco](https://ted.europa.eu/en/notice/-/detail/800583-2026) · Gobierno Vasco - Turismo, Comercio y Consumo · ESP · deadline 2026-12-18  
-  →  · budget ? · ⚠ 
-- **None** — [Denmark – Construction work – Hovedentrepriseaftale - Renovering af Vognmandsmarken](https://ted.europa.eu/en/notice/-/detail/802145-2026) · Boligforeningen AAB · DNK · deadline 2026-12-18  
-  →  · budget ? · ⚠ 
-- **None** — [France – Advertising management services – Régie publicitaire des magazines de Rennes, Ville et Métropole et de l'agenda](https://ted.europa.eu/en/notice/-/detail/802316-2026) · RENNES METROPOLE · FRA · deadline 2026-12-18  
-  →  · budget ? · ⚠ 
-- **None** — [Latvia – Interpretation services – Mutiskās un rakstiskās tulkošanas pakalpojumi IeM iestāžu vajadzībām uz 3 gadiem](https://ted.europa.eu/en/notice/-/detail/803372-2026) · Nodrošinājuma valsts aģentūra Valsts policija Valsts policij · LVA LVA LVA LVA LVA  · deadline 2026-12-18  
-  →  · budget ? · ⚠ 
-- **None** — [Germany – Architectural and related services – Architektenleistungen nach Teil 3 Abschnitt 1 HOAI (Gebäude und Innenräum](https://ted.europa.eu/en/notice/-/detail/803403-2026) · Vermögen und Bau Baden-Württemberg, Amt Stuttgart · DEU · deadline 2026-12-18  
-  →  · budget ? · ⚠ 
-- **None** — [France – Endangered species protection services – Procédure formalisée](https://ted.europa.eu/en/notice/-/detail/803799-2026) · DEAL 971 · FRA · deadline 2026-12-18  
   →  · budget ? · ⚠ 
 
 ## Projets financés à prospecter (25)
