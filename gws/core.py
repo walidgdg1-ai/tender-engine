@@ -153,6 +153,17 @@ POSITIVE = [
     # NL / DE / ES / IT
     r"webs(ite|ites)", r"huisstijl", r"vertaling", r"internetseite", r"webseite", r"internetauftritt", r"relaunch",
     r"[üu]bersetzung", r"erkl[äa]rvideo", r"sitio web", r"p[áa]gina web", r"traducci[óo]n", r"sito web", r"traduzione",
+    # TED English CPV category prefixes in titles (multilingual signal)
+    r"world wide web", r"site design", r"motion picture", r"video(-tape)? production", r"graphic design",
+    r"advertising and marketing", r"public relations", r"translation services", r"e-learning services",
+    r"photographic services", r"composition services", r"exhibition, fair and congress organisation",
+    # NL / DE / Nordic / ES / IT / PT / PL / CZ
+    r"videoproductie", r"grafisch ontwerp", r"communicatiebureau", r"campagne", r"vormgeving",
+    r"videoproduktion", r"imagefilm", r"erkl[äa]rfilm", r"grafikdesign", r"kommunikationsagentur", r"agenturleistung",
+    r"hjemmeside", r"nettside", r"webbplats", r"verkkosivu", r"kommunikationsbyr", r"grafisk", r"filmproduktion",
+    r"producci[óo]n audiovisual", r"dise[ñn]o gr[áa]fico", r"produzione video", r"progettazione grafica",
+    r"produ[çc][ãa]o audiovisual", r"design gr[áa]fico", r"strona internetow", r"serwis internetow", r"identyfikacj",
+    r"webov[ée] str[áa]nk", r"audiovizu",
 ]
 NEGATIVE = [
     r"\bmusic", r"musique", r"concert", r"alcohol", r"alcool", r"\bbeer\b", r"\bwine\b", r"\bvin\b", r"brewery",
