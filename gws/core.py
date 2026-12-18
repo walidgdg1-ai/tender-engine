@@ -161,7 +161,7 @@ POSITIVE = [
     r"videoproductie", r"grafisch ontwerp", r"communicatiebureau", r"campagne", r"vormgeving",
     r"videoproduktion", r"imagefilm", r"erkl[äa]rfilm", r"grafikdesign", r"kommunikationsagentur", r"agenturleistung",
     r"hjemmeside", r"nettside", r"webbplats", r"verkkosivu", r"kommunikationsbyr", r"grafisk", r"filmproduktion",
-    r"producci[óo]n audiovisual", r"dise[ñn]o gr[áa]fico", r"produzione video", r"progettazione grafica",
+    r"producci[óo]n audiovisual", r"\baudiovisual", r"portal web", r"web corporativa", r"campa[ñn]a de (comunicaci|publicidad|sensibilizaci)", r"v[íi]deos?\b", r"maquetaci[óo]n", r"identidad (visual|corporativa)", r"formaci[óo]n (online|en l[íi]nea)", r"subtitulaci", r"dise[ñn]o gr[áa]fico", r"produzione video", r"progettazione grafica",
     r"produ[çc][ãa]o audiovisual", r"design gr[áa]fico", r"strona internetow", r"serwis internetow", r"identyfikacj",
     r"webov[ée] str[áa]nk", r"audiovizu",
 ]
