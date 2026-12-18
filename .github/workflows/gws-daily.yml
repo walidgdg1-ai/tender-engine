@@ -9,6 +9,10 @@ on:
         description: 'comma list (empty = all)'
         required: false
         default: ''
+      lookback_days:
+        description: 'publication lookback in days'
+        required: false
+        default: '3'
       no_llm:
         description: 'skip DeepSeek triage'
         type: boolean
@@ -39,6 +43,7 @@ jobs:
         env:
           OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
           SAM_API_KEY: ${{ secrets.SAM_API_KEY }}
+          GWS_LOOKBACK_DAYS: ${{ inputs.lookback_days || '3' }}
         run: |
           ARGS=""
           if [ -n "${{ inputs.sources }}" ]; then ARGS="$ARGS --sources ${{ inputs.sources }}"; fi
