@@ -91,8 +91,12 @@ def doc_urls(item: dict) -> list[str]:
                          params={"where": f'idweb="{idweb}"', "select": "donnees,url_avis", "limit": 1})
         res = (data.get("results") or [{}])[0]
         blob = res.get("donnees") or ""
-        urls = re.findall(r'https?://[^"\\\s<>]+', blob)
-        urls = [u for u in urls if not re.search(r"tribunal|legifrance|europa\.eu/|boamp\.fr", u)]
+        # only procurement-document / submission endpoints, never the buyer's general website
+        urls = re.findall(r'(?:"cbc:URI"|"cbc:EndpointID"|url_profil_acheteur|"URL_DOCUMENT"|"URL_PROFIL_ACHETEUR"|'
+                          r'"adresse_retrait"|"URL_RETRAIT")[^h]{0,20}(https?://[^"\\\s<>]+)', blob)
+        if not urls:
+            urls = [u for u in re.findall(r'https?://[^"\\\s<>]+', blob)
+                    if re.search(r"consultation|dce|marche|tender|achat|demat|place|atexo|aws|profil", u, re.I)]
     seen, out = set(), []
     for u in urls:
         u = u.replace("&amp;", "&")
@@ -177,7 +181,9 @@ def fetch_dce(item: dict) -> dict:
             if href.startswith(("mailto:", "#", "javascript")):
                 continue
             absu = urllib.parse.urljoin(page, href.replace("&amp;", "&"))
-            if DOC_EXT.search(absu) or DOC_HINT.search(absu):
+            same_site = urllib.parse.urlparse(absu).netloc == urllib.parse.urlparse(page).netloc
+            if same_site and (DOC_EXT.search(absu) or re.search(r"Download|telecharg", absu, re.I)) \
+                    and not re.search(r"d-\d+-[ops]=|sort=|page=\d+$|\.(css|js|png|jpe?g|svg|ico)(\?|$)", absu):
                 cands.append(absu)
         for u in list(dict.fromkeys(cands))[:MAX_FILES]:
             try:
@@ -191,13 +197,17 @@ def fetch_dce(item: dict) -> dict:
             if t.strip():
                 texts.append(f"\n##### {u}\n{t}")
                 files.append({"url": u, "bytes": len(b)})
-    full = "\n".join(texts)
+    # documents first (reglement / RC / CCTP / RFT prioritised), platform page text last
+    docs = sorted([t for t in texts if t.startswith("\n##### ")],
+                  key=lambda t: 0 if re.search(r"reglement|r[eè]glement|\bRC\b|cctp|ccap|rft|itt|specification|"
+                                               r"instructions|vergabeunterlagen|leistungsbeschreibung", t[:300], re.I) else 1)
+    full = "\n".join(docs + [t for t in texts if not t.startswith("\n##### ")])
     got_docs = any("bytes" in f for f in files)
     status = "ok" if got_docs else ("login_wall" if walls else "page_only")
     return {"status": status, "text": full, "files": files}
 
 
-def gate_passages(text: str, limit: int = 18_000) -> str:
+def gate_passages(text: str, limit: int = 24_000) -> str:
     """Keep only the windows of text around requirement keywords (cheap for the LLM)."""
     out, last = [], -1
     for m in GATE_TERMS.finditer(text):
