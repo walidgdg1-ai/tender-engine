@@ -1,0 +1,60 @@
+name: GWS daily scan (v3)
+
+on:
+  schedule:
+    - cron: '17 5 * * *'   # every day ~06:17 Brussels
+  workflow_dispatch:
+    inputs:
+      sources:
+        description: 'comma list (empty = all)'
+        required: false
+        default: ''
+      no_llm:
+        description: 'skip DeepSeek triage'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: gws-daily
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            gws
+            .github
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run
+        env:
+          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+          SAM_API_KEY: ${{ secrets.SAM_API_KEY }}
+        run: |
+          ARGS=""
+          if [ -n "${{ inputs.sources }}" ]; then ARGS="$ARGS --sources ${{ inputs.sources }}"; fi
+          if [ "${{ inputs.no_llm }}" = "true" ]; then ARGS="$ARGS --no-llm"; fi
+          python gws/run.py $ARGS
+      - name: Save database and digest
+        run: |
+          git config user.name "gws-bot"
+          git config user.email "gws-bot@users.noreply.github.com"
+          git add gws/data gws/out
+          git commit -m "gws: daily scan $(date -u +%F)" || exit 0
+          git pull --rebase -X ours origin main || true
+          git push
+      - name: Post digest as issue (phone notification via GitHub app)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "GWS digest $(date -u +%F)" --body-file gws/out/latest.md --label gws-digest 2>/dev/null \
+          || gh issue create --title "GWS digest $(date -u +%F)" --body-file gws/out/latest.md
