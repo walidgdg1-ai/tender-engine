@@ -3,13 +3,46 @@
 | Source | fetched | new | error |
 |---|---|---|---|
 | boamp | 6178 | 5283 |  |
+| canadabuys | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
 | cordis | 1644 | 1644 |  |
+| nih | 639 | 639 |  |
 | nsf | 525 | 462 |  |
 | sam | 0 | 0 |  |
 | ted | 12516 | 12516 |  |
 | uk_cf | 180 | 116 |  |
 | uk_fts | 203 | 163 |  |
+| ukri | 0 | 0 | HTTPError: HTTP Error 410: Gone |
+| usaspending | 0 | 0 |  |
 | worldbank | 2310 | 461 |  |
+| x_at | 0 | 0 | RuntimeError: exit 2:       "status": 404,
+      "bytes": 51 |
+| x_au | 0 | 0 |  |
+| x_be | 1649 | 1649 |  |
+| x_ca_qc | 739 | 739 |  |
+| x_ch | 367 | 367 |  |
+| x_cy | 0 | 0 | RuntimeError: exit 3: with deterministic single-field/URL fa |
+| x_cz | 93 | 93 |  |
+| x_de | 0 | 0 | RuntimeError: exit 3: ss bound. Currentness is recalculated  |
+| x_dk | 725 | 725 |  |
+| x_ee | 0 | 0 |  |
+| x_es | 0 | 0 | TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12. |
+| x_fi | 1477 | 1477 |  |
+| x_gr | 6100 | 6100 |  |
+| x_ie | 534 | 534 |  |
+| x_it | 0 | 0 |  |
+| x_lt | 1648 | 1648 |  |
+| x_lu | 10 | 10 |  |
+| x_lv | 577 | 577 |  |
+| x_mt | 3 | 1 |  |
+| x_nl | 22 | 22 |  |
+| x_no | 868 | 868 |  |
+| x_pl | 3267 | 3267 |  |
+| x_pt | 2625 | 2625 |  |
+| x_sk | 800 | 800 |  |
+| x_uk_pcs | 0 | 0 | TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12. |
+| x_uk_proactis | 0 | 0 | RuntimeError: exit 2: rtificate verify failed: unable to get |
+| x_ungm | 0 | 0 | RuntimeError: exit 3: rowser session, then the page performs |
+| x_za | 0 | 0 | TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12. |
 
 ## Appels d'offres ouverts (25)
 
@@ -73,15 +106,15 @@
 - **None** — [Production of IEC Materials for behavioral change communication campaign.](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487362) · Adolescent Girls Initiative for Learning and Empowerment · Nigeria · deadline None  
   →  · budget ? · ⚠ 
   📂 DCE: no_doc_url
-- **None** — [Netherlands – Forest monitoring or evaluation services – Kartering vegetatie, flora, structuur en habitattypen Perceel A](https://ted.europa.eu/en/notice/-/detail/773640-2026) · Provincie Drenthe Vereniging tot Behoud van Natuurmonumenten · NLD NLD NLD NLD NLD  · deadline 2026-12-18  
+- **None** — [Conception, réalisation et gestion de projet de la campagne de prévention de l’Assurance immobilière Berne (AIB)](https://www.simap.ch/en/project-detail/1ce37b7f-a884-4030-a65e-67acec294f7b) · Assurance immobilière Berne (AIB) · CH · deadline None  
   →  · budget ? · ⚠ 
-- **None** — [Ireland – Motion picture and video services – Call for Tender (CfT) Framework Agreement for the Provision of Videography](https://ted.europa.eu/en/notice/-/detail/786953-2026) · Munster Technological University. · IRL · deadline 2026-12-18  
+- **None** — [MP-260000 renouvellement complet de la Osttangente de Bâle / numérisation des archives](https://www.simap.ch/en/project-detail/c334ce96-991f-47d8-97e5-c206b350256e) · Eidgenössisches Departement für Umwelt, Verkehr, Energie und · CH · deadline None  
   →  · budget ? · ⚠ 
-- **None** — [France – Feasibility study, advisory service, analysis – Assistance technique pour l’animation de plans de massifs pour ](https://ted.europa.eu/en/notice/-/detail/793386-2026) · Métropole Aix Marseille Provence · FRA · deadline 2026-12-18  
+- **None** — [PrestImp_B2 / Impression et finition de brochures, dépliants et flyers](https://www.simap.ch/en/project-detail/6dc64468-cb44-46dc-9101-128c4880ccca) · Centrale municipale d'achat et d'impression de la Ville de G · CH · deadline None  
   →  · budget ? · ⚠ 
-- **None** — [Italy – Public relations services – TECHNICAL SPECIFICATIONS AND SELECTION PROCEDURE FOR THE IMPLEMENTING BODY FOR THE M](https://ted.europa.eu/en/notice/-/detail/794697-2026) · CONSORZIO TUTELA VINI D'ABRUZZO · ITA · deadline 2026-12-18  
+- **None** — [Red Hat JBoss EAP ELS](https://udbud.dk/detaljevisning?noticeId=a01afeb6-9f90-497b-b937-ff02d5f58373&noticeVersion=01&noticePublicationNumber=) · Styrelsen for It og Læring · DK · deadline None  
   →  · budget ? · ⚠ 
-- **None** — [Malta – Public relations services – SPD2/2026/068 - Tender for the Provision of Destination Public Relations Services in](https://ted.europa.eu/en/notice/-/detail/796223-2026) · Sectoral Procurement Directorate · MLT · deadline 2026-12-18  
+- **None** — [B540 BRS Næstved - Øvelseshus](https://udbud.dk/detaljevisning?noticeId=e549860c-0784-4431-a120-312bb3fc4857&noticeVersion=01&noticePublicationNumber=) · Forsvaret og Forsvarsministeriets styrelser · DK · deadline None  
   →  · budget ? · ⚠ 
 
 ## Projets financés à prospecter (25)
