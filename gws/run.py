@@ -157,6 +157,17 @@ def main():
     if a.dce:
         run_dce(con, llm_call, a.dce)
     print(f"[digest] {digest(con)}")
+    compact(con)
+
+
+def compact(con) -> None:
+    """Keep the DB small enough for git: rejected rows keep only their id/title (for dedupe)."""
+    con.execute("UPDATE items SET description=substr(description,1,300), raw=NULL WHERE prefilter=0")
+    con.execute("UPDATE items SET raw=NULL, description=substr(description,1,300), dce_passages=NULL "
+                "WHERE deadline < date('now','-14 day') AND kind='tender'")
+    con.execute("UPDATE items SET description=substr(description,1,3000)")
+    con.commit()
+    con.execute("VACUUM")
 
 
 if __name__ == "__main__":
