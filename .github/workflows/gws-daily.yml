@@ -13,6 +13,10 @@ on:
         description: 'publication lookback in days'
         required: false
         default: '3'
+      dce:
+        description: 'how many tenders to open the DCE for (0 = off)'
+        required: false
+        default: '40'
       no_llm:
         description: 'skip DeepSeek triage'
         type: boolean
@@ -37,6 +41,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Tools
+        run: sudo apt-get install -y -qq poppler-utils >/dev/null
       - name: Run
         env:
           OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
@@ -46,6 +52,7 @@ jobs:
           ARGS=""
           if [ -n "${{ inputs.sources }}" ]; then ARGS="$ARGS --sources ${{ inputs.sources }}"; fi
           if [ "${{ inputs.no_llm }}" = "true" ]; then ARGS="$ARGS --no-llm"; fi
+          ARGS="$ARGS --dce ${{ inputs.dce || '40' }}"
           python gws/run.py $ARGS
       - name: Save database and digest
         run: |

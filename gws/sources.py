@@ -28,7 +28,8 @@ def ted() -> list[dict]:
     """EU / EEA — TED Search API v3 (no key)."""
     fields = ["publication-number", "notice-title", "buyer-name", "buyer-country", "publication-date",
               "deadline-receipt-tender-date-lot", "deadline-receipt-request", "estimated-value-proc",
-              "estimated-value-cur-proc", "description-proc", "classification-cpv"]
+              "estimated-value-cur-proc", "description-proc", "classification-cpv", "document-url-lot",
+              "document-url-part", "submission-url-lot"]
     query = f"PD >= {SINCE:%Y%m%d} AND form-type = competition"
     out, token = [], None
     for _ in range(60):  # hard cap ~15k notices
@@ -55,11 +56,23 @@ def ted() -> list[dict]:
                 "published": iso_date(n.get("publication-date")), "deadline": dl, "value": val,
                 "currency": clean(n.get("estimated-value-cur-proc"), 5) or None,
                 "cpv": [str(c) for c in (n.get("classification-cpv") or [])],
+                "raw": json.dumps({"doc_urls": _flat(n.get("document-url-lot")) + _flat(n.get("document-url-part"))
+                                   + _flat(n.get("submission-url-lot"))}),
             })
         token = data.get("iterationNextToken")
         if not token or not data.get("notices"):
             break
     return out
+
+
+def _flat(v) -> list[str]:
+    if not v:
+        return []
+    if isinstance(v, str):
+        return [v]
+    if isinstance(v, dict):
+        return [x for vv in v.values() for x in _flat(vv)]
+    return [x for vv in v for x in _flat(vv)]
 
 
 def uk_find_a_tender() -> list[dict]:
@@ -105,6 +118,7 @@ def _ocds(rel: dict, source: str, country: str) -> dict | None:
         "published": iso_date(rel.get("date")), "deadline": iso_date((t.get("tenderPeriod") or {}).get("endDate")),
         "value": val.get("amount"), "currency": val.get("currency"),
         "cpv": [str((i.get("classification") or {}).get("id", "")) for i in (t.get("items") or [])],
+        "raw": json.dumps({"doc_urls": [d["url"] for d in docs if d.get("url")][:6]}),
     }
 
 
