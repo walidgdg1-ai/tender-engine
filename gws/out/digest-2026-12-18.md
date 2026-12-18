@@ -9,10 +9,34 @@
 | ted | 12516 | 12516 |  |
 | uk_cf | 180 | 116 |  |
 | uk_fts | 203 | 163 |  |
-| worldbank | 924 | 461 |  |
+| worldbank | 1386 | 461 |  |
 
 ## Appels d'offres ouverts (25)
 
+- **95** — [PRESTATIONS DE PRISES DE VUE AUDIOVISUELLES POUR LA VILLE DE TERVILLE](https://www.boamp.fr/pages/avis/?q=idweb:26-120860) · COMMUNE DE TERVILLE · FR · deadline 2027-01-12  
+  →  · budget ? · ⚠ 
+  📂 DCE: page_only
+- **95** — [Finland – Translation services – Kielenhuoltopalvelut Työterveyslaitokselle](https://ted.europa.eu/en/notice/-/detail/879018-2026) · Työterveyslaitos · FIN · deadline 2027-01-14  
+  →  · budget ? · ⚠ 
+  📂 DCE: page_only
+- **95** — [France – Motion picture and video production services – Projet PULSE - Production audiovisuelle de la Galerie et des méd](https://ted.europa.eu/en/notice/-/detail/872510-2026) · CAP SCIENCES · FRA · deadline 2027-01-15  
+  →  · budget ? · ⚠ 
+  📂 DCE: login_wall
+- **95** — [Traitement de documents audiovisuels et services associés](https://www.boamp.fr/pages/avis/?q=idweb:26-122475) · Inrap · FR · deadline 2027-01-15  
+  →  · budget ? · ⚠ 
+  📂 DCE: login_wall
+- **95** — [France – Motion picture and video tape production and related services – PRESTATIONS DE REPORTAGES VIDEOS POUR LE COMPTE](https://ted.europa.eu/en/notice/-/detail/869878-2026) · CMAR PACA · FRA · deadline 2027-01-20  
+  →  · budget ? · ⚠ 
+  📂 DCE: login_wall
+- **95** — [MARCHE DE COMMUNICATION](https://www.boamp.fr/pages/avis/?q=idweb:26-120634) · CDC MEDULLIENNE · FR · deadline 2027-01-22  
+  →  · budget ? · ⚠ 
+  📂 DCE: ok
+- **95** — [Mise En oeuvre D'Actions De Communication Au Profit De L'Operation D'Ouverture Du Cailly](https://www.boamp.fr/pages/avis/?q=idweb:26-122130) · Syndicats des Bassins Versants Cailly-Aubette-Robec · FR · deadline 2027-01-22  
+  →  · budget ? · ⚠ 
+  📂 DCE: ok
+- **95** — [Ireland – E-learning services – Multi Party Framework agreement for the provision of eLearning and digital learning serv](https://ted.europa.eu/en/notice/-/detail/873981-2026) · Coillte CGA · IRL · deadline 2027-01-26  
+  →  · budget ? · ⚠ 
+  📂 DCE: ok
 - **None** — [Procurement of Video and Podcast on Mangrove Protection and Management in Indonesia (1.1.6.B.2)](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487547) · Mangroves for Coastal Resilience Project · Indonesia · deadline None  
   →  · budget ? · ⚠ 
   📂 DCE: no_doc_url
@@ -50,22 +74,6 @@
 - **None** — [Germany – Architectural and related services – Architektenleistungen nach Teil 3 Abschnitt 1 HOAI (Gebäude und Innenräum](https://ted.europa.eu/en/notice/-/detail/803403-2026) · Vermögen und Bau Baden-Württemberg, Amt Stuttgart · DEU · deadline 2026-12-18  
   →  · budget ? · ⚠ 
 - **None** — [France – Endangered species protection services – Procédure formalisée](https://ted.europa.eu/en/notice/-/detail/803799-2026) · DEAL 971 · FRA · deadline 2026-12-18  
-  →  · budget ? · ⚠ 
-- **None** — [Germany – Printed books, brochures and leaflets – Produktion von Printmedien für die DAK-Gesundheit](https://ted.europa.eu/en/notice/-/detail/806244-2026) · DAK-Gesundheit · DEU · deadline 2026-12-18  
-  →  · budget ? · ⚠ 
-- **None** — [Travaux sur les réseaux de communication et de vidéoprotection de la Ville de Limoges](https://www.boamp.fr/pages/avis/?q=idweb:26-110716) · Ville De Limoges · FR · deadline 2026-12-18  
-  →  · budget ? · ⚠ 
-- **None** — [Mise en place d'un outil chatbot IA touristique dans le cadre des escales Sambre](https://www.boamp.fr/pages/avis/?q=idweb:26-112304) · AGGLOMERATION MAUBEUGE VAL DE SAMBRE (AMVS) · FR · deadline 2026-12-18  
-  →  · budget ? · ⚠ 
-- **None** — [Animation du PNA Scinques, Couleuvres et Géckos sur les territoires de Guadeloupe et de Saint-Martin.](https://www.boamp.fr/pages/avis/?q=idweb:26-111752) · DEAL 971 · FR · deadline 2026-12-18  
-  →  · budget ? · ⚠ 
-- **None** — [ANIMATION DU SITE Zone de Protection Spéciale FR2410010 « PETITE BEAUCE » PROCEDURE NATURA 2000 - Directive "Oiseaux"](https://www.boamp.fr/pages/avis/?q=idweb:26-111012) · COMMUNAUTE DE COMMUNES BEAUCE VAL DE LOIRE · FR · deadline 2026-12-18  
-  →  · budget ? · ⚠ 
-- **None** — [Assistance technique pour l’animation de plans de massifs pour la protection des forêts contre les incendies sur le terr](https://www.boamp.fr/pages/avis/?q=idweb:26-110441) · Métropole Aix Marseille Provence · FR · deadline 2026-12-18  
-  →  · budget ? · ⚠ 
-- **None** — [Portugal – Computer-related services – (DAG) Aquisição de serviços de desenvolvimento do novo website do INFARMED, I.P. ](https://ted.europa.eu/en/notice/-/detail/880139-2026) · Serviços Partilhados do Ministério da Saúde, EPE · PRT · deadline 2026-12-21  
-  →  · budget ? · ⚠ 
-- **None** — [Netherlands – Supply services of personnel including temporary staff – Europese Openbare aanbesteding voor Inhuur en Adv](https://ted.europa.eu/en/notice/-/detail/764016-2026) · De Nederlandsche Bank N.V. · NLD · deadline 2026-12-21  
   →  · budget ? · ⚠ 
 
 ## Projets financés à prospecter (25)
