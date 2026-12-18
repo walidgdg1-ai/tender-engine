@@ -9,7 +9,7 @@
 | ted | 12516 | 12516 |  |
 | uk_cf | 180 | 116 |  |
 | uk_fts | 203 | 163 |  |
-| worldbank | 1386 | 461 |  |
+| worldbank | 1848 | 461 |  |
 
 ## Appels d'offres ouverts (25)
 
