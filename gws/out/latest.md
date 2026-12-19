@@ -1,44 +1,44 @@
-# GWS digest — 2026-12-18
+# GWS digest — 2026-12-19
 
 | Source | fetched | new | error |
 |---|---|---|---|
-| boamp | 6178 | 5283 |  |
+| boamp | 7183 | 5285 |  |
 | canadabuys | 0 | 0 | HTTPError: HTTP Error 403: Forbidden |
-| cordis | 1644 | 1644 |  |
-| nih | 639 | 639 |  |
-| nsf | 525 | 462 |  |
+| cordis | 1644 | 1644 | TimeoutError: The read operation timed out |
+| nih | 1276 | 639 |  |
+| nsf | 1056 | 514 |  |
 | sam | 0 | 0 |  |
-| ted | 12516 | 12516 |  |
-| uk_cf | 180 | 116 |  |
-| uk_fts | 203 | 163 |  |
+| ted | 18896 | 12516 |  |
+| uk_cf | 207 | 116 |  |
+| uk_fts | 229 | 163 |  |
 | ukri | 0 | 0 | HTTPError: HTTP Error 410: Gone |
 | usaspending | 0 | 0 |  |
-| worldbank | 2310 | 461 |  |
+| worldbank | 2768 | 461 |  |
 | x_at | 0 | 0 | RuntimeError: exit 2:       "status": 404,
       "bytes": 51 |
 | x_au | 0 | 0 |  |
-| x_be | 1649 | 1649 |  |
-| x_ca_qc | 739 | 739 |  |
-| x_ch | 367 | 367 |  |
+| x_be | 3294 | 1649 |  |
+| x_ca_qc | 1478 | 739 |  |
+| x_ch | 607 | 392 |  |
 | x_cy | 0 | 0 | RuntimeError: exit 3: with deterministic single-field/URL fa |
-| x_cz | 93 | 93 |  |
+| x_cz | 127 | 93 |  |
 | x_de | 0 | 0 | RuntimeError: exit 3: ss bound. Currentness is recalculated  |
-| x_dk | 725 | 725 |  |
+| x_dk | 1444 | 743 |  |
 | x_ee | 0 | 0 |  |
 | x_es | 8361 | 8361 | TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12. |
-| x_fi | 1477 | 1477 |  |
-| x_gr | 6100 | 6100 |  |
-| x_ie | 534 | 534 |  |
+| x_fi | 2955 | 1478 |  |
+| x_gr | 13202 | 7324 |  |
+| x_ie | 534 | 534 | TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12. |
 | x_it | 0 | 0 |  |
-| x_lt | 1648 | 1648 |  |
-| x_lu | 10 | 10 |  |
-| x_lv | 577 | 577 |  |
-| x_mt | 3 | 1 |  |
-| x_nl | 22 | 22 |  |
-| x_no | 868 | 868 |  |
-| x_pl | 3267 | 3267 |  |
-| x_pt | 2625 | 2625 |  |
-| x_sk | 800 | 800 |  |
+| x_lt | 3386 | 1740 |  |
+| x_lu | 20 | 10 |  |
+| x_lv | 634 | 609 |  |
+| x_mt | 3 | 1 | TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12. |
+| x_nl | 43 | 23 |  |
+| x_no | 1132 | 900 |  |
+| x_pl | 4167 | 3270 |  |
+| x_pt | 2625 | 2625 | RuntimeError: exit 2 | stats {"errors": [{"type": "NO_2026_O |
+| x_sk | 1370 | 810 |  |
 | x_uk_pcs | 0 | 0 | TimeoutExpired: Command '['/opt/hostedtoolcache/Python/3.12. |
 | x_uk_proactis | 0 | 0 | RuntimeError: exit 2: rtificate verify failed: unable to get |
 | x_ungm | 0 | 0 | RuntimeError: exit 3: rowser session, then the page performs |
@@ -97,6 +97,9 @@
 - **None** — [Procurement of Video and Podcast on Mangrove Protection and Management in Indonesia (1.1.6.B.2)](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487547) · Mangroves for Coastal Resilience Project · Indonesia · deadline None  
   →  · budget ? · ⚠ 
   📂 DCE: no_doc_url
+- **None** — [Criação de banco de imagens e vídeos para promoção de destinos turísticos](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487731) · Coastal Resilience and Sustainable Tourism Project · Sao Tome and Principe · deadline None  
+  →  · budget ? · ⚠ 
+  📂 DCE: no_doc_url
 - **None** — [Recrutement d’un prestataire pour les diffusions et la gestion des espaces médiatiques (télévision, radio, transports en](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487332) · West Africa Unique Identification for Regional Integration a · Western and Central Africa · deadline None  
   →  · budget ? · ⚠ 
   📂 DCE: no_doc_url
@@ -108,14 +111,16 @@
   📂 DCE: no_doc_url
 - **None** — [Norway – Motion picture projection services – Operation of cinemas and kiosks - concession contract](https://ted.europa.eu/en/notice/-/detail/783524-2026) · Lørenskog kommune · NOR · deadline None  
   →  · budget ? · ⚠ 
+  📂 DCE: page_only
+- **None** — [France – Event services – Concession de service pour la conception, l'exploitation et l'animation des festivités de fin ](https://ted.europa.eu/en/notice/-/detail/807793-2026) · Ville de Toulouse · FRA · deadline None  
+  →  · budget ? · ⚠ 
+  📂 DCE: ok
 - **None** — [Conception, réalisation et gestion de projet de la campagne de prévention de l’Assurance immobilière Berne (AIB)](https://www.simap.ch/en/project-detail/1ce37b7f-a884-4030-a65e-67acec294f7b) · Assurance immobilière Berne (AIB) · CH · deadline None  
   →  · budget ? · ⚠ 
+  📂 DCE: page_only
 - **None** — [MP-260000 renouvellement complet de la Osttangente de Bâle / numérisation des archives](https://www.simap.ch/en/project-detail/c334ce96-991f-47d8-97e5-c206b350256e) · Eidgenössisches Departement für Umwelt, Verkehr, Energie und · CH · deadline None  
   →  · budget ? · ⚠ 
-- **None** — [PrestImp_B2 / Impression et finition de brochures, dépliants et flyers](https://www.simap.ch/en/project-detail/6dc64468-cb44-46dc-9101-128c4880ccca) · Centrale municipale d'achat et d'impression de la Ville de G · CH · deadline None  
-  →  · budget ? · ⚠ 
-- **None** — [Red Hat JBoss EAP ELS](https://udbud.dk/detaljevisning?noticeId=a01afeb6-9f90-497b-b937-ff02d5f58373&noticeVersion=01&noticePublicationNumber=) · Styrelsen for It og Læring · DK · deadline None  
-  →  · budget ? · ⚠ 
+  📂 DCE: page_only
 
 ## Projets financés à prospecter (25)
 
